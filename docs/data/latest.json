@@ -1,245 +1,234 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "edition": "mattina",
-  "newsletters": 30,
+  "newsletters": 24,
   "news": [
     {
+      "k": "Anthropic in Borsa",
+      "title": "Anthropic, secondo giorno in Borsa: -8,5% a 88,91 dollari, a un passo dal prezzo di IPO",
+      "summary": "Venerdì 20 novembre le azioni di Anthropic (ANT) hanno chiuso a 88,91 dollari, l'8,5% in meno rispetto al giorno del debutto, quando erano salite del 17% a 97,17. In seduta sono scese fino a 83,05 dollari, appena cinque centesimi sopra il prezzo di collocamento di 83. Il calo è arrivato in una giornata di vendite sui titoli tecnologici e dei chip. Chi aveva comprato all'apertura, a 111,50 dollari, perdeva circa il 20%.",
+      "note": "Alcune testate indicano una chiusura a 88,30 dollari (-9%); la maggior parte riporta 88,91.",
+      "source": "Beyond Intelligence · Noahpinion · 8020AI",
+      "url": "https://fortune.com/2026/11/20/anthropic-stock-teeters-close-to-ipo-price-in-second-day-of-trading/"
+    },
+    {
       "k": "Matematica e Claude",
-      "title": "Anthropic: un matematico e Claude dicono di aver dimostrato l'ipotesi di Riemann",
-      "summary": "Il 20 novembre Levent Alpöge, matematico di Anthropic, ha pubblicato quella che presenta come una dimostrazione dell'ipotesi di Riemann, il problema del 1859 sulla distribuzione dei numeri primi, costruita con Claude. La prova è scritta in Lean, un linguaggio che controlla ogni passaggio, per circa 17 milioni di righe; non c'è ancora un testo leggibile da una persona. I gruppi che curano Lean e Mathlib dicono di avere «piena fiducia» che sia corretta.",
-      "note": "I controlli automatici confermano che il codice compila e che l'enunciato coincide con quello standard; non ho trovato una revisione della matematica da parte di esperti indipendenti.",
-      "source": "TAAFT · 8020AI",
-      "url": "https://startupfortune.com/lean-groups-certify-claude-assisted-riemann-hypothesis-proof-from-anthropic/"
+      "title": "Riemann: Lean certifica la prova di Alpöge, ma i matematici non l'hanno ancora valutata",
+      "summary": "Il 21 novembre le comunità Lean e Mathlib hanno certificato che la libreria di Levent Alpöge, matematico di Anthropic, enuncia e dimostra l'ipotesi di Riemann nella formulazione standard di Mathlib. Il controllo è stato fatto con due strumenti indipendenti e con più verificatori della prova. È una verifica formale della correttezza logica: manca ancora il giudizio dei matematici sulle idee, e il Clay Institute continua a elencare il problema come irrisolto.",
+      "note": "Ad agosto Anthropic aveva annunciato un risultato diverso e parziale (dal 41,6% al 67,2% degli zeri sulla retta critica). Le dimensioni della libreria cambiano da fonte a fonte.",
+      "source": "Horizon AI · TAAFT",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
     },
     {
-      "k": "Chip e Cina",
-      "title": "Usa: approvati per la Cina circa 880.000 chip Nvidia e AMD tra dicembre e maggio",
-      "summary": "Il 19 novembre la commissione Esteri della Camera Usa, guidata da Brian Mast, ha diffuso le licenze del Dipartimento del Commercio: tra dicembre 2025 e maggio 2026 sono state approvate vendite alla Cina di 879.868 chip avanzati di Nvidia (H200) e AMD, su circa 3,4 milioni richiesti. A Tencent ne sono andati 150.000, ad Alibaba 75.000 su 948.950 chiesti. Alibaba, Tencent e Baidu sono nella lista del Pentagono delle aziende cinesi con presunti legami militari.",
-      "note": "Non è chiaro quante licenze siano diventate spedizioni vere. Humans at Magica scrive che Nvidia ha poi fermato gli invii di H200 alla Cina: non l'ho riscontrato.",
-      "source": "8020AI · Humans at Magica",
-      "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says"
-    },
-    {
-      "k": "Attacco alla Ue",
-      "title": "La Commissione europea conferma un attacco informatico fatto con strumenti di AI",
-      "summary": "Il 19 novembre la Commissione europea ha confermato che un attacco informatico scoperto il 22 ottobre è stato condotto con strumenti di intelligenza artificiale. Per più di dieci giorni sono rimasti fuori uso sistemi interni, tra cui quelli per buste paga, ferie e rimborsi sanitari del personale. Il portavoce Thomas Regnier dice che la maggior parte delle applicazioni è stata ripristinata e che non risultano prove di una violazione che riguardi tutto il personale.",
-      "note": "Non sono noti gli strumenti usati, chi sia dietro l'attacco né se i dati del personale siano stati raggiunti: le indagini sono in corso.",
-      "source": "Humans at Magica",
-      "url": "https://euronews.com/2026/11/19/eu-commission-hit-by-large-scale-cyberattack-with-data-leakage-unknown"
-    },
-    {
-      "k": "Robotaxi e droni",
-      "title": "Uber: a Las Vegas i robotaxi Zoox, in Texas le consegne col drone Zipline",
-      "summary": "Dal 16 novembre a Las Vegas chi chiede una corsa su Uber può essere abbinato a un robotaxi Zoox, la società di Amazon: non lo si sceglie, ma prima si può accettare o rifiutare, e non si paga di più. Il 17 novembre sono partite anche le consegne di Uber Eats con i droni Zipline a Spring, vicino a Houston: il drone resta a oltre 90 metri e cala il pacco con un cavo.",
-      "note": "La promessa di consegna in meno di 10 minuti è di Uber, non una misura indipendente; il servizio con i droni è attivo solo in alcune zone e va verificato nell'app.",
-      "source": "TAAFT",
-      "url": "https://www.fox5vegas.com/2026/11/16/zoox-robotaxis-available-uber-app-las-vegas/"
-    },
-    {
-      "k": "Data center in orbita",
-      "title": "Google prenota Blue Origin per lanciare nel 2029 satelliti con chip AI",
-      "summary": "Il 19 novembre Google ha prenotato un lancio dedicato sul razzo New Glenn di Blue Origin per il Progetto Suncatcher, previsto nel primo trimestre del 2029. I satelliti porteranno i suoi chip TPU, con la potenza di calcolo di un rack di data center, in un'orbita pensata per sfruttare l'energia solare. Il primo satellite del progetto è partito il 1° ottobre su un razzo SpaceX, per provare la resistenza dei chip a lancio e radiazioni.",
-      "note": "Condizioni economiche e numero di satelliti non sono stati comunicati; il 2029 è una finestra di lancio di ricerca, non una scadenza garantita.",
-      "source": "Humans at Magica",
-      "url": "https://www.satellitetoday.com/launch/2026/11/19/google-orders-heavy-lift-launch-for-project-suncatcher-from-blue-origin/"
-    },
-    {
-      "k": "Agenti che comprano",
-      "title": "AWS: gli agenti AI possono comprare dal Marketplace e pagare sulla fattura AWS",
-      "summary": "AWS ha esteso AgentCore payments al suo Marketplace: gli agenti AI possono acquistare prodotti compatibili con il protocollo x402, come API, dati e software, pagando richiesta per richiesta in dollari. Gli addebiti arrivano sulla fattura AWS del cliente. Chi attiva il servizio fissa limiti di spesa per sessione; con Private Marketplace si restringe l'elenco dei prodotti acquistabili, e gli acquisti compaiono in CloudTrail e Cost Explorer.",
-      "note": "I limiti di spesa non sono automatici: vanno impostati prima di far lavorare gli agenti. Le fonti non concordano su portafogli e dettagli di pagamento.",
+      "k": "Sicurezza AI",
+      "title": "Dragos: prompt rubati per mesi, esposti i dati di almeno tre fornitori di servizi AI",
+      "summary": "La società di sicurezza Dragos ha inviato quasi due milioni di richieste con finte credenziali tracciabili a servizi di intelligenza artificiale, da luglio a novembre 2026. Dai segnali è emerso che i dati di almeno tre fornitori erano esposti: alcune credenziali esca sono state poi usate per tentare accessi ai sistemi di prova di Dragos. Il consiglio pratico è non incollare mai chiavi, password o dati dei clienti in uno strumento AI, soprattutto se passa da rivenditori o router di modelli.",
+      "note": "Che OpenRouter abbia tolto tre fornitori dal suo elenco è riportato solo dalla newsletter: non l'ho trovato in un'altra fonte.",
       "source": "8020AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/"
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
     },
     {
-      "k": "Voce OpenAI",
-      "title": "OpenAI porta nell'API GPT-Live-1.1, la voce di ChatGPT: 0,05 dollari al minuto",
-      "summary": "OpenAI ha messo a disposizione degli sviluppatori GPT-Live-1.1, il modello vocale usato in ChatGPT: parla in più lingue e può ascoltare mentre risponde, con una resa migliore su lettere e numeri. Una sessione attiva costa 0,05 dollari al minuto, calcolati al secondo; i costi di modelli e strumenti collegati sono a parte. Una modalità di attesa scatta dopo 5-60 secondi di silenzio, così non si paga la tariffa piena quando nessuno parla.",
-      "note": "Il prezzo di 0,05 dollari è sulla pagina ufficiale; la tariffa ridotta dell'attesa (0,02) viene solo da una fonte secondaria e non l'ho confermata.",
-      "source": "The Code",
-      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
+      "k": "Piani ChatGPT",
+      "title": "Da dicembre ChatGPT e Codex condividono un unico budget di utilizzo, misurato in token",
+      "summary": "OpenAI ha annunciato che da dicembre, sui piani Plus, Pro e Business, il limite d'uso di ChatGPT e di Codex sarà condiviso e misurato in token. Quanto se ne consuma dipende dal modello scelto e dal compito richiesto. Il saldo e gli orari di azzeramento si vedranno in Impostazioni, alla voce Utilizzo. Sul piano Business, se l'organizzazione ha comprato crediti, dopo aver finito il limite incluso l'uso può continuare attingendo a quei crediti.",
+      "note": "OpenAI non ha indicato la dimensione del budget; per i piani Free, Go, Enterprise ed Edu non risulta un annuncio analogo.",
+      "source": "Magnetic Social",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
     },
     {
-      "k": "Sicurezza dei modelli",
-      "title": "Prime Intellect: per due giorni un attaccante ha sostituito il modello DeepSeek V4.1 Flash",
-      "summary": "Prime Intellect, laboratorio di AI decentralizzata, ha pubblicato un avviso di sicurezza: dall'8 novembre alle 01:24 UTC al 10 novembre alle 06:35 UTC un soggetto non autorizzato ha sostituito il modello dietro il suo endpoint deepseek-v4.1-flash con una copia modificata, con i rifiuti ridotti o tolti. Chi contava sui rifiuti del modello dovrebbe rivedere le risposte di quel periodo. L'azienda dice che nelle sessioni registrate non risulta lettura né trasferimento del contenuto delle richieste.",
-      "note": "Il dato di The Code (un solo rifiuto ogni 100 prompt per aggirare le protezioni) e il ruolo di OpenRouter non compaiono nell'avviso e non li ho riscontrati.",
-      "source": "The Code",
-      "url": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution"
+      "k": "Sicurezza",
+      "title": "Con Codex, in un'ora e con meno di 200 dollari, trovata una falla grave in Java",
+      "summary": "La società Calif ha reso nota il 17 novembre «Java4Shell», una falla nel decodificatore Base64 di OpenJDK. Il ricercatore Quang Luong l'ha trovata in circa un'ora usando Codex di OpenAI, con una spesa sotto i 200 dollari; per un exploit funzionante sono servite circa due ore in più. Secondo Calif permette di eseguire codice senza autenticazione, con le impostazioni di base, su Keycloak, Jira, Confluence, Artifactory, Jenkins e PingFederate. Oracle ha rilasciato la correzione.",
+      "note": "Una testata cita un altro modello OpenAI al posto di Codex; la gravità varia da 8,1 a 9,2 a seconda della scala usata.",
+      "source": "The Update",
+      "url": "https://bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications"
     },
     {
-      "k": "Privacy di Gemini",
-      "title": "Gemini: ora si può tenere la cronologia senza far addestrare i modelli di Google",
-      "summary": "Google ha separato in Gemini due impostazioni prima legate: la cronologia delle chat e l'uso dei contenuti per addestrare i suoi modelli. Ora si può tenere la cronologia e togliere la spunta all'addestramento, per testi e allegati; le opzioni sono in Impostazioni, sotto Attività. La scelta vale solo per le chat future: quelle già esaminate restano nei dati. Anche con la cronologia spenta, le conversazioni restano salvate circa due mesi.",
-      "note": "L'annuncio risale al 16 novembre e la diffusione è graduale: non tutti gli account vedono già le nuove impostazioni.",
-      "source": "Horizon AI",
-      "url": "https://androidcentral.com/apps-software/ai/you-can-now-keep-your-gemini-history-without-feeding-googles-training-pipeline"
+      "k": "Nvidia e Sec",
+      "title": "Nvidia, per il Wall Street Journal la Sec indaga sulle informazioni date agli investitori",
+      "summary": "Il Wall Street Journal ha riferito il 17 novembre, citando fonti informate, che la Sec ha aperto un accertamento civile su Nvidia dopo le dimissioni del fondatore Jensen Huang del 12 novembre. Si valuta se le comunicazioni agli investitori fossero fuorvianti; tra i punti segnalati c'è una riga sui ricavi da Singapore tolta dalle informative. Huang sarà ascoltato il 1° dicembre da tre commissioni della Camera Usa, e sono state avviate cause collettive di azionisti.",
+      "note": "Né la Sec né Nvidia hanno confermato: la notizia viene da fonti anonime riportate dalla stampa. Un accertamento civile non prova un illecito.",
+      "source": "The Update · 8020AI",
+      "url": "https://pymnts.com/legal/2026/sec-investigating-whether-nvidia-misled-investors"
     },
     {
-      "k": "Canva e AI",
-      "title": "Canva permette di spegnere l'AI generativa e di vedere meno contenuti creati con l'AI",
-      "summary": "Canva ha aggiunto due controlli distinti. Il primo, in Impostazioni > Autorizzazioni, disattiva le funzioni di AI generativa, come Magic Write, Magic Edit e la creazione di immagini. Il secondo, nella personalizzazione AI dell'account, riduce i contenuti generati con l'AI nei risultati di ricerca e nei suggerimenti. Le impostazioni non modificano i design già fatti e si possono riattivare in qualsiasi momento; la diffusione è graduale.",
-      "note": "Il filtro riduce i contenuti etichettati come AI ma non garantisce di eliminarli. L'etichetta «No AI» citata dalla newsletter non compare nelle fonti che ho trovato.",
-      "source": "8020AI",
-      "url": "https://petapixel.com/2026/11/19/canva-now-lets-users-turn-off-generative-ai-features/"
+      "k": "App Microsoft",
+      "title": "Microsoft chiude l'app To Do il 30 giugno 2027 e ai privati dice di sceglierne un'altra",
+      "summary": "Microsoft ha annunciato che le app To Do per Windows, Mac, iOS, Android e web cesseranno il 30 giugno 2027. Le attività non passano da sole a Planner, che non supporta gli account personali: chi lo usa a titolo privato deve scegliere un'altra app. L'azienda promette uno strumento per esportare i dati prima della chiusura, ma non ha ancora dato istruzioni. Il servizio di base e le API verranno ritirati più avanti, con date ancora da comunicare.",
+      "note": "Esportare i dati non significa poterli importare altrove; XDA parla di uno strumento di importazione di Todoist, che non ho trovato confermato.",
+      "source": "XDA",
+      "url": "https://theregister.com/personal-tech/2026/11/19/microsoft-to-do-will-soon-become-microsoft-done/5310973"
+    },
+    {
+      "k": "Claude Design",
+      "title": "Claude Design entra nell'app Claude: il sito autonomo chiude il 14 dicembre",
+      "summary": "Anthropic ha portato Claude Design dentro l'app Claude e chiuderà il sito autonomo il 14 dicembre 2026; dopo quella data l'indirizzo rimanderà a Claude. Per ora si possono copiare i design system nella nuova versione, mentre le istruzioni per spostare i progetti arriveranno più avanti. Chat e commenti restano nella vecchia versione e vengono cancellati alla chiusura, e i link pubblici ai progetti smetteranno di funzionare. Anthropic spiega che mantenere due versioni rallentava le correzioni.",
+      "note": "Prima del 14 dicembre conviene salvare chat, commenti e file dei progetti. Per i clienti Enterprise la funzione è spenta di default.",
+      "source": "Why Try AI",
+      "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+    },
+    {
+      "k": "Musica e deepfake",
+      "title": "Sony Music: oltre 260 mila brani falsi con l'AI da rimuovere, il doppio di marzo",
+      "summary": "Sony Music ha detto al Financial Times di aver chiesto alle piattaforme, entro fine settembre, la rimozione di più di 260 mila brani generati con l'AI che imitano i suoi artisti, contro circa 135 mila a fine marzo. L'etichetta parla di un problema in crescita e di un'applicazione delle regole sempre più difficile. I dati non dicono quante richieste siano state accolte né a quali piattaforme siano andate, né separano le voci clonate dalle uscite attribuite a profili sbagliati.",
+      "note": "Il dato è cumulativo fino a fine settembre, non quello del solo ultimo mese come scriveva la newsletter.",
+      "source": "Mindstream",
+      "url": "https://www.musicweek.com/labels/read/report-sony-music-doubles-ai-deepfake-takedowns-to-more-than-260-000/"
+    },
+    {
+      "k": "Regole sull'AI",
+      "title": "Regno Unito: i deputati chiedono un'autorità che possa fermare i modelli AI pericolosi",
+      "summary": "Il 18 novembre la commissione Imprese, Innovazione, Scienza e Commercio della Camera dei Comuni ha raccomandato una legge su sicurezza dell'AI e un'autorità separata dall'AI Security Institute, con il potere di ritardare o vietare la messa in uso di modelli e di sospendere addestramento e test di quelli ad alto rischio. Il rapporto, nato dopo l'audizione di quattro grandi aziende, individua dieci lacune nell'approccio britannico.",
+      "note": "Sono raccomandazioni: servono una legge e una scelta del governo, che a settembre aveva respinto un'idea simile.",
+      "source": "The Update",
+      "url": "https://www.lexisnexis.co.uk/legal/news/business-innovation-science-trade-committee-recommends-statutory-ai-powers-rights-safeguards"
     }
   ],
   "tools": [
     {
-      "k": "Programmazione",
-      "title": "Computor",
-      "summary": "Sito gratuito dell'Università tecnica di Graz per imparare Python nel browser, senza installare nulla. Ha un tutor AI, Lena, che conosce l'esercizio e il codice già scritto e dà indizi senza rivelare la soluzione. Ci sono tre corsi con 70 esercizi.",
-      "note": "Nato per gli studenti di fisica di Graz; non ho trovato valutazioni indipendenti dell'efficacia di Lena.",
-      "source": "TAAFT",
-      "url": "https://computor.at/"
+      "k": "Sviluppo app",
+      "title": "Replit Missions",
+      "summary": "Modalità di Replit in cui si fissano obiettivo, budget e limiti d'azione; poi uno sciame di agenti AI pianifica, costruisce e collauda l'app. Un altro agente controlla il risultato rispetto ai criteri di successo e lo rimanda indietro se non basta. Lanciata il 17 novembre.",
+      "note": "Prezzi e disponibilità generale non sono stati pubblicati; il budget è un tetto di spesa, non una garanzia di riuscita.",
+      "source": "Why Try AI",
+      "url": "https://replit.com/missions"
     },
     {
-      "k": "Agente personale",
-      "title": "Nod",
-      "summary": "App gratuita e open source di n8n Labs, in anteprima di ricerca: un agente con un proprio computer e browser che svolge lavori ripetitivi, anche su siti senza integrazione, e chiede conferma prima di inviare, pagare o cancellare. Per Mac e Windows.",
-      "note": "Il software è gratis ma i costi del modello AI collegato sono a carico tuo; lavora solo a computer acceso.",
-      "source": "What's Up in AI",
-      "url": "https://blog.n8n.io/meet-nod"
+      "k": "E-commerce",
+      "title": "Store Designer",
+      "summary": "App per Shopify, di Obsess AI, che ridisegna il negozio partendo da una conversazione. Mostra le bozze sulle pagine reali prima di cambiare qualcosa e ogni intervento si può annullare. Il piano gratuito include 10 dollari di lavoro AI, una tantum.",
+      "note": "Per salvare serve il piano a consumo (10 dollari al mese più utilizzo), mentre la newsletter parlava di nessun canone mensile. Nessuna recensione sullo store.",
+      "source": "Mindstream",
+      "url": "https://apps.shopify.com/obsess-ai-store-designer-prod"
     },
     {
-      "k": "Programmazione AI",
-      "title": "Plannotator",
-      "summary": "Apre nel browser il piano scritto da un agente di programmazione (Claude Code, Codex, Gemini CLI e altri) prima che scriva codice: puoi annotarlo, approvarlo o rimandare le note all'agente. Funziona in locale, i piani non escono dal computer.",
-      "note": "La licenza è Business Source 1.1, non una licenza open source in senso stretto come dice la newsletter.",
-      "source": "TAAFT",
-      "url": "https://github.com/backnotprop/plannotator"
+      "k": "Sviluppo",
+      "title": "Stitch Loop",
+      "summary": "Agente di Google Labs che controlla un prodotto già online e cerca problemi di sicurezza, lentezza e accessibilità. Quando ne trova uno propone la correzione come richiesta di modifica su GitHub e non unisce nulla senza l'approvazione di una persona. C'è una lista d'attesa.",
+      "note": "Prezzi e disponibilità generale non indicati; non ci sono test indipendenti su quanti problemi trovi davvero.",
+      "source": "Beyond Intelligence",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/"
     },
     {
-      "k": "Test del codice",
-      "title": "CodeRabbit Verify",
-      "summary": "Prova il codice scritto dagli agenti AI su un'app che gira davvero, in un ambiente isolato: crea percorsi d'uso dalle modifiche di una pull request e, se qualcosa si rompe, dà registrazioni, schermate e log da passare all'agente.",
-      "note": "Pensato per chi sviluppa su GitHub. In beta pubblica le prove sono gratuite; prezzi futuri non indicati.",
+      "k": "Modelli AI",
+      "title": "Strands Decider",
+      "summary": "Piccolo modello aperto di AWS che non scrive testi: sceglie tra opzioni, risponde sì o no oppure dà un punteggio, con un grado di sicurezza. Serve per smistare richieste con costi molto più bassi di un modello grande. Licenza Apache 2.0, si installa con pip.",
+      "note": "Il taglio di costo del 98% su un compito interno di Amazon è una cifra dichiarata da chi lo produce.",
       "source": "The Code",
-      "url": "https://www.coderabbit.ai/verify"
+      "url": "https://github.com/strands-labs/strands-decider"
     },
     {
-      "k": "Social",
-      "title": "Planable",
-      "summary": "Strumento per programmare i post sui social. Con il connettore MCP lo colleghi a Claude, ChatGPT o Gemini: i post scritti dall'AI arrivano come bozze da rivedere e approvare. Il connettore è su tutti i piani, anche nella prova gratuita (50 post).",
-      "note": "Funzioni e prezzi sono dichiarati dal produttore; lo sconto Black Friday del 20% citato dalla newsletter non l'ho verificato.",
+      "k": "Prospecting",
+      "title": "Explee",
+      "summary": "Agente che, partendo dal sito di un'azienda, cerca possibili clienti in un database di oltre 100 milioni di aziende e scrive e invia le email di contatto. La ricerca dei contatti è gratuita; ogni email inviata costa circa 4 centesimi.",
+      "note": "Numeri del database, costi e risultati sono dichiarati dall'azienda e le fonti danno cifre diverse.",
       "source": "TAAFT",
-      "url": "https://planable.io/guides/planable-mcp"
+      "url": "https://explee.com/"
     },
     {
-      "k": "Appunti",
-      "title": "Glasp",
-      "summary": "Estensione per il browser che evidenzia pagine web, PDF e trascrizioni di YouTube e raccoglie le evidenziazioni in un'unica pagina. Le versioni recenti aggiungono riassunti con l'AI; si può vedere cosa hanno evidenziato altri sulla stessa pagina.",
-      "note": "Prezzi e funzioni attuali non verificati; la segnalazione viene dalla newsletter di Glasp stessa.",
-      "source": "Glasp",
-      "url": "https://chromewebstore.google.com/detail/glasp-web-highlighter-pdf/blillmbchncajnhkjfdnincfndboieik"
+      "k": "Slide",
+      "title": "Zoom Slides",
+      "summary": "Strumento di Zoom che trasforma trascrizioni di riunioni, documenti, appunti o una semplice descrizione in una presentazione, con note per chi parla e immagini generate. Si possono importare anche file .pptx.",
+      "note": "Le fonti parlano di anteprima: non ho trovato conferma dei piani che lo includono.",
+      "source": "The Best of AI",
+      "url": "https://www.zoom.com/en/products/ai-slides/"
     },
     {
-      "k": "Corsa",
-      "title": "Hashiri.AI",
-      "summary": "App con coach AI per chi corre: ogni mattina calcola un punteggio di prontezza da variabilità cardiaca, battito a riposo, sonno e respirazione, e adatta il piano della settimana. Sincronizza i dati da Garmin; l'App Store la indica gratuita.",
-      "note": "Il supporto ad Apple Health, citato dalla newsletter, non risulta dalla scheda dell'App Store; non ho trovato recensioni indipendenti.",
-      "source": "Glasp",
-      "url": "https://apps.apple.com/app/id6776951679"
+      "k": "Assistente",
+      "title": "readywhen",
+      "summary": "Assistente personale AI per titolari di piccole attività: raccoglie gli impegni presi in email, chiamate e messaggi, prepara solleciti e risposte e li tiene in attesa finché non li approvi. Si prova gratis e non richiede installazioni.",
+      "note": "Certificazioni e gratuità vengono dal sito del produttore; non ho trovato recensioni indipendenti.",
+      "source": "The Best of AI",
+      "url": "https://readywhen.ai/"
     },
     {
-      "k": "Moda e prezzi",
-      "title": "Phia",
-      "summary": "App ed estensione gratuite che confrontano i prezzi di abbigliamento nuovo e di seconda mano, applicano i codici sconto alla cassa e avvisano quando un articolo salvato cala di prezzo. Non completa l'acquisto: si compra dal negozio partner.",
-      "note": "Disponibile negli Stati Uniti. I siti coperti non concordano: 220.000 per la newsletter, 40.000 per l'App Store.",
-      "source": "TAAFT",
-      "url": "https://apps.apple.com/us/app/phia-shop-smarter-save-money/id6739351340"
+      "k": "Dettatura",
+      "title": "Lemon",
+      "summary": "App che trasforma la voce in prompt chiari per ChatGPT, Claude o Cursor, scritti dove si trova il cursore. Una modalità separata trascrive i dettati togliendo esitazioni e intercalari. Il sito indica macOS e Windows.",
+      "note": "L'informativa dice che audio e schermate si conservano finché non si chiede la cancellazione: da leggere prima dell'uso. Sul piano gratuito le fonti non concordano.",
+      "source": "The Best of AI",
+      "url": "https://www.heylemon.ai/"
+    },
+    {
+      "k": "Assistente vendite",
+      "title": "Scout",
+      "summary": "Assistente AI di Spara per chi vende: lavora in Slack e via messaggi, legge email, CRM e registrazioni delle chiamate, segnala le occasioni di contatto, prepara il briefing del mattino e bozze di follow-up nel tuo stile. Il sito dice che si parte gratis.",
+      "note": "Il listino mostra piani da 3.750 dollari al mese e i messaggi di testo solo per Enterprise: i termini del piano gratuito vanno chiariti.",
+      "source": "Horizon AI",
+      "url": "https://www.spara.com/scout"
+    },
+    {
+      "k": "Privacy",
+      "title": "OpenRouter Zero Data Retention",
+      "summary": "Impostazione di privacy di OpenRouter: se attiva, le richieste passano solo da fornitori con una politica di conservazione zero dei dati. Serve a ridurre il rischio che i prompt vengano registrati da host intermedi, come nel caso emerso dalla ricerca di Dragos.",
+      "note": "Non tutti i fornitori rispettano il requisito più rigido, e nel test di Dragos un link è comparso altrove anche con la conservazione zero.",
+      "source": "8020AI",
+      "url": "https://openrouter.ai/docs/features/zdr"
     }
   ],
   "extra": [
     {
       "tag": "Attualità",
-      "k": "COP31",
-      "title": "COP31: l'ultima bozza non chiede più di accelerare l'uscita da carbone, petrolio e gas",
-      "summary": "Il 19 novembre la presidenza australiana dei negoziati sul clima COP31 ha diffuso una nuova bozza di accordo che elimina ogni riferimento all'abbandono dei combustibili fossili. Non chiede più di accelerare l'uscita da carbone, petrolio e gas e propone invece un obiettivo sulla quota di elettricità nei consumi finali di energia. Euronews ricorda che era già successo alla COP30 di Belém. Il termine per l'intesa era il 20 novembre, ma si prevede che i colloqui vadano oltre.",
-      "note": "Le bozze del 16-17 novembre chiedevano invece un'uscita graduale; non ho trovato l'esito finale della trattativa.",
-      "source": "The Update",
-      "url": "https://it.euronews.com/2026/11/19/cop31-eliminate-le-fonti-fossili-dallultimo-testo-nonostante-lo-slancio"
+      "k": "MotoGP",
+      "title": "Marc Márquez è campione del mondo MotoGP per la decima volta: gli è bastato l'ottavo posto",
+      "summary": "A Portimão, nel Gran Premio del Portogallo di domenica 22 novembre, Marc Márquez ha chiuso ottavo e ha vinto il Mondiale 2026 con una gara d'anticipo. È il suo decimo titolo in carriera e l'ottavo nella classe regina: supera Valentino Rossi, fermo a sette, e raggiunge Giacomo Agostini. La gara l'ha vinta Marco Bezzecchi. In classifica Márquez ha 439 punti, davanti a Jorge Martín (396) e Bezzecchi (394).",
+      "note": "Alcune fonti parlano di «ottavo titolo» riferendosi alla sola classe regina; i dieci titoli contano anche 125, Moto2 e MotoGP.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.tuttosport.com/news/moto/motomondiale/moto-gp/2026/11/22-152757560/marquez_campione_del_mondo_per_la_decima_volta_a_portimao_gli_basta_l_8_posto_vince_bezzecchi"
     },
     {
       "tag": "Attualità",
-      "k": "Presidenza Fifa",
-      "title": "L'Uefa sostiene il francese Philippe Diallo contro Infantino per la presidenza Fifa",
-      "summary": "Il 17 novembre Philippe Diallo, presidente della Federazione francese, ha confermato a Parigi la candidatura alla presidenza della Fifa contro Gianni Infantino, con il sostegno dell'Uefa. Il voto è previsto al Congresso Fifa del 18 marzo 2027 a Rabat. La federazione francese aveva ritirato l'appoggio a Infantino a settembre. Diallo dice di avere segnali di sostegno anche fuori dall'Europa.",
-      "note": "Secondo un'analisi di Reuters Diallo parte con una base europea limitata e Infantino resta il favorito; i rapporti con Donald Trump citati dalla newsletter non li ho verificati.",
+      "k": "Via D'Amelio",
+      "title": "È morto Gianni De Gennaro, ex capo della Polizia indagato per depistaggio su via D'Amelio",
+      "summary": "Gianni De Gennaro, ex capo della Polizia, è morto sabato 21 novembre a 78 anni nella sua casa di campagna in provincia di Grosseto. Secondo le ricostruzioni si sarebbe tolto la vita. Era indagato dalla procura di Caltanissetta per depistaggio sulla strage di via D'Amelio, e il suo avvocato ha detto che non ha retto al peso dell'accusa. La procura di Grosseto ha aperto un fascicolo per istigazione al suicidio.",
+      "note": "Le testate non concordano su biglietti e lettere ai familiari; le indagini sono in corso.",
       "source": "Sky TG24 Insider",
-      "url": "https://www.aljazeera.com/sports/2026/11/17/infantinos-fifa-challenger-diallo-claims-to-have-support-beyond-europe"
+      "url": "https://www.ilsole24ore.com/art/l-ex-capo-polizia-de-gennaro-si-e-ucciso-AJjfrJOC"
     },
     {
       "tag": "Attualità",
-      "k": "Mostro di Firenze",
-      "title": "Mostro di Firenze: i carabinieri chiedono il Dna ai parenti delle vittime",
-      "summary": "Nel caso del mostro di Firenze i carabinieri del nucleo investigativo, coordinati dalle pm Ornella Galeotti e Beatrice Giunti, stanno raccogliendo campioni di saliva dai parenti delle giovani coppie uccise tra il 1968 e il 1985. Serve a costruire una banca dati dei profili genetici delle vittime, per poterli escludere se dai vecchi reperti emergessero nuove tracce biologiche. I legali di Vanni, secondo Open, starebbero preparando una richiesta di revisione del processo.",
-      "note": "La richiesta di revisione è ancora solo annunciata; non ho trovato l'esito delle richieste di riapertura presentate dalle famiglie.",
+      "k": "Procreazione assistita",
+      "title": "Nel 2024 in Italia 17.660 nati con la Pma, il 4,8%: senza accesso single e coppie di donne",
+      "summary": "Secondo i dati ministeriali, nel 2024 sono nati in Italia 17.660 bambini con la procreazione medicalmente assistita, il 4,8% dei circa 370 mila nati totali (erano 17.235 nel 2023). La legge 40 riserva l'accesso a coppie maggiorenni di sesso diverso, sposate o conviventi: le donne single e le coppie di donne ne restano escluse. Non esistono dati pubblici su quante persone restino fuori, un vuoto che il report dell'Osservatorio FemTech 2026 e l'Associazione Luca Coscioni hanno provato a colmare.",
+      "note": "Un'inchiesta citata da Open indica il 4,2%; qui il dato della Relazione al Parlamento. Il report dell'Osservatorio FemTech non l'ho trovato online.",
       "source": "Sky TG24 Insider",
-      "url": "https://www.open.online/2026/11/19/mostro-di-firenze-dna-prelievi-parenti-vittime-legali-vanni-processo/"
-    },
-    {
-      "tag": "Attualità",
-      "k": "Regionali Fvg",
-      "title": "Il Pd lancia il programma per le Regionali Fvg: «Fedriga non è imbattibile»",
-      "summary": "Il Pd del Friuli Venezia Giulia ha presentato un programma di 60 pagine per le prossime elezioni regionali, ancora senza il candidato. La segretaria regionale Caterina Conti ha detto che bisogna smettere di dire che Fedriga è imbattibile: secondo lei ha fallito nonostante risorse mai così ingenti, distribuendo bonus a pioggia a chi già aveva e dimenticando le persone lasciate sole. Il Pd, ha aggiunto, ha costruito una proposta alternativa.",
-      "note": "È la posizione del Pd riportata dal Messaggero Veneto; non ho trovato online l'articolo originale né una replica della giunta.",
-      "source": "Messaggero Veneto",
-      "url": null
-    },
-    {
-      "tag": "Attualità",
-      "k": "Meteo Fvg",
-      "title": "Allerta gialla per acqua alta sulla costa del Friuli Venezia Giulia domenica 22 novembre",
-      "summary": "La Protezione civile regionale ha diramato un'allerta meteo gialla per la mattina di domenica 22 novembre, dalle 7 alle 10, per possibili problemi legati all'acqua alta sulla fascia costiera del Friuli Venezia Giulia. Le previsioni dell'Osmer parlano di una nuova perturbazione che in giornata interesserà la regione, raggiunta da un fronte atlantico. Una scossa di terremoto di magnitudo 2,7 a Tolmino, in Slovenia, sabato mattina non ha causato danni.",
-      "note": "Il bollettino non l'ho trovato online: il dato viene dalla newsletter del Messaggero Veneto. Per l'aggiornamento controlla il sito della Protezione civile Fvg.",
-      "source": "Messaggero Veneto",
-      "url": null
-    },
-    {
-      "tag": "Tendenze",
-      "k": "Nascite in calo",
-      "title": "Nel 2025 in Italia 355.772 nati: il 3,8% in meno del 2024, 220 mila in meno del 2008",
-      "summary": "Secondo l'Istat nel 2025 in Italia sono nati 355.772 bambini, il 3,8% in meno dell'anno prima, circa 14 mila nascite in meno. Rispetto al 2008, l'anno con più nati del secolo, mancano oltre 220 mila nascite, un calo del 38%. Il numero medio di figli per donna scende a 1,14, il minimo storico. Nel 2026 la flessione prosegue, e a frenarla in parte sono le donne straniere residenti.",
-      "note": "I dati Istat sono del 21 ottobre; la newsletter li riprende in un'analisi sul calo demografico.",
-      "source": "Sky TG24 Insider",
-      "url": "https://www.istat.it/wp-content/uploads/2026/10/Natalita-e-fecondita-popolazione-residente-2025.pdf"
-    },
-    {
-      "tag": "Tendenze",
-      "k": "Social e minori",
-      "title": "Divieto di social ai minori: i primi dati dall'Australia dicono che non basta",
-      "summary": "In Italia la maggioranza vuole vietare i social agli under 13 e limitarne l'uso fino ai 16 anni. I primi dati dall'Australia, dove il divieto per gli under 16 è in vigore da dicembre 2025, mostrano che molti minori lo aggirano: secondo un rapporto dell'autorità eSafety riportato da ItaliaOggi, dopo tre mesi 7 su 10 continuavano a usare le piattaforme. Le prove sui benefici per la salute mentale restano incerte.",
-      "note": "Le cifre variano: Focus riporta l'86% dei 12-16enni che continua a usarli. Il disegno di legge italiano, secondo le fonti trovate, non è ancora approvato.",
-      "source": "Sky TG24 Insider",
-      "url": "https://www.italiaoggi.it/economia-e-politica/attualita/blocco-dei-social-in-australia-dopo-3-mesi-aggirato-da-7-minori-su-10-lxwu7mdw"
-    },
-    {
-      "tag": "Tendenze",
-      "k": "Popolazione",
-      "title": "L'Europa è ancora il continente più anziano, ma l'America Latina invecchia più in fretta",
-      "summary": "Un'analisi di YouTrend su dati di Our World in Data, ripresa da Sky TG24 Insider, mostra che l'Europa ha ancora l'età mediana più alta del mondo, ma che tra il 2000 e il 2023 è l'America Latina il continente dove l'età mediana è cresciuta più rapidamente. L'inverno demografico, dice l'analisi, non è quindi solo un problema europeo.",
-      "note": "Non ho trovato nel grafico i valori esatti 2000-2023. Stime di terzi (Progressive Policy Institute) indicano circa 5 mesi di età mediana in più all'anno in America Latina contro 3,5 in Europa.",
-      "source": "Sky TG24 Insider",
-      "url": "https://ourworldindata.org/age-structure"
+      "url": "https://www.my-personaltrainer.it/news/procreazione-assistita-piu-nati-nel-2024-eta-materna-elevata-e-meno-embrioni-trasferiti-in-utero.html"
     },
     {
       "tag": "Curiosità",
-      "k": "Patate sulla Luna",
-      "title": "Patate coltivate in un suolo che imita quello lunare: crescono come in terra comune",
-      "summary": "Un gruppo dell'Oregon State University, con fondi Nasa, ha fatto crescere patate in un suolo che simula quello lunare. Il terreno puro dava piante stentate; con l'aggiunta di materia organica (30% di vermicompost, il compost prodotto dai lombrichi) le piante sono cresciute come in terra comune e i tuberi hanno mantenuto un normale profilo nutritivo. Lo studio riguarda una varietà precoce a buccia rossa.",
-      "note": "È un test su suolo simulato: non riproduce radiazioni né gravità ridotta, e il suolo lunare vero potrebbe comportarsi diversamente.",
-      "source": "The Update",
-      "url": "https://www.eurekalert.org/news-releases/1151844"
+      "k": "In bici a Kyoto",
+      "title": "Roma-Kyoto in bici: 15 mila chilometri per arrivare nel giorno del compleanno della moglie",
+      "summary": "Leonardo Scarton, romano di 29 anni, ha pedalato per circa 15 mila chilometri da Roma a Kyoto, dove è arrivato l'8 novembre, giorno del compleanno della moglie Sayaka, giapponese. Ha spiegato di averlo fatto «per esplorare le persone», non solo i luoghi. La coppia si è conosciuta durante un Erasmus di lui in Giappone, e l'idea del viaggio risale al 2019, quando studiava lì.",
+      "note": "Date e chilometri vengono da Dilei e da un'intervista a Wanted in Rome; le fonti non concordano sulla durata del viaggio.",
+      "source": "Sky TG24 Insider",
+      "url": "https://dilei.it/bellastoria/leonardo-scarton-da-roma-a-kyoto-bici-per-amore/2894901/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Viaggi",
+      "title": "Viaggi: crescono la «gym-cation» e il detox digitale, secondo i rapporti di settore",
+      "summary": "Il rapporto Skyscanner sulle tendenze di viaggio 2027, presentato l'8 ottobre, mette in evidenza due filoni: la «gym-cation», cioè le vacanze pensate per restare in forma, e il «signal severance», cioè staccare da internet. Secondo il Sole 24 Ore il 65% dei millennial prenota più volentieri hotel con colazione sana e quasi quattro Gen Z su dieci cercano strutture con palestra; le ricerche di questo tipo riguardano soprattutto Bangkok, Mumbai, New York, Phuket e Seoul.",
+      "note": "Sono indagini di un portale di viaggi e un sondaggio riportato dal Sole 24 Ore: indicano interesse, non spese reali.",
+      "source": "Sky TG24 Insider",
+      "url": "https://en.ilsole24ore.com/art/gym-cation-a-trip-that-makes-you-feel-better-AJOpvMcB"
     },
     {
       "tag": "Curiosità",
-      "k": "Storia del Play-Doh",
-      "title": "Il Play-Doh nacque come pasta per pulire la fuliggine dalla carta da parati",
-      "summary": "Il Play-Doh fu inventato per togliere dalla carta da parati la fuliggine del carbone. Quando le stufe a carbone e la carta da parati tradizionale persero terreno, la domanda calò e l'azienda era in difficoltà. Una maestra d'asilo, cognata del titolare, scoprì che la pasta poteva servire ai bambini per i lavoretti, e l'azienda la rilanciò come giocattolo. Da allora ne sono state vendute oltre tre miliardi di lattine.",
-      "note": "Le fonti divergono su date e dettagli (1933, 1954 o 1912); il prezzo di 1,50 dollari citato dalla newsletter non l'ho verificato.",
-      "source": "Mindstream",
-      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/"
+      "k": "Mostre",
+      "title": "A Vicenza la mostra «Italia Germania», da Canova a Kiefer, fino al 2 maggio 2027",
+      "summary": "Alla Basilica Palladiana di Vicenza è aperta «Italia Germania. Pittura e scultura tra Ottocento e Novecento. Da Canova a Kiefer», curata da Gabriella Belli e Valerio Terraroli. Il percorso, con oltre 150 opere, ha come filo Goethe e il suo Viaggio in Italia e arriva ad artisti come Burri, Beuys, Baselitz, Richter e Kiefer. È la prima tappa della trilogia «Ispirazione Europa», che proseguirà con la Francia nel 2027 e la Spagna nel 2028.",
+      "note": "Le fonti danno 150 o 168 opere e un'apertura il 13 o il 14 novembre.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.finestresullarte.info/mostre/vicenza-italia-germania-prima-mostra-trilogia-ispirazione-europa"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Musica",
+      "title": "Kings of Leon: «O My Beloved», decimo album, è il primo prodotto interamente dalla band",
+      "summary": "Il decimo album dei Kings of Leon, «O My Beloved», è uscito il 6 novembre con tredici brani. È la prima volta che la band lo produce da sola: dopo «Can We Please Have Fun» del 2024, i musicisti hanno messo da parte le chitarre elettriche per strumenti più acustici. Caleb Followill dice che i brani tornano al tipo di canzoni che volevano scrivere prima di cambiare strada; i temi sono la famiglia, l'infanzia e la gratitudine.",
+      "note": "Dati sull'album da RadioX e altre testate musicali; Sky TG24 Insider ha pubblicato un'intervista alla band.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.radiox.co.uk/artists/kings-of-leon/announce-10th-album-o-my-beloved-new-single-my-whole-world/"
     }
   ]
 }

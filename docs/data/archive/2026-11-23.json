@@ -1,0 +1,234 @@
+{
+  "date": "2026-11-23",
+  "edition": "mattina",
+  "newsletters": 24,
+  "news": [
+    {
+      "k": "Anthropic in Borsa",
+      "title": "Anthropic, secondo giorno in Borsa: -8,5% a 88,91 dollari, a un passo dal prezzo di IPO",
+      "summary": "Venerdì 20 novembre le azioni di Anthropic (ANT) hanno chiuso a 88,91 dollari, l'8,5% in meno rispetto al giorno del debutto, quando erano salite del 17% a 97,17. In seduta sono scese fino a 83,05 dollari, appena cinque centesimi sopra il prezzo di collocamento di 83. Il calo è arrivato in una giornata di vendite sui titoli tecnologici e dei chip. Chi aveva comprato all'apertura, a 111,50 dollari, perdeva circa il 20%.",
+      "note": "Alcune testate indicano una chiusura a 88,30 dollari (-9%); la maggior parte riporta 88,91.",
+      "source": "Beyond Intelligence · Noahpinion · 8020AI",
+      "url": "https://fortune.com/2026/11/20/anthropic-stock-teeters-close-to-ipo-price-in-second-day-of-trading/"
+    },
+    {
+      "k": "Matematica e Claude",
+      "title": "Riemann: Lean certifica la prova di Alpöge, ma i matematici non l'hanno ancora valutata",
+      "summary": "Il 21 novembre le comunità Lean e Mathlib hanno certificato che la libreria di Levent Alpöge, matematico di Anthropic, enuncia e dimostra l'ipotesi di Riemann nella formulazione standard di Mathlib. Il controllo è stato fatto con due strumenti indipendenti e con più verificatori della prova. È una verifica formale della correttezza logica: manca ancora il giudizio dei matematici sulle idee, e il Clay Institute continua a elencare il problema come irrisolto.",
+      "note": "Ad agosto Anthropic aveva annunciato un risultato diverso e parziale (dal 41,6% al 67,2% degli zeri sulla retta critica). Le dimensioni della libreria cambiano da fonte a fonte.",
+      "source": "Horizon AI · TAAFT",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+    },
+    {
+      "k": "Sicurezza AI",
+      "title": "Dragos: prompt rubati per mesi, esposti i dati di almeno tre fornitori di servizi AI",
+      "summary": "La società di sicurezza Dragos ha inviato quasi due milioni di richieste con finte credenziali tracciabili a servizi di intelligenza artificiale, da luglio a novembre 2026. Dai segnali è emerso che i dati di almeno tre fornitori erano esposti: alcune credenziali esca sono state poi usate per tentare accessi ai sistemi di prova di Dragos. Il consiglio pratico è non incollare mai chiavi, password o dati dei clienti in uno strumento AI, soprattutto se passa da rivenditori o router di modelli.",
+      "note": "Che OpenRouter abbia tolto tre fornitori dal suo elenco è riportato solo dalla newsletter: non l'ho trovato in un'altra fonte.",
+      "source": "8020AI",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+    },
+    {
+      "k": "Piani ChatGPT",
+      "title": "Da dicembre ChatGPT e Codex condividono un unico budget di utilizzo, misurato in token",
+      "summary": "OpenAI ha annunciato che da dicembre, sui piani Plus, Pro e Business, il limite d'uso di ChatGPT e di Codex sarà condiviso e misurato in token. Quanto se ne consuma dipende dal modello scelto e dal compito richiesto. Il saldo e gli orari di azzeramento si vedranno in Impostazioni, alla voce Utilizzo. Sul piano Business, se l'organizzazione ha comprato crediti, dopo aver finito il limite incluso l'uso può continuare attingendo a quei crediti.",
+      "note": "OpenAI non ha indicato la dimensione del budget; per i piani Free, Go, Enterprise ed Edu non risulta un annuncio analogo.",
+      "source": "Magnetic Social",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+    },
+    {
+      "k": "Sicurezza",
+      "title": "Con Codex, in un'ora e con meno di 200 dollari, trovata una falla grave in Java",
+      "summary": "La società Calif ha reso nota il 17 novembre «Java4Shell», una falla nel decodificatore Base64 di OpenJDK. Il ricercatore Quang Luong l'ha trovata in circa un'ora usando Codex di OpenAI, con una spesa sotto i 200 dollari; per un exploit funzionante sono servite circa due ore in più. Secondo Calif permette di eseguire codice senza autenticazione, con le impostazioni di base, su Keycloak, Jira, Confluence, Artifactory, Jenkins e PingFederate. Oracle ha rilasciato la correzione.",
+      "note": "Una testata cita un altro modello OpenAI al posto di Codex; la gravità varia da 8,1 a 9,2 a seconda della scala usata.",
+      "source": "The Update",
+      "url": "https://bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications"
+    },
+    {
+      "k": "Nvidia e Sec",
+      "title": "Nvidia, per il Wall Street Journal la Sec indaga sulle informazioni date agli investitori",
+      "summary": "Il Wall Street Journal ha riferito il 17 novembre, citando fonti informate, che la Sec ha aperto un accertamento civile su Nvidia dopo le dimissioni del fondatore Jensen Huang del 12 novembre. Si valuta se le comunicazioni agli investitori fossero fuorvianti; tra i punti segnalati c'è una riga sui ricavi da Singapore tolta dalle informative. Huang sarà ascoltato il 1° dicembre da tre commissioni della Camera Usa, e sono state avviate cause collettive di azionisti.",
+      "note": "Né la Sec né Nvidia hanno confermato: la notizia viene da fonti anonime riportate dalla stampa. Un accertamento civile non prova un illecito.",
+      "source": "The Update · 8020AI",
+      "url": "https://pymnts.com/legal/2026/sec-investigating-whether-nvidia-misled-investors"
+    },
+    {
+      "k": "App Microsoft",
+      "title": "Microsoft chiude l'app To Do il 30 giugno 2027 e ai privati dice di sceglierne un'altra",
+      "summary": "Microsoft ha annunciato che le app To Do per Windows, Mac, iOS, Android e web cesseranno il 30 giugno 2027. Le attività non passano da sole a Planner, che non supporta gli account personali: chi lo usa a titolo privato deve scegliere un'altra app. L'azienda promette uno strumento per esportare i dati prima della chiusura, ma non ha ancora dato istruzioni. Il servizio di base e le API verranno ritirati più avanti, con date ancora da comunicare.",
+      "note": "Esportare i dati non significa poterli importare altrove; XDA parla di uno strumento di importazione di Todoist, che non ho trovato confermato.",
+      "source": "XDA",
+      "url": "https://theregister.com/personal-tech/2026/11/19/microsoft-to-do-will-soon-become-microsoft-done/5310973"
+    },
+    {
+      "k": "Claude Design",
+      "title": "Claude Design entra nell'app Claude: il sito autonomo chiude il 14 dicembre",
+      "summary": "Anthropic ha portato Claude Design dentro l'app Claude e chiuderà il sito autonomo il 14 dicembre 2026; dopo quella data l'indirizzo rimanderà a Claude. Per ora si possono copiare i design system nella nuova versione, mentre le istruzioni per spostare i progetti arriveranno più avanti. Chat e commenti restano nella vecchia versione e vengono cancellati alla chiusura, e i link pubblici ai progetti smetteranno di funzionare. Anthropic spiega che mantenere due versioni rallentava le correzioni.",
+      "note": "Prima del 14 dicembre conviene salvare chat, commenti e file dei progetti. Per i clienti Enterprise la funzione è spenta di default.",
+      "source": "Why Try AI",
+      "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+    },
+    {
+      "k": "Musica e deepfake",
+      "title": "Sony Music: oltre 260 mila brani falsi con l'AI da rimuovere, il doppio di marzo",
+      "summary": "Sony Music ha detto al Financial Times di aver chiesto alle piattaforme, entro fine settembre, la rimozione di più di 260 mila brani generati con l'AI che imitano i suoi artisti, contro circa 135 mila a fine marzo. L'etichetta parla di un problema in crescita e di un'applicazione delle regole sempre più difficile. I dati non dicono quante richieste siano state accolte né a quali piattaforme siano andate, né separano le voci clonate dalle uscite attribuite a profili sbagliati.",
+      "note": "Il dato è cumulativo fino a fine settembre, non quello del solo ultimo mese come scriveva la newsletter.",
+      "source": "Mindstream",
+      "url": "https://www.musicweek.com/labels/read/report-sony-music-doubles-ai-deepfake-takedowns-to-more-than-260-000/"
+    },
+    {
+      "k": "Regole sull'AI",
+      "title": "Regno Unito: i deputati chiedono un'autorità che possa fermare i modelli AI pericolosi",
+      "summary": "Il 18 novembre la commissione Imprese, Innovazione, Scienza e Commercio della Camera dei Comuni ha raccomandato una legge su sicurezza dell'AI e un'autorità separata dall'AI Security Institute, con il potere di ritardare o vietare la messa in uso di modelli e di sospendere addestramento e test di quelli ad alto rischio. Il rapporto, nato dopo l'audizione di quattro grandi aziende, individua dieci lacune nell'approccio britannico.",
+      "note": "Sono raccomandazioni: servono una legge e una scelta del governo, che a settembre aveva respinto un'idea simile.",
+      "source": "The Update",
+      "url": "https://www.lexisnexis.co.uk/legal/news/business-innovation-science-trade-committee-recommends-statutory-ai-powers-rights-safeguards"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Sviluppo app",
+      "title": "Replit Missions",
+      "summary": "Modalità di Replit in cui si fissano obiettivo, budget e limiti d'azione; poi uno sciame di agenti AI pianifica, costruisce e collauda l'app. Un altro agente controlla il risultato rispetto ai criteri di successo e lo rimanda indietro se non basta. Lanciata il 17 novembre.",
+      "note": "Prezzi e disponibilità generale non sono stati pubblicati; il budget è un tetto di spesa, non una garanzia di riuscita.",
+      "source": "Why Try AI",
+      "url": "https://replit.com/missions"
+    },
+    {
+      "k": "E-commerce",
+      "title": "Store Designer",
+      "summary": "App per Shopify, di Obsess AI, che ridisegna il negozio partendo da una conversazione. Mostra le bozze sulle pagine reali prima di cambiare qualcosa e ogni intervento si può annullare. Il piano gratuito include 10 dollari di lavoro AI, una tantum.",
+      "note": "Per salvare serve il piano a consumo (10 dollari al mese più utilizzo), mentre la newsletter parlava di nessun canone mensile. Nessuna recensione sullo store.",
+      "source": "Mindstream",
+      "url": "https://apps.shopify.com/obsess-ai-store-designer-prod"
+    },
+    {
+      "k": "Sviluppo",
+      "title": "Stitch Loop",
+      "summary": "Agente di Google Labs che controlla un prodotto già online e cerca problemi di sicurezza, lentezza e accessibilità. Quando ne trova uno propone la correzione come richiesta di modifica su GitHub e non unisce nulla senza l'approvazione di una persona. C'è una lista d'attesa.",
+      "note": "Prezzi e disponibilità generale non indicati; non ci sono test indipendenti su quanti problemi trovi davvero.",
+      "source": "Beyond Intelligence",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/"
+    },
+    {
+      "k": "Modelli AI",
+      "title": "Strands Decider",
+      "summary": "Piccolo modello aperto di AWS che non scrive testi: sceglie tra opzioni, risponde sì o no oppure dà un punteggio, con un grado di sicurezza. Serve per smistare richieste con costi molto più bassi di un modello grande. Licenza Apache 2.0, si installa con pip.",
+      "note": "Il taglio di costo del 98% su un compito interno di Amazon è una cifra dichiarata da chi lo produce.",
+      "source": "The Code",
+      "url": "https://github.com/strands-labs/strands-decider"
+    },
+    {
+      "k": "Prospecting",
+      "title": "Explee",
+      "summary": "Agente che, partendo dal sito di un'azienda, cerca possibili clienti in un database di oltre 100 milioni di aziende e scrive e invia le email di contatto. La ricerca dei contatti è gratuita; ogni email inviata costa circa 4 centesimi.",
+      "note": "Numeri del database, costi e risultati sono dichiarati dall'azienda e le fonti danno cifre diverse.",
+      "source": "TAAFT",
+      "url": "https://explee.com/"
+    },
+    {
+      "k": "Slide",
+      "title": "Zoom Slides",
+      "summary": "Strumento di Zoom che trasforma trascrizioni di riunioni, documenti, appunti o una semplice descrizione in una presentazione, con note per chi parla e immagini generate. Si possono importare anche file .pptx.",
+      "note": "Le fonti parlano di anteprima: non ho trovato conferma dei piani che lo includono.",
+      "source": "The Best of AI",
+      "url": "https://www.zoom.com/en/products/ai-slides/"
+    },
+    {
+      "k": "Assistente",
+      "title": "readywhen",
+      "summary": "Assistente personale AI per titolari di piccole attività: raccoglie gli impegni presi in email, chiamate e messaggi, prepara solleciti e risposte e li tiene in attesa finché non li approvi. Si prova gratis e non richiede installazioni.",
+      "note": "Certificazioni e gratuità vengono dal sito del produttore; non ho trovato recensioni indipendenti.",
+      "source": "The Best of AI",
+      "url": "https://readywhen.ai/"
+    },
+    {
+      "k": "Dettatura",
+      "title": "Lemon",
+      "summary": "App che trasforma la voce in prompt chiari per ChatGPT, Claude o Cursor, scritti dove si trova il cursore. Una modalità separata trascrive i dettati togliendo esitazioni e intercalari. Il sito indica macOS e Windows.",
+      "note": "L'informativa dice che audio e schermate si conservano finché non si chiede la cancellazione: da leggere prima dell'uso. Sul piano gratuito le fonti non concordano.",
+      "source": "The Best of AI",
+      "url": "https://www.heylemon.ai/"
+    },
+    {
+      "k": "Assistente vendite",
+      "title": "Scout",
+      "summary": "Assistente AI di Spara per chi vende: lavora in Slack e via messaggi, legge email, CRM e registrazioni delle chiamate, segnala le occasioni di contatto, prepara il briefing del mattino e bozze di follow-up nel tuo stile. Il sito dice che si parte gratis.",
+      "note": "Il listino mostra piani da 3.750 dollari al mese e i messaggi di testo solo per Enterprise: i termini del piano gratuito vanno chiariti.",
+      "source": "Horizon AI",
+      "url": "https://www.spara.com/scout"
+    },
+    {
+      "k": "Privacy",
+      "title": "OpenRouter Zero Data Retention",
+      "summary": "Impostazione di privacy di OpenRouter: se attiva, le richieste passano solo da fornitori con una politica di conservazione zero dei dati. Serve a ridurre il rischio che i prompt vengano registrati da host intermedi, come nel caso emerso dalla ricerca di Dragos.",
+      "note": "Non tutti i fornitori rispettano il requisito più rigido, e nel test di Dragos un link è comparso altrove anche con la conservazione zero.",
+      "source": "8020AI",
+      "url": "https://openrouter.ai/docs/features/zdr"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "MotoGP",
+      "title": "Marc Márquez è campione del mondo MotoGP per la decima volta: gli è bastato l'ottavo posto",
+      "summary": "A Portimão, nel Gran Premio del Portogallo di domenica 22 novembre, Marc Márquez ha chiuso ottavo e ha vinto il Mondiale 2026 con una gara d'anticipo. È il suo decimo titolo in carriera e l'ottavo nella classe regina: supera Valentino Rossi, fermo a sette, e raggiunge Giacomo Agostini. La gara l'ha vinta Marco Bezzecchi. In classifica Márquez ha 439 punti, davanti a Jorge Martín (396) e Bezzecchi (394).",
+      "note": "Alcune fonti parlano di «ottavo titolo» riferendosi alla sola classe regina; i dieci titoli contano anche 125, Moto2 e MotoGP.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.tuttosport.com/news/moto/motomondiale/moto-gp/2026/11/22-152757560/marquez_campione_del_mondo_per_la_decima_volta_a_portimao_gli_basta_l_8_posto_vince_bezzecchi"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Via D'Amelio",
+      "title": "È morto Gianni De Gennaro, ex capo della Polizia indagato per depistaggio su via D'Amelio",
+      "summary": "Gianni De Gennaro, ex capo della Polizia, è morto sabato 21 novembre a 78 anni nella sua casa di campagna in provincia di Grosseto. Secondo le ricostruzioni si sarebbe tolto la vita. Era indagato dalla procura di Caltanissetta per depistaggio sulla strage di via D'Amelio, e il suo avvocato ha detto che non ha retto al peso dell'accusa. La procura di Grosseto ha aperto un fascicolo per istigazione al suicidio.",
+      "note": "Le testate non concordano su biglietti e lettere ai familiari; le indagini sono in corso.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.ilsole24ore.com/art/l-ex-capo-polizia-de-gennaro-si-e-ucciso-AJjfrJOC"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Procreazione assistita",
+      "title": "Nel 2024 in Italia 17.660 nati con la Pma, il 4,8%: senza accesso single e coppie di donne",
+      "summary": "Secondo i dati ministeriali, nel 2024 sono nati in Italia 17.660 bambini con la procreazione medicalmente assistita, il 4,8% dei circa 370 mila nati totali (erano 17.235 nel 2023). La legge 40 riserva l'accesso a coppie maggiorenni di sesso diverso, sposate o conviventi: le donne single e le coppie di donne ne restano escluse. Non esistono dati pubblici su quante persone restino fuori, un vuoto che il report dell'Osservatorio FemTech 2026 e l'Associazione Luca Coscioni hanno provato a colmare.",
+      "note": "Un'inchiesta citata da Open indica il 4,2%; qui il dato della Relazione al Parlamento. Il report dell'Osservatorio FemTech non l'ho trovato online.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.my-personaltrainer.it/news/procreazione-assistita-piu-nati-nel-2024-eta-materna-elevata-e-meno-embrioni-trasferiti-in-utero.html"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "In bici a Kyoto",
+      "title": "Roma-Kyoto in bici: 15 mila chilometri per arrivare nel giorno del compleanno della moglie",
+      "summary": "Leonardo Scarton, romano di 29 anni, ha pedalato per circa 15 mila chilometri da Roma a Kyoto, dove è arrivato l'8 novembre, giorno del compleanno della moglie Sayaka, giapponese. Ha spiegato di averlo fatto «per esplorare le persone», non solo i luoghi. La coppia si è conosciuta durante un Erasmus di lui in Giappone, e l'idea del viaggio risale al 2019, quando studiava lì.",
+      "note": "Date e chilometri vengono da Dilei e da un'intervista a Wanted in Rome; le fonti non concordano sulla durata del viaggio.",
+      "source": "Sky TG24 Insider",
+      "url": "https://dilei.it/bellastoria/leonardo-scarton-da-roma-a-kyoto-bici-per-amore/2894901/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Viaggi",
+      "title": "Viaggi: crescono la «gym-cation» e il detox digitale, secondo i rapporti di settore",
+      "summary": "Il rapporto Skyscanner sulle tendenze di viaggio 2027, presentato l'8 ottobre, mette in evidenza due filoni: la «gym-cation», cioè le vacanze pensate per restare in forma, e il «signal severance», cioè staccare da internet. Secondo il Sole 24 Ore il 65% dei millennial prenota più volentieri hotel con colazione sana e quasi quattro Gen Z su dieci cercano strutture con palestra; le ricerche di questo tipo riguardano soprattutto Bangkok, Mumbai, New York, Phuket e Seoul.",
+      "note": "Sono indagini di un portale di viaggi e un sondaggio riportato dal Sole 24 Ore: indicano interesse, non spese reali.",
+      "source": "Sky TG24 Insider",
+      "url": "https://en.ilsole24ore.com/art/gym-cation-a-trip-that-makes-you-feel-better-AJOpvMcB"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Mostre",
+      "title": "A Vicenza la mostra «Italia Germania», da Canova a Kiefer, fino al 2 maggio 2027",
+      "summary": "Alla Basilica Palladiana di Vicenza è aperta «Italia Germania. Pittura e scultura tra Ottocento e Novecento. Da Canova a Kiefer», curata da Gabriella Belli e Valerio Terraroli. Il percorso, con oltre 150 opere, ha come filo Goethe e il suo Viaggio in Italia e arriva ad artisti come Burri, Beuys, Baselitz, Richter e Kiefer. È la prima tappa della trilogia «Ispirazione Europa», che proseguirà con la Francia nel 2027 e la Spagna nel 2028.",
+      "note": "Le fonti danno 150 o 168 opere e un'apertura il 13 o il 14 novembre.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.finestresullarte.info/mostre/vicenza-italia-germania-prima-mostra-trilogia-ispirazione-europa"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Musica",
+      "title": "Kings of Leon: «O My Beloved», decimo album, è il primo prodotto interamente dalla band",
+      "summary": "Il decimo album dei Kings of Leon, «O My Beloved», è uscito il 6 novembre con tredici brani. È la prima volta che la band lo produce da sola: dopo «Can We Please Have Fun» del 2024, i musicisti hanno messo da parte le chitarre elettriche per strumenti più acustici. Caleb Followill dice che i brani tornano al tipo di canzoni che volevano scrivere prima di cambiare strada; i temi sono la famiglia, l'infanzia e la gratitudine.",
+      "note": "Dati sull'album da RadioX e altre testate musicali; Sky TG24 Insider ha pubblicato un'intervista alla band.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.radiox.co.uk/artists/kings-of-leon/announce-10th-album-o-my-beloved-new-single-my-whole-world/"
+    }
+  ]
+}
