@@ -1,0 +1,235 @@
+{
+  "date": "2026-11-24",
+  "edition": "mattina",
+  "newsletters": 27,
+  "news": [
+    {
+      "k": "Nvidia e Huang",
+      "title": "Nvidia reintegra Jensen Huang come Ceo meno di due settimane dopo le dimissioni",
+      "summary": "Il 23 novembre il consiglio di Nvidia ha reintegrato Jensen Huang come presidente, amministratore delegato e consigliere. Il presidente del consiglio, Harvey Jones, ha detto di ritenerlo la persona giusta per guidare l'azienda e che il suo ritorno non pone rischi per la sicurezza nazionale. L'indagine interna su Huang prosegue. Colette Kress, che guidava l'azienda ad interim, resta direttore finanziario. Le azioni sono salite di circa il 30% prima dell'apertura di Borsa.",
+      "note": "Il voto unanime e il rialzo in Borsa sono riportati dalle newsletter; l'estratto del documento Sec che ho visto non indica i voti.",
+      "source": "Horizon AI · Humans at Magica",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+      "k": "Congresso e AI",
+      "title": "Camera Usa: nasce un gruppo bipartisan per scrivere leggi sui rischi dell'AI",
+      "summary": "Il 19 novembre i deputati Whitesides e Beyer (democratici) e Moran (repubblicano) hanno lanciato l'AI Safety and Innovation Caucus. Viene presentato come il primo gruppo del Congresso dedicato ai rischi per la sicurezza dell'AI avanzata: vuole scrivere e sostenere leggi, mantenendo la leadership americana. Prevede una «risposta rapida» agli incidenti, riunendo sviluppatori, esperti e funzionari per informare i parlamentari. Tra i 26 fondatori, sette sono repubblicani.",
+      "note": "È un gruppo di parlamentari, non una commissione: da solo non approva leggi. Le fonti danno numeri diversi sui membri.",
+      "source": "Mindstream",
+      "url": "https://therecord.media/lawmakers-launch-new-ai-safety-caucus"
+    },
+    {
+      "k": "Meta e clima",
+      "title": "Meta, emissioni +45% con l'AI: l'obiettivo zero emissioni nette al 2030 è in revisione",
+      "summary": "Il rapporto di sostenibilità 2026 di Meta dice che nel 2025 le emissioni sono salite del 45%, a 11,8 milioni di tonnellate di CO2 equivalente, per la crescita dell'infrastruttura AI. Il consumo di elettricità è aumentato di circa il 35%. Meta sta rivedendo l'obiettivo di arrivare a zero emissioni nette nel 2030 e non ha indicato una nuova data. Il rapporto ammette che potrebbe usare centrali a gas per i centri dati, quando la rete non fornisce corrente abbastanza in fretta.",
+      "note": "In Louisiana l'azienda elettrica Entergy ha in progetto sette unità a gas, oltre 5.200 megawatt, per i centri dati di Meta; la newsletter parlava invece di sette nuovi centri dati.",
+      "source": "Mindstream",
+      "url": "https://axios.com/2026/11/19/meta-ai-emissions-rise"
+    },
+    {
+      "k": "Limiti all'AI",
+      "title": "OpenAI, il capo scienziato propone soglie comuni per fermare i modelli più avanzati",
+      "summary": "Secondo la newsletter The Rundown, Jakub Pachocki, capo scienziato di OpenAI, ha pubblicato un testo in cui propone di misurare i progressi con la «perplessità logaritmica», cioè quanto bene un modello prevede la parola successiva: più è bassa, meglio è. Lega le nuove capacità in sicurezza informatica e matematica a valori sotto 0,8, contro circa 0,99 del primo ChatGPT, e dice che un modello interno non rilasciato è intorno a 0,73. Chiede limiti comuni: i laboratori si fermerebbero a soglie concordate, finché non sono pronti i controlli di sicurezza.",
+      "note": "Non ho trovato il testo originale: soglie e cifre vengono da The Rundown e Humans at Magica. È una proposta, non un accordo tra laboratori.",
+      "source": "The Rundown AI · Humans at Magica",
+      "url": null
+    },
+    {
+      "k": "Sicurezza agenti",
+      "title": "Google costruisce un «internet specchio» per mettere alla prova gli agenti AI di Chrome",
+      "summary": "Il 19 novembre il team di sicurezza di Chrome ha descritto la «Mirror Dimension», un ambiente chiuso con centinaia di siti finti di social, acquisti e banche, dove provare gli agenti che navigano al posto dell'utente. L'agente usa un Chrome senza schermo dentro un'area isolata e ogni prova parte dallo stesso stato pulito. Google dice di generare così più di mille tentativi di attacco al giorno, oltre trenta volte il ritmo manuale. Il post non parla di un rilascio pubblico.",
+      "note": "Google non ha pubblicato quanto spesso gli agenti resistono agli attacchi: le cifre sono sue.",
+      "source": "The Hustle",
+      "url": "https://blog.google/security/mirror-dimension-for-agents/"
+    },
+    {
+      "k": "Occhiali Apple",
+      "title": "Apple, secondo Bloomberg: occhiali smart senza schermo, presentazione a giugno 2027",
+      "summary": "Il giornalista di Bloomberg Mark Gurman scrive che Apple presenterà i suoi primi occhiali smart al WWDC di giugno 2027. Il primo modello non avrebbe uno schermo: userebbe fotocamere, microfoni e altoparlanti e si comanderebbe con Siri, che grazie alle fotocamere risponderebbe a domande su ciò che si ha intorno. Dipenderebbe dalla nuova Siri di iOS 27. Ci sarebbero almeno quattro modelli di montatura e la vendita arriverebbe più avanti.",
+      "note": "È un'indiscrezione: Apple non ha confermato. Le fonti non concordano sulla data di vendita.",
+      "source": "The Update",
+      "url": "https://macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri"
+    },
+    {
+      "k": "Sorveglianza",
+      "title": "Hong Kong, la polizia attiva il riconoscimento facciale sulla rete di telecamere",
+      "summary": "La polizia di Hong Kong ha attivato il riconoscimento facciale basato sull'AI nella rete di telecamere «Smart View». Oggi le telecamere sono circa cinquemila e il piano è arrivare a sessantamila entro il 2028. La polizia dice che la funzione non girerà su tutte insieme, perché richiede molta potenza di calcolo. Sono in corso trattative per collegare anche gli impianti dei centri commerciali privati. Secondo la polizia, dal 2024 la rete ha aiutato a risolvere quasi 2.200 casi e a fare oltre 2.800 arresti.",
+      "note": "Le fonti parlano di un numero di telecamere fra 4.000 e 5.000. I risultati sono dichiarati dalla polizia.",
+      "source": "The Update",
+      "url": "https://www.khaleejtimes.com/asia/hong-kong-ai-facial-recognition-across-cctv-network"
+    },
+    {
+      "k": "Robot e dati",
+      "title": "Humyn Labs raccoglie 47 milioni per filmare persone al lavoro e addestrare i robot",
+      "summary": "La società indiana Humyn Labs, di Bengaluru, ha chiuso un round di serie A da 47 milioni di dollari: 26 milioni in capitale, guidati da Accel, e 21 di debito. Vende a imprese di robotica e AI, soprattutto americane, video di persone che svolgono compiti quotidiani, ripresi con un dispositivo a due camere in più di venti Paesi. Servono a insegnare ai robot lavori fisici. L'azienda dichiara ricavi annualizzati di 50 milioni di dollari in sei mesi.",
+      "note": "I 50 milioni sono un dato dichiarato dalla società: un'altra fonte parla di circa 10 milioni in sette mesi. Restano dubbi su consenso e privacy.",
+      "source": "The Hustle",
+      "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/"
+    },
+    {
+      "k": "Salute e AI",
+      "title": "Helios, startup di Y Combinator, dice di prevedere malattie gravi da una goccia di sangue",
+      "summary": "Helios, startup di Boston sostenuta da Y Combinator, è uscita dalla fase riservata con un test che misura oltre mille proteine in una goccia di sangue. Un modello di AI le usa per stimare il rischio di malattie come insufficienza cardiaca, Alzheimer e tumori del sangue. I fondatori scherzano sul paragone con Theranos, l'azienda dei falsi test del sangue: hanno comprato un indirizzo web che porta al loro sito.",
+      "note": "Non ho trovato dati clinici indipendenti: un legame fra proteine e rischio non dimostra che una persona si ammalerà.",
+      "source": "The Hustle",
+      "url": "https://techstartups.com/?p=140596"
+    },
+    {
+      "k": "Robot Disney",
+      "title": "Disney e AWS presentano tre droidi di Star Wars che reagiscono agli ospiti con l'AI",
+      "summary": "Il 18 novembre Disney Imagineering e AWS hanno mostrato tre personaggi animatronici di Star Wars, chiamati Anzellan, che con telecamere e microfoni notano gli ospiti e gli altri personaggi e rispondono in tempo reale. I modelli di AI girano su Amazon Bedrock. I personaggi debutteranno in pubblico a re:Invent, a Las Vegas, dal 30 novembre al 4 dicembre; Disney non ha detto quando arriveranno nei parchi.",
+      "note": "Le fonti non concordano su quanto improvvisino: la versione più documentata è che le battute siano scritte prima e l'AI scelga quale usare.",
+      "source": "TAAFT",
+      "url": "https://thenextweb.com/news/star-wars-animatronics-disney-aws-ai-anzellans"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Video musicali",
+      "title": "Suno Visuals",
+      "summary": "Funzione di Suno, lanciata il 17 novembre, che trasforma le canzoni della tua libreria in video con il testo, copertine e clip fino a 15 secondi con il labiale a tempo. Filtri bloccano volti di artisti e personaggi protetti; i video hanno una filigrana nascosta.",
+      "note": "Per ora c'è solo il sito; le app arriveranno senza data. Usa crediti separati da quelli delle canzoni.",
+      "source": "Why Try AI",
+      "url": "https://suno.com/blog/introducing-visuals"
+    },
+    {
+      "k": "Video con avatar",
+      "title": "HeyGen Avatar 6",
+      "summary": "Modello di HeyGen che crea un video con una persona che parla partendo da una sola foto e da una registrazione audio, fino a 2K di qualità. Per l'azienda non ci sono limiti di durata. Per un avatar personale servono almeno 15 secondi di registrazione.",
+      "note": "L'assenza di limiti di durata è dichiarata da HeyGen: i test indipendenti hanno riguardato solo clip brevi. La versione Turbo è nei piani a pagamento.",
+      "source": "Why Try AI",
+      "url": "https://www.heygen.com/models/heygen-avatar-6"
+    },
+    {
+      "k": "Appunti e siti",
+      "title": "Gemini Notebook",
+      "summary": "Servizio di Google dove raccogli documenti, note e ricerche in un taccuino. Dal 16 novembre può trasformarli in siti interattivi, come tabelle periodiche, cruscotti con dati di vendita o tracciati di scadenze, da condividere con altri. Per ora solo da web.",
+      "note": "Prezzi, limiti d'uso e modello usato non sono indicati nell'annuncio di Google.",
+      "source": "Why Try AI",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "Perplexity Computer",
+      "summary": "Agente di Perplexity che esegue compiti lunghi al posto tuo. Il nuovo livello «Multiagent» affida il lavoro a un gruppo di agenti, fino a 16, che usano modelli diversi in parallelo e si controllano a vicenda.",
+      "note": "Il livello Multiagent è per gli abbonati Max e solo dal web. Le competenze personali citate dalla newsletter non le ho trovate.",
+      "source": "Why Try AI",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-computer-multiagent"
+    },
+    {
+      "k": "File tra dispositivi",
+      "title": "LocalSend",
+      "summary": "App gratuita e open source per mandare file e messaggi ai dispositivi vicini sulla stessa rete, senza internet e senza passare da server. Funziona su Windows, Mac, Linux, Android e iOS, con trasferimenti cifrati.",
+      "note": "Se un dispositivo non compare, sul router va disattivato l'isolamento dei dispositivi.",
+      "source": "XDA",
+      "url": "https://github.com/localsend/localsend"
+    },
+    {
+      "k": "Video pubblicitari",
+      "title": "Creatify",
+      "summary": "Piattaforma che crea video pubblicitari: si parte dal link di un prodotto e si ottengono diverse versioni dell'annuncio, con avatar e voci in più lingue. Pensata per negozi online e pubblicità sui social.",
+      "note": "Prezzi non indicati; i numeri sull'uso, come i 15 milioni di annunci creati, sono dichiarati dall'azienda.",
+      "source": "Horizon AI",
+      "url": "https://creatify.ai/"
+    },
+    {
+      "k": "Studio",
+      "title": "Gauth",
+      "summary": "App di studio con AI: fotografi un esercizio e ti spiega la soluzione, anche con un tutor vocale e una lavagna. Trasforma appunti, audio o lezioni in quiz e schede di ripasso. Copre matematica, fisica, chimica e biologia.",
+      "note": "È gratuita con acquisti: gli abbonamenti Plus e Super cambiano da Paese a Paese. Le promesse di precisione sono dell'azienda.",
+      "source": "Horizon AI",
+      "url": "https://www.gauthmath.com/"
+    },
+    {
+      "k": "Immagini AI",
+      "title": "Ideogram",
+      "summary": "Generatore di immagini noto per il testo scritto bene dentro le immagini. La versione 4.6, del 19 novembre, crea e modifica immagini fino a 4096 per 4096 pixel e si usa anche tramite piattaforme come fal.ai e Runware.",
+      "note": "La data e i dati sulla 4.6 vengono dalle piattaforme che la ospitano: non ho trovato la scheda ufficiale.",
+      "source": "The Rundown AI",
+      "url": "https://ideogram.ai/"
+    },
+    {
+      "k": "Modelli AI",
+      "title": "Qwen4-Max",
+      "summary": "Modello di Alibaba presentato il 16 novembre come il più capace della famiglia Qwen, descritto come un «collega AI» per lavoro, creatività e ricerca. Punta su programmazione e ragionamento visivo e accetta testo, immagini e video.",
+      "note": "Le fonti non concordano su pesi scaricabili e licenza; le prestazioni sono dichiarate da Alibaba.",
+      "source": "Why Try AI",
+      "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Coppa Davis",
+      "title": "Coppa Davis a Bologna: l'Italia esordisce mercoledì con la Corea del Sud, senza Sinner",
+      "summary": "A Bologna sono iniziate le finali di Coppa Davis. L'Italia, che ha vinto le ultime tre edizioni, esordisce mercoledì 25 alle 16 contro la Corea del Sud nei quarti; in semifinale, venerdì 27, affronterebbe la vincente di Cechia-Canada. Jannik Sinner non c'è: secondo Sky Sport Insider si opera al ginocchio destro in Finlandia e rientrerà tra tre-quattro mesi. Il ct Volandri avrebbe richiamato Matteo Berrettini al posto di Simone Bolelli.",
+      "note": "L'operazione e il rientro sono riportati da Sky Sport Insider: non li ho trovati in altre fonti. Il cambio con Berrettini non è confermato altrove.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.corrieredellosport.it/news/tennis/2026/09/24-151436724/coppa_davis_programma_finals_bologna_quando_gioca_l_italia"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Clima",
+      "title": "Cop31 chiude senza accordo: l'Europa si oppone a un testo senza i combustibili fossili",
+      "summary": "Dopo due settimane di trattative e una lunga notte di negoziati, la Cop31 si è chiusa senza intesa: non c'è stato il consenso per approvare il documento politico finale. L'Europa si è opposta a un testo che non nominava esplicitamente i combustibili fossili, già assenti dalla bozza del 19 novembre. Secondo un commento di Sky TG24 Insider, un accordo senza quel riferimento sarebbe stato peggio, e il fallimento almeno mostra chi blocca e come.",
+      "note": "L'esito finale viene da Sky TG24 Insider: non ho trovato altre fonti. La bozza senza combustibili fossili del 19 novembre è confermata.",
+      "source": "Sky TG24 Insider",
+      "url": null
+    },
+    {
+      "tag": "Attualità",
+      "k": "Fine vita",
+      "title": "Caso Oppelli: la Procura di Trieste chiede l'archiviazione per Cappato e tre attivisti",
+      "summary": "La Procura di Trieste ha chiesto di archiviare il procedimento per aiuto al suicidio contro Marco Cappato, responsabile di Soccorso Civile, e gli attivisti Matteo D'Angelo, Felicetta Maltese e Claudio Stellari. Il 30 luglio 2025 avevano aiutato Martina Oppelli, triestina malata di sclerosi multipla, a raggiungere la Svizzera, dove è morta. Una richiesta di archiviazione non chiude da sola il procedimento.",
+      "note": "La notizia viene dalla newsletter del Messaggero Veneto: non ho trovato un altro articolo che riporti la richiesta.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Arte",
+      "title": "Roma, la mostra per gli 80 anni di Marina Abramović alla Galleria Nazionale d'Arte Moderna",
+      "summary": "Dal 17 novembre la Galleria Nazionale d'Arte Moderna e Contemporanea di Roma ospita «Historical Works and Transforming Energy», per gli 80 anni dell'artista e mezzo secolo di carriera. Il percorso unisce opere storiche della performance, come «Imponderabilia», presentata a Bologna nel 1977, e «Transitory Objects» interattivi. Arriva da Venezia in versione ampliata e resterà aperta per tutto l'inverno e l'inizio della primavera.",
+      "note": "Sky TG24 Insider parla di duecento opere: non ho trovato conferme ufficiali del numero.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.finestresullarte.info/mostre/marina-abramovic-roma-alla-gnamc-arrivano-opere-storiche-transitory-objects"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Psicologia",
+      "title": "Rimpianti: nel lungo periodo pesano di più le cose non fatte, dice uno studio del 1995",
+      "summary": "Nel 1995 gli psicologi Thomas Gilovich e Victoria Medvec, della Cornell, pubblicarono su Psychological Review uno studio sui rimpianti. La loro tesi: nel breve periodo ci si pente soprattutto di ciò che si è fatto, a distanza di anni di ciò che non si è fatto, perché il dolore di un errore si attenua più in fretta di quello di un'occasione persa. Lo ricorda la newsletter Superinteressante, insieme al «test degli 80 anni» attribuito a Jeff Bezos.",
+      "note": "Il risultato è stato discusso: Kahneman parlava di due tipi diversi di rimpianto, e una replica ha dato esiti misti.",
+      "source": "Superinteressante",
+      "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/1995/the-experience-of-regret-what-where-when-and-why/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Black Friday",
+      "title": "Il Black Friday dello shopping non nasce dal crollo dell'oro del 1869",
+      "summary": "Il 24 settembre 1869 un tentativo di accaparrare l'oro, guidato da Jay Gould e James Fisk, fallì e fece crollare i prezzi dopo che il Tesoro mise oro sul mercato: quella crisi fu chiamata «Black Friday». Il venerdì dopo il Ringraziamento ha un'origine diversa: negli anni Cinquanta alcuni dirigenti di fabbriche iniziarono a usare il nome, e circa dieci anni dopo i vigili di Filadelfia lo usavano per i turni lunghi e il traffico caotico. La spiegazione dei conti «in nero» è arrivata solo negli anni Ottanta.",
+      "note": "The Hustle lega il nome dello shopping al 1869; le fonti che ho trovato parlano di due storie diverse. Il ruolo dei vigili è documentato da una sola fonte.",
+      "source": "The Hustle",
+      "url": "https://www.dictionary.com/e/black-friday/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Moda su richiesta",
+      "title": "unspun, la moda tessuta su richiesta: accordo con l'indiana Arvind per produrla",
+      "summary": "La startup unspun fa abiti con macchine che tessono capi tridimensionali direttamente dal filato, senza cuciture, per produrre solo ciò che viene ordinato. Il sistema si chiama OneWeave. Tra i partner c'è Walmart e, secondo un annuncio del 10 novembre, il gruppo tessile indiano Arvind, per portarlo nella produzione commerciale. Oggi si concentra sui pantaloni. La newsletter ricorda che negli Usa i vestiti finiti in discarica sono passati da 1,3 milioni di tonnellate nel 1960 a più di 9 nel 2018.",
+      "note": "Le promesse su tempi e sprechi sono dell'azienda: non ho trovato verifiche indipendenti.",
+      "source": "The Hustle",
+      "url": "https://fashionunited.com/news/business/unspun-and-arvind-partner-to-scale-yarn-to-garment-3d-weaving/2026111075651"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Riciclo sportivo",
+      "title": "Corde da tennis usate trasformate in magliette: la startup LET della Boston University",
+      "summary": "LET, nata fra studenti di tennis della Boston University e prima chiamata Orobor, raccoglie corde di poliestere usate da tornei, circoli e negozi e le ricicla in granuli che diventano fibra per abbigliamento sportivo. Ha più di cento punti di raccolta nel mondo e il torneo di Winston-Salem l'ha scelta come partner per il riciclo. Ha presentato una prima collezione di magliette ed è fra le ottanta finaliste dell'Hult Prize, su oltre 18.000 squadre.",
+      "note": "Le cifre vengono da pagine dell'università e della startup. La newsletter parla di sette Paesi: non l'ho trovato confermato.",
+      "source": "The Hustle",
+      "url": "https://www.bu.edu/innovate/profile/let/"
+    }
+  ]
+}
