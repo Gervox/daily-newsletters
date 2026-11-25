@@ -1,235 +1,234 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "edition": "mattina",
-  "newsletters": 27,
+  "newsletters": 28,
   "news": [
     {
-      "k": "Nvidia e Huang",
-      "title": "Nvidia reintegra Jensen Huang come Ceo meno di due settimane dopo le dimissioni",
-      "summary": "Il 23 novembre il consiglio di Nvidia ha reintegrato Jensen Huang come presidente, amministratore delegato e consigliere. Il presidente del consiglio, Harvey Jones, ha detto di ritenerlo la persona giusta per guidare l'azienda e che il suo ritorno non pone rischi per la sicurezza nazionale. L'indagine interna su Huang prosegue. Colette Kress, che guidava l'azienda ad interim, resta direttore finanziario. Le azioni sono salite di circa il 30% prima dell'apertura di Borsa.",
-      "note": "Il voto unanime e il rialzo in Borsa sono riportati dalle newsletter; l'estratto del documento Sec che ho visto non indica i voti.",
-      "source": "Horizon AI · Humans at Magica",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+      "k": "Cybersicurezza",
+      "title": "CrowdStrike compra Zscaler per circa 44 miliardi di dollari, tutto in azioni",
+      "summary": "Il 23 novembre CrowdStrike ha annunciato l'accordo per acquistare Zscaler, azienda di sicurezza informatica nel cloud, con un'operazione interamente in azioni da circa 43,9 miliardi di dollari. Gli azionisti di Zscaler riceveranno 1,135 azioni CrowdStrike per ogni azione posseduta, con un premio di circa il 34% rispetto all'ultima chiusura prima dell'annuncio. L'accordo non è ancora concluso: servono il voto degli azionisti e il via libera delle autorità.",
+      "note": "Termini dichiarati dalle due aziende nei documenti depositati alla Sec. I tempi di chiusura, circa un anno, vengono dalla newsletter The Update.",
+      "source": "The Update",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm"
     },
     {
-      "k": "Congresso e AI",
-      "title": "Camera Usa: nasce un gruppo bipartisan per scrivere leggi sui rischi dell'AI",
-      "summary": "Il 19 novembre i deputati Whitesides e Beyer (democratici) e Moran (repubblicano) hanno lanciato l'AI Safety and Innovation Caucus. Viene presentato come il primo gruppo del Congresso dedicato ai rischi per la sicurezza dell'AI avanzata: vuole scrivere e sostenere leggi, mantenendo la leadership americana. Prevede una «risposta rapida» agli incidenti, riunendo sviluppatori, esperti e funzionari per informare i parlamentari. Tra i 26 fondatori, sette sono repubblicani.",
-      "note": "È un gruppo di parlamentari, non una commissione: da solo non approva leggi. Le fonti danno numeri diversi sui membri.",
-      "source": "Mindstream",
-      "url": "https://therecord.media/lawmakers-launch-new-ai-safety-caucus"
+      "k": "Agenti per il codice",
+      "title": "Anthropic lancia Claude Ship: agenti che rivedono, correggono e approvano il codice",
+      "summary": "Il 23 novembre Anthropic ha presentato Claude Ship, tre agenti per le modifiche al codice su GitHub. Code Review, già disponibile, cerca e verifica gli errori. PR Steward sistema controlli falliti e conflitti e spiega come annullare ogni correzione. Claude Approvals approva le modifiche di routine seguendo regole scritte dal team, che decide quando serve una persona. Gli ultimi due sono in beta per i piani Team ed Enterprise.",
+      "note": "Si paga a consumo e non è disponibile con conservazione dei dati zero, HIPAA o chiavi di cifratura gestite dal cliente. Anthropic avverte che l'AI può non vedere bug o falle e consiglia di partire in modalità solo osservazione.",
+      "source": "Horizon AI · The Code",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship"
     },
     {
-      "k": "Meta e clima",
-      "title": "Meta, emissioni +45% con l'AI: l'obiettivo zero emissioni nette al 2030 è in revisione",
-      "summary": "Il rapporto di sostenibilità 2026 di Meta dice che nel 2025 le emissioni sono salite del 45%, a 11,8 milioni di tonnellate di CO2 equivalente, per la crescita dell'infrastruttura AI. Il consumo di elettricità è aumentato di circa il 35%. Meta sta rivedendo l'obiettivo di arrivare a zero emissioni nette nel 2030 e non ha indicato una nuova data. Il rapporto ammette che potrebbe usare centrali a gas per i centri dati, quando la rete non fornisce corrente abbastanza in fretta.",
-      "note": "In Louisiana l'azienda elettrica Entergy ha in progetto sette unità a gas, oltre 5.200 megawatt, per i centri dati di Meta; la newsletter parlava invece di sette nuovi centri dati.",
-      "source": "Mindstream",
-      "url": "https://axios.com/2026/11/19/meta-ai-emissions-rise"
+      "k": "OpenAI OpenWorks",
+      "title": "OpenWorks: OpenAI paga fino a 8.000 dollari al mese chi porta l'AI nelle piccole imprese",
+      "summary": "OpenAI ha avviato OpenWorks, un programma pilota che recluta esperti di AI in 20 comunità degli Stati Uniti. I partner, che sono collaboratori esterni, ricevono fino a 8.000 dollari al mese per aiutare ristoranti, negozi, fabbriche e servizi indipendenti a usare l'AI e per tenere un laboratorio al mese. Le imprese partecipanti ricevono assistenza gratuita e tre mesi di ChatGPT Business; sono escluse quelle di software, finanziate da venture capital o controllate da fondi di private equity.",
+      "note": "Impegno minimo indicato da OpenAI: quattro giornate piene al mese più un laboratorio. Per The Rundown AI 15 delle 20 città sono nel Midwest o nel Sud: non l'ho verificato.",
+      "source": "The Rundown AI · What's Up in AI",
+      "url": "https://openai.com/openworks/"
     },
     {
-      "k": "Limiti all'AI",
-      "title": "OpenAI, il capo scienziato propone soglie comuni per fermare i modelli più avanzati",
-      "summary": "Secondo la newsletter The Rundown, Jakub Pachocki, capo scienziato di OpenAI, ha pubblicato un testo in cui propone di misurare i progressi con la «perplessità logaritmica», cioè quanto bene un modello prevede la parola successiva: più è bassa, meglio è. Lega le nuove capacità in sicurezza informatica e matematica a valori sotto 0,8, contro circa 0,99 del primo ChatGPT, e dice che un modello interno non rilasciato è intorno a 0,73. Chiede limiti comuni: i laboratori si fermerebbero a soglie concordate, finché non sono pronti i controlli di sicurezza.",
-      "note": "Non ho trovato il testo originale: soglie e cifre vengono da The Rundown e Humans at Magica. È una proposta, non un accordo tra laboratori.",
+      "k": "Google e i tuoi dati",
+      "title": "Google collega la modalità AI della Ricerca a Wallet, Drive e app Gemini",
+      "summary": "Il 23 novembre Google ha ampliato Personal Intelligence nella modalità AI della Ricerca. Chi lo sceglie può collegare da subito Google Wallet, di cui l'AI può solo leggere i dati senza muovere denaro. Drive, con documenti, fogli e PDF, e l'app Gemini arriveranno nelle prossime settimane. I collegamenti sono facoltativi e si possono disattivare in qualsiasi momento dalle impostazioni di personalizzazione della Ricerca.",
+      "note": "Alcune newsletter scrivono che Drive è già attivo: per Google arriverà nelle prossime settimane. Non ho trovato date per l'Italia: le espansioni precedenti riguardavano gli utenti negli Stati Uniti.",
+      "source": "Horizon AI · The Update",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+    },
+    {
+      "k": "Amazon e Decart",
+      "title": "Amazon vicina all'acquisto di Decart per circa 7 miliardi, ma senza conferme ufficiali",
+      "summary": "Secondo le newsletter Amazon sta per comprare Decart, startup israeliana che ottimizza i modelli di AI: il team passerebbe ad Amazon per farli girare in modo più veloce ed economico sui suoi chip Trainium, in concorrenza con Nvidia. Le cifre divergono: Humans at Magica parla di 7,5 miliardi di dollari, mentre le notizie del Wall Street Journal di ottobre riferivano di trattative per circa 7 miliardi. Nessuna delle due aziende ha confermato.",
+      "note": "Vaibhav Sisinty scrive che l'accordo è vicino ma non confermato. Non ho trovato un annuncio ufficiale di Amazon.",
+      "source": "Humans at Magica · Vaibhav Sisinty",
+      "url": "https://www.techrepublic.com/article/news-amazon-decart-ai-acquisition-talks/"
+    },
+    {
+      "k": "Sicurezza Linux",
+      "title": "Cisco e OpenAI presentano Shirudo: scudi temporanei per Linux in attesa della correzione",
+      "summary": "Il 23 novembre Cisco e OpenAI hanno presentato Shirudo, un progetto open source per proteggere i sistemi Linux in funzione mentre si prepara la correzione di una falla. Agenti AI individuano la vulnerabilità e scrivono uno «scudo», un piccolo programma firmato che blocca lo sfruttamento senza fermare il servizio né riavviare il server. Chi gestisce il sistema approva ogni scudo, che viene ritirato quando arriva la correzione definitiva.",
+      "note": "Il progetto è ancora in fase pre-release su GitHub e richiede un kernel con modifiche specifiche e un modulo TPM 2.0. Le prove su falle Java e PHP sono dichiarate dalle aziende.",
+      "source": "The Code · The Update",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
+    },
+    {
+      "k": "Meta, Alexandr Wang",
+      "title": "Alexandr Wang, capo AI di Meta: «la superintelligenza sta arrivando», serve cambiare rotta",
+      "summary": "Secondo The Rundown AI e Humans at Magica, Alexandr Wang, responsabile dell'AI di Meta, ha pubblicato su X un saggio in cui scrive che «la superintelligenza sta arrivando». Cita l'aiuto di Claude nella dimostrazione dell'ipotesi di Riemann, prevede modelli presto «sovrumani» nel migliorare se stessi e chiede all'industria «azioni molto diverse» dal percorso attuale, perché la società non accetti un «passaggio di consegne» all'AI.",
+      "note": "Non ho trovato il testo originale: contenuti e citazioni vengono da due newsletter. Sono parole di un dirigente, non decisioni di Meta.",
       "source": "The Rundown AI · Humans at Magica",
       "url": null
     },
     {
-      "k": "Sicurezza agenti",
-      "title": "Google costruisce un «internet specchio» per mettere alla prova gli agenti AI di Chrome",
-      "summary": "Il 19 novembre il team di sicurezza di Chrome ha descritto la «Mirror Dimension», un ambiente chiuso con centinaia di siti finti di social, acquisti e banche, dove provare gli agenti che navigano al posto dell'utente. L'agente usa un Chrome senza schermo dentro un'area isolata e ogni prova parte dallo stesso stato pulito. Google dice di generare così più di mille tentativi di attacco al giorno, oltre trenta volte il ritmo manuale. Il post non parla di un rilascio pubblico.",
-      "note": "Google non ha pubblicato quanto spesso gli agenti resistono agli attacchi: le cifre sono sue.",
-      "source": "The Hustle",
-      "url": "https://blog.google/security/mirror-dimension-for-agents/"
+      "k": "Calcolo quantistico",
+      "title": "Google: agenti AI scrivono algoritmi quantistici con prova di correttezza e costi ridotti",
+      "summary": "Ricercatori di Google DeepMind e Google Quantum AI hanno fatto lavorare squadre di agenti AI su algoritmi quantistici: i programmi sono accompagnati da dimostrazioni di correttezza e di costo verificate da un computer. Secondo lo studio le risorse necessarie si riducono di circa 10,9 volte per una simulazione legata alla fusione nucleare, 8 volte per la fotochimica e 2,5 volte per un modello del metabolismo dei farmaci.",
+      "note": "Lo studio è del 10 novembre e le newsletter lo riprendono ora. I risultati sono degli autori e il codice non è ancora pubblico: le simulazioni complete richiedono ancora molte più risorse di quelle previste per i primi computer quantistici a prova di errore.",
+      "source": "Humans at Magica · The Rundown AI",
+      "url": "https://thequantuminsider.com/2026/11/10/google-researchers-use-ai-and-mathematical-proofs-to-cut-quantum-computing-requirements/"
     },
     {
-      "k": "Occhiali Apple",
-      "title": "Apple, secondo Bloomberg: occhiali smart senza schermo, presentazione a giugno 2027",
-      "summary": "Il giornalista di Bloomberg Mark Gurman scrive che Apple presenterà i suoi primi occhiali smart al WWDC di giugno 2027. Il primo modello non avrebbe uno schermo: userebbe fotocamere, microfoni e altoparlanti e si comanderebbe con Siri, che grazie alle fotocamere risponderebbe a domande su ciò che si ha intorno. Dipenderebbe dalla nuova Siri di iOS 27. Ci sarebbero almeno quattro modelli di montatura e la vendita arriverebbe più avanti.",
-      "note": "È un'indiscrezione: Apple non ha confermato. Le fonti non concordano sulla data di vendita.",
-      "source": "The Update",
-      "url": "https://macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri"
+      "k": "Grok e deepfake",
+      "title": "Virginia e Oregon fanno causa a SpaceX per i deepfake sessuali creati con Grok",
+      "summary": "Secondo quattro newsletter, gli Stati della Virginia e dell'Oregon hanno fatto causa a SpaceX, di cui fa parte xAI, l'azienda di Grok. L'accusa è di aver permesso agli utenti di creare e diffondere immagini sessuali false di persone reali, anche minorenni, senza protezioni adeguate. A gennaio 35 procuratori generali americani, tra cui quelli dei due Stati, avevano già chiesto a xAI di fermare questi contenuti.",
+      "note": "Non ho trovato gli atti della causa. In ottobre SpaceX aveva comunicato che la Virginia valutava un'azione legale; per l'Oregon trovo solo la lettera di gennaio.",
+      "source": "The Rundown AI · Humans at Magica",
+      "url": null
     },
     {
-      "k": "Sorveglianza",
-      "title": "Hong Kong, la polizia attiva il riconoscimento facciale sulla rete di telecamere",
-      "summary": "La polizia di Hong Kong ha attivato il riconoscimento facciale basato sull'AI nella rete di telecamere «Smart View». Oggi le telecamere sono circa cinquemila e il piano è arrivare a sessantamila entro il 2028. La polizia dice che la funzione non girerà su tutte insieme, perché richiede molta potenza di calcolo. Sono in corso trattative per collegare anche gli impianti dei centri commerciali privati. Secondo la polizia, dal 2024 la rete ha aiutato a risolvere quasi 2.200 casi e a fare oltre 2.800 arresti.",
-      "note": "Le fonti parlano di un numero di telecamere fra 4.000 e 5.000. I risultati sono dichiarati dalla polizia.",
-      "source": "The Update",
-      "url": "https://www.khaleejtimes.com/asia/hong-kong-ai-facial-recognition-across-cctv-network"
-    },
-    {
-      "k": "Robot e dati",
-      "title": "Humyn Labs raccoglie 47 milioni per filmare persone al lavoro e addestrare i robot",
-      "summary": "La società indiana Humyn Labs, di Bengaluru, ha chiuso un round di serie A da 47 milioni di dollari: 26 milioni in capitale, guidati da Accel, e 21 di debito. Vende a imprese di robotica e AI, soprattutto americane, video di persone che svolgono compiti quotidiani, ripresi con un dispositivo a due camere in più di venti Paesi. Servono a insegnare ai robot lavori fisici. L'azienda dichiara ricavi annualizzati di 50 milioni di dollari in sei mesi.",
-      "note": "I 50 milioni sono un dato dichiarato dalla società: un'altra fonte parla di circa 10 milioni in sette mesi. Restano dubbi su consenso e privacy.",
-      "source": "The Hustle",
-      "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/"
-    },
-    {
-      "k": "Salute e AI",
-      "title": "Helios, startup di Y Combinator, dice di prevedere malattie gravi da una goccia di sangue",
-      "summary": "Helios, startup di Boston sostenuta da Y Combinator, è uscita dalla fase riservata con un test che misura oltre mille proteine in una goccia di sangue. Un modello di AI le usa per stimare il rischio di malattie come insufficienza cardiaca, Alzheimer e tumori del sangue. I fondatori scherzano sul paragone con Theranos, l'azienda dei falsi test del sangue: hanno comprato un indirizzo web che porta al loro sito.",
-      "note": "Non ho trovato dati clinici indipendenti: un legame fra proteine e rischio non dimostra che una persona si ammalerà.",
-      "source": "The Hustle",
-      "url": "https://techstartups.com/?p=140596"
-    },
-    {
-      "k": "Robot Disney",
-      "title": "Disney e AWS presentano tre droidi di Star Wars che reagiscono agli ospiti con l'AI",
-      "summary": "Il 18 novembre Disney Imagineering e AWS hanno mostrato tre personaggi animatronici di Star Wars, chiamati Anzellan, che con telecamere e microfoni notano gli ospiti e gli altri personaggi e rispondono in tempo reale. I modelli di AI girano su Amazon Bedrock. I personaggi debutteranno in pubblico a re:Invent, a Las Vegas, dal 30 novembre al 4 dicembre; Disney non ha detto quando arriveranno nei parchi.",
-      "note": "Le fonti non concordano su quanto improvvisino: la versione più documentata è che le battute siano scritte prima e l'AI scelga quale usare.",
-      "source": "TAAFT",
-      "url": "https://thenextweb.com/news/star-wars-animatronics-disney-aws-ai-anzellans"
+      "k": "AI e salute",
+      "title": "Un'AI dell'Università di Plymouth segnala il tumore alla vescica fino a cinque anni prima",
+      "summary": "Ricercatori dell'Università di Plymouth hanno sviluppato PRECISE-AGZ, uno strumento che analizza le cartelle cliniche di quasi 70.000 pazienti: tra 48.261 possibili segnali ne usa i 38 più utili. Riconosce l'85% dei malati di tumore alla vescica e il 91% di chi non lo ha; in alcuni casi coglie indizi fino a cinque anni prima della diagnosi e supera le linee guida attuali del servizio sanitario britannico per scegliere chi mandare agli esami.",
+      "note": "Lo studio risulta pubblicato a gennaio su una rivista scientifica e va ancora provato su pazienti di altri sistemi sanitari prima di arrivare negli ospedali.",
+      "source": "Mindstream · There's An AI For That",
+      "url": "https://www.plymouth.ac.uk/news/bladder-cancer-detected-up-to-five-years-before-diagnosis-thanks-to-ai"
     }
   ],
   "tools": [
     {
-      "k": "Video musicali",
-      "title": "Suno Visuals",
-      "summary": "Funzione di Suno, lanciata il 17 novembre, che trasforma le canzoni della tua libreria in video con il testo, copertine e clip fino a 15 secondi con il labiale a tempo. Filtri bloccano volti di artisti e personaggi protetti; i video hanno una filigrana nascosta.",
-      "note": "Per ora c'è solo il sito; le app arriveranno senza data. Usa crediti separati da quelli delle canzoni.",
-      "source": "Why Try AI",
-      "url": "https://suno.com/blog/introducing-visuals"
-    },
-    {
-      "k": "Video con avatar",
-      "title": "HeyGen Avatar 6",
-      "summary": "Modello di HeyGen che crea un video con una persona che parla partendo da una sola foto e da una registrazione audio, fino a 2K di qualità. Per l'azienda non ci sono limiti di durata. Per un avatar personale servono almeno 15 secondi di registrazione.",
-      "note": "L'assenza di limiti di durata è dichiarata da HeyGen: i test indipendenti hanno riguardato solo clip brevi. La versione Turbo è nei piani a pagamento.",
-      "source": "Why Try AI",
-      "url": "https://www.heygen.com/models/heygen-avatar-6"
-    },
-    {
-      "k": "Appunti e siti",
-      "title": "Gemini Notebook",
-      "summary": "Servizio di Google dove raccogli documenti, note e ricerche in un taccuino. Dal 16 novembre può trasformarli in siti interattivi, come tabelle periodiche, cruscotti con dati di vendita o tracciati di scadenze, da condividere con altri. Per ora solo da web.",
-      "note": "Prezzi, limiti d'uso e modello usato non sono indicati nell'annuncio di Google.",
-      "source": "Why Try AI",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites"
-    },
-    {
-      "k": "Agenti AI",
-      "title": "Perplexity Computer",
-      "summary": "Agente di Perplexity che esegue compiti lunghi al posto tuo. Il nuovo livello «Multiagent» affida il lavoro a un gruppo di agenti, fino a 16, che usano modelli diversi in parallelo e si controllano a vicenda.",
-      "note": "Il livello Multiagent è per gli abbonati Max e solo dal web. Le competenze personali citate dalla newsletter non le ho trovate.",
-      "source": "Why Try AI",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-computer-multiagent"
-    },
-    {
-      "k": "File tra dispositivi",
-      "title": "LocalSend",
-      "summary": "App gratuita e open source per mandare file e messaggi ai dispositivi vicini sulla stessa rete, senza internet e senza passare da server. Funziona su Windows, Mac, Linux, Android e iOS, con trasferimenti cifrati.",
-      "note": "Se un dispositivo non compare, sul router va disattivato l'isolamento dei dispositivi.",
-      "source": "XDA",
-      "url": "https://github.com/localsend/localsend"
-    },
-    {
-      "k": "Video pubblicitari",
-      "title": "Creatify",
-      "summary": "Piattaforma che crea video pubblicitari: si parte dal link di un prodotto e si ottengono diverse versioni dell'annuncio, con avatar e voci in più lingue. Pensata per negozi online e pubblicità sui social.",
-      "note": "Prezzi non indicati; i numeri sull'uso, come i 15 milioni di annunci creati, sono dichiarati dall'azienda.",
-      "source": "Horizon AI",
-      "url": "https://creatify.ai/"
-    },
-    {
-      "k": "Studio",
-      "title": "Gauth",
-      "summary": "App di studio con AI: fotografi un esercizio e ti spiega la soluzione, anche con un tutor vocale e una lavagna. Trasforma appunti, audio o lezioni in quiz e schede di ripasso. Copre matematica, fisica, chimica e biologia.",
-      "note": "È gratuita con acquisti: gli abbonamenti Plus e Super cambiano da Paese a Paese. Le promesse di precisione sono dell'azienda.",
-      "source": "Horizon AI",
-      "url": "https://www.gauthmath.com/"
-    },
-    {
-      "k": "Immagini AI",
-      "title": "Ideogram",
-      "summary": "Generatore di immagini noto per il testo scritto bene dentro le immagini. La versione 4.6, del 19 novembre, crea e modifica immagini fino a 4096 per 4096 pixel e si usa anche tramite piattaforme come fal.ai e Runware.",
-      "note": "La data e i dati sulla 4.6 vengono dalle piattaforme che la ospitano: non ho trovato la scheda ufficiale.",
+      "k": "Design con agenti",
+      "title": "Canva MCP",
+      "summary": "Server MCP di Canva, ora disponibile per tutti gli sviluppatori: permette ad assistenti AI e agenti di usare le funzioni di design di Canva per creare e modificare grafiche, senza passare dall'editor. L'accesso è in autonomia, senza richieste.",
+      "note": "Esiste anche un server separato per chi sviluppa app per Canva: non è questo. Prezzi non indicati.",
       "source": "The Rundown AI",
-      "url": "https://ideogram.ai/"
+      "url": "https://www.canva.dev/blog/developers/canva-mcp-ga/"
     },
     {
-      "k": "Modelli AI",
-      "title": "Qwen4-Max",
-      "summary": "Modello di Alibaba presentato il 16 novembre come il più capace della famiglia Qwen, descritto come un «collega AI» per lavoro, creatività e ricerca. Punta su programmazione e ragionamento visivo e accetta testo, immagini e video.",
-      "note": "Le fonti non concordano su pesi scaricabili e licenza; le prestazioni sono dichiarate da Alibaba.",
-      "source": "Why Try AI",
-      "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max"
+      "k": "3D",
+      "title": "Meshy",
+      "summary": "Trasforma la foto di un oggetto, o fino a quattro viste dello stesso, in un modello 3D pronto per la stampa. Fa anche modelli da testo, texture e scheletro automatico. Si può provare gratis, senza carta di credito.",
+      "note": "La newsletter riporta uno sconto del 70% sul primo mese per i nuovi abbonati mensili: verifica i prezzi sul sito.",
+      "source": "There's An AI For That",
+      "url": "https://www.meshy.ai/"
+    },
+    {
+      "k": "Finanza personale",
+      "title": "Sure",
+      "summary": "App open source per tenere conti, spese e budget in un posto solo, con un assistente AI a cui chiedere, per esempio, quanto puoi risparmiare ogni mese. Si installa sul proprio server con Docker e si usa da browser o da telefono. È gratuita.",
+      "note": "È un progetto della comunità nato da Maybe Finance, non collegato a quell'azienda. Non è chiaro se l'assistente AI richieda la chiave di un servizio esterno.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/we-promise/sure"
+    },
+    {
+      "k": "Ricerca",
+      "title": "alphaXiv",
+      "summary": "Estensione per Chrome e Firefox che permette di leggere e salvare i PDF scientifici (arXiv, bioRxiv, medRxiv, IEEE), vedere l'anteprima dei riferimenti e chattare con un'AI sul testo del documento.",
+      "note": "La versione per Firefox è più limitata di quella per Chrome. Prezzi non indicati.",
+      "source": "alphaXiv",
+      "url": "https://chromewebstore.google.com/detail/alphaxiv-understand-resea/liihfcjialakefgidmaadhajjikbjjab"
+    },
+    {
+      "k": "Revisione del codice",
+      "title": "Open Code Review",
+      "summary": "Strumento open source di Alibaba che legge le modifiche al codice e lascia commenti sulle righe da correggere. Si usa da terminale o dentro Claude Code, Codex e Cursor, con il modello AI che preferisci. Licenza Apache 2.0.",
+      "note": "Esistono altri progetti con nome simile: il link porta a quello di Alibaba.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "k": "Email per agenti",
+      "title": "Hostinger Agentic Mail",
+      "summary": "Funzione della posta di Hostinger che dà agli agenti AI un indirizzo di posta tutto loro: possono leggere, cercare, rispondere e inviare messaggi tramite MCP o API, con notifiche in tempo reale. Funziona con n8n, Make, Zapier e altri strumenti.",
+      "note": "Le pagine di Hostinger non chiariscono quale piano di posta la includa. Prezzi non indicati.",
+      "source": "There's An AI For That",
+      "url": "https://www.hostinger.com/agentic-mail"
+    },
+    {
+      "k": "Confronto modelli",
+      "title": "ChatPlayground AI",
+      "summary": "Invia lo stesso messaggio a più modelli, come ChatGPT, Claude e Gemini, e mostra le risposte una accanto all'altra. Il sito dichiara oltre 30 modelli; il piano Pro ne confronta 4 alla volta, quello Unlimited 6.",
+      "note": "A pagamento: il sito indica 15 e 25 dollari al mese con fatturazione annuale, ma una pagina di acquisto mostra prezzi diversi.",
+      "source": "There's An AI For That",
+      "url": "https://www.chatplayground.ai/"
+    },
+    {
+      "k": "Teleprompter",
+      "title": "Wispim",
+      "summary": "Teleprompter che segue la voce: il testo scorre mentre parli e si ferma quando fai pausa. Esiste per iPhone, iPad, Android, Mac e Windows, e in una versione gratuita nel browser che tiene lo script sul tuo dispositivo.",
+      "note": "L'app gratuita ha un limite di 6 registrazioni; il piano Pro costa 9,99 dollari al mese o 199,99 una tantum. La newsletter parla di 31 lingue: non l'ho verificato.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://wispim.com/"
+    },
+    {
+      "k": "Dettatura",
+      "title": "VoiceType AI",
+      "summary": "App per Mac e Windows che trasforma quello che dici in testo ripulito, senza esitazioni e con la punteggiatura, in qualsiasi app dove si può scrivere. Si può provare gratis; per le funzioni complete serve un abbonamento.",
+      "note": "Precisione (99,7%) e velocità (360 parole al minuto) sono dichiarate dal produttore e non verificate da fonti indipendenti.",
+      "source": "There's An AI For That",
+      "url": "https://voicetype.com/download"
+    },
+    {
+      "k": "Spiegazioni a schermo",
+      "title": "Squint",
+      "summary": "Trascini un riquadro su qualsiasi cosa sullo schermo e un'AI ti spiega il contenuto accanto. Funziona su Windows e Linux. Secondo la newsletter ci sono 3 acquisizioni gratuite al giorno, oppure si paga 5 dollari al mese.",
+      "note": "Non risulta una versione per Mac. I prezzi sono quelli dati dalla newsletter: non li ho trovati sul sito.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://www.squint.ai/"
     }
   ],
   "extra": [
     {
       "tag": "Attualità",
-      "k": "Coppa Davis",
-      "title": "Coppa Davis a Bologna: l'Italia esordisce mercoledì con la Corea del Sud, senza Sinner",
-      "summary": "A Bologna sono iniziate le finali di Coppa Davis. L'Italia, che ha vinto le ultime tre edizioni, esordisce mercoledì 25 alle 16 contro la Corea del Sud nei quarti; in semifinale, venerdì 27, affronterebbe la vincente di Cechia-Canada. Jannik Sinner non c'è: secondo Sky Sport Insider si opera al ginocchio destro in Finlandia e rientrerà tra tre-quattro mesi. Il ct Volandri avrebbe richiamato Matteo Berrettini al posto di Simone Bolelli.",
-      "note": "L'operazione e il rientro sono riportati da Sky Sport Insider: non li ho trovati in altre fonti. Il cambio con Berrettini non è confermato altrove.",
+      "k": "Sinner operato",
+      "title": "Sinner operato in Finlandia: stop di circa tre mesi, salta gli Australian Open",
+      "summary": "Il 24 novembre Jannik Sinner è stato operato al ginocchio destro a Turku, in Finlandia, dal chirurgo Lasse Lempainen: l'intervento, riuscito, ha allungato la bandelletta ileo-tibiale. Lo stop stimato è di circa tre mesi e Sinner salterà gli Australian Open; il rientro è previsto più probabilmente sulla terra rossa europea. Secondo Sky Sport Insider perderà almeno 900 punti nel ranking fino a Doha e dal 10 gennaio potrà chiedere il ranking protetto.",
+      "note": "I punti persi e il ranking protetto vengono da Sky Sport Insider; le date di rientro sono stime della stampa. Il giorno prima l'operazione era solo annunciata.",
       "source": "Sky Sport Insider",
-      "url": "https://www.corrieredellosport.it/news/tennis/2026/09/24-151436724/coppa_davis_programma_finals_bologna_quando_gioca_l_italia"
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/11/24/sinner-operato-al-ginocchio-in-finlandia-intervento-riuscito_2f14a8e6-4a0b-4ce2-b7a5-23561133f659.html"
     },
     {
       "tag": "Attualità",
-      "k": "Clima",
-      "title": "Cop31 chiude senza accordo: l'Europa si oppone a un testo senza i combustibili fossili",
-      "summary": "Dopo due settimane di trattative e una lunga notte di negoziati, la Cop31 si è chiusa senza intesa: non c'è stato il consenso per approvare il documento politico finale. L'Europa si è opposta a un testo che non nominava esplicitamente i combustibili fossili, già assenti dalla bozza del 19 novembre. Secondo un commento di Sky TG24 Insider, un accordo senza quel riferimento sarebbe stato peggio, e il fallimento almeno mostra chi blocca e come.",
-      "note": "L'esito finale viene da Sky TG24 Insider: non ho trovato altre fonti. La bozza senza combustibili fossili del 19 novembre è confermata.",
-      "source": "Sky TG24 Insider",
-      "url": null
+      "k": "Coppa d'Africa",
+      "title": "Il Tas riassegna la Coppa d'Africa al Senegal: annullato lo 0-3 a tavolino",
+      "summary": "Il 24 novembre il Tribunale arbitrale dello sport ha accolto il ricorso del Senegal e annullato lo 0-3 a tavolino che la Caf gli aveva inflitto il 17 marzo per essere uscito momentaneamente dal campo nella finale con il Marocco. Il Senegal torna così campione, con la vittoria per 1-0 ottenuta sul campo. Per il collegio solo l'arbitro poteva decidere se la gara potesse proseguire: il comportamento dei giocatori poteva avere conseguenze disciplinari, ma non cambiare il risultato.",
+      "note": "Secondo i resoconti la decisione è stata presa all'unanimità. Non ho trovato ancora commenti ufficiali della Caf o del Marocco.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/24/accolto-il-ricorso-il-tas-riassegna-la-coppa-dafrica-al-senegal_fb549a4f-f3b1-4aca-83c1-99c2f080b74b.html"
     },
     {
       "tag": "Attualità",
-      "k": "Fine vita",
-      "title": "Caso Oppelli: la Procura di Trieste chiede l'archiviazione per Cappato e tre attivisti",
-      "summary": "La Procura di Trieste ha chiesto di archiviare il procedimento per aiuto al suicidio contro Marco Cappato, responsabile di Soccorso Civile, e gli attivisti Matteo D'Angelo, Felicetta Maltese e Claudio Stellari. Il 30 luglio 2025 avevano aiutato Martina Oppelli, triestina malata di sclerosi multipla, a raggiungere la Svizzera, dove è morta. Una richiesta di archiviazione non chiude da sola il procedimento.",
-      "note": "La notizia viene dalla newsletter del Messaggero Veneto: non ho trovato un altro articolo che riporti la richiesta.",
+      "k": "Pordenone 2027",
+      "title": "Pordenone 2027 a Palazzo Chigi: i primi appuntamenti da Capitale della Cultura",
+      "summary": "Il 24 novembre il progetto di Pordenone Capitale italiana della Cultura 2027 è stato presentato a Roma, a Palazzo Chigi, con i primi grandi appuntamenti dell'anno. Nei commenti raccolti dal Messaggero Veneto, Ciriani parla di «pregiudizi, scetticismo e stereotipi» vinti e Parigi di una città «sotto i riflettori dell'Italia intera». La città ha ottenuto il titolo nel marzo 2025, con un contributo statale di un milione di euro, per il progetto «Pordenone 2027. Città che sorprende».",
+      "note": "Non ho trovato una seconda fonte sulla presentazione di Palazzo Chigi. L'elenco degli appuntamenti non è nella newsletter, che rimanda all'articolo.",
       "source": "Messaggero Veneto",
       "url": null
     },
     {
-      "tag": "Curiosità",
-      "k": "Arte",
-      "title": "Roma, la mostra per gli 80 anni di Marina Abramović alla Galleria Nazionale d'Arte Moderna",
-      "summary": "Dal 17 novembre la Galleria Nazionale d'Arte Moderna e Contemporanea di Roma ospita «Historical Works and Transforming Energy», per gli 80 anni dell'artista e mezzo secolo di carriera. Il percorso unisce opere storiche della performance, come «Imponderabilia», presentata a Bologna nel 1977, e «Transitory Objects» interattivi. Arriva da Venezia in versione ampliata e resterà aperta per tutto l'inverno e l'inizio della primavera.",
-      "note": "Sky TG24 Insider parla di duecento opere: non ho trovato conferme ufficiali del numero.",
-      "source": "Sky TG24 Insider",
-      "url": "https://www.finestresullarte.info/mostre/marina-abramovic-roma-alla-gnamc-arrivano-opere-storiche-transitory-objects"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Psicologia",
-      "title": "Rimpianti: nel lungo periodo pesano di più le cose non fatte, dice uno studio del 1995",
-      "summary": "Nel 1995 gli psicologi Thomas Gilovich e Victoria Medvec, della Cornell, pubblicarono su Psychological Review uno studio sui rimpianti. La loro tesi: nel breve periodo ci si pente soprattutto di ciò che si è fatto, a distanza di anni di ciò che non si è fatto, perché il dolore di un errore si attenua più in fretta di quello di un'occasione persa. Lo ricorda la newsletter Superinteressante, insieme al «test degli 80 anni» attribuito a Jeff Bezos.",
-      "note": "Il risultato è stato discusso: Kahneman parlava di due tipi diversi di rimpianto, e una replica ha dato esiti misti.",
-      "source": "Superinteressante",
-      "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/1995/the-experience-of-regret-what-where-when-and-why/"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Black Friday",
-      "title": "Il Black Friday dello shopping non nasce dal crollo dell'oro del 1869",
-      "summary": "Il 24 settembre 1869 un tentativo di accaparrare l'oro, guidato da Jay Gould e James Fisk, fallì e fece crollare i prezzi dopo che il Tesoro mise oro sul mercato: quella crisi fu chiamata «Black Friday». Il venerdì dopo il Ringraziamento ha un'origine diversa: negli anni Cinquanta alcuni dirigenti di fabbriche iniziarono a usare il nome, e circa dieci anni dopo i vigili di Filadelfia lo usavano per i turni lunghi e il traffico caotico. La spiegazione dei conti «in nero» è arrivata solo negli anni Ottanta.",
-      "note": "The Hustle lega il nome dello shopping al 1869; le fonti che ho trovato parlano di due storie diverse. Il ruolo dei vigili è documentato da una sola fonte.",
-      "source": "The Hustle",
-      "url": "https://www.dictionary.com/e/black-friday/"
-    },
-    {
       "tag": "Tendenze",
-      "k": "Moda su richiesta",
-      "title": "unspun, la moda tessuta su richiesta: accordo con l'indiana Arvind per produrla",
-      "summary": "La startup unspun fa abiti con macchine che tessono capi tridimensionali direttamente dal filato, senza cuciture, per produrre solo ciò che viene ordinato. Il sistema si chiama OneWeave. Tra i partner c'è Walmart e, secondo un annuncio del 10 novembre, il gruppo tessile indiano Arvind, per portarlo nella produzione commerciale. Oggi si concentra sui pantaloni. La newsletter ricorda che negli Usa i vestiti finiti in discarica sono passati da 1,3 milioni di tonnellate nel 1960 a più di 9 nel 2018.",
-      "note": "Le promesse su tempi e sprechi sono dell'azienda: non ho trovato verifiche indipendenti.",
+      "k": "Testosterone online",
+      "title": "T-boosting sui social: il 38% dei post degli influencer del benessere vende qualcosa",
+      "summary": "Online cresce il «T-boosting», l'ottimizzazione del testosterone con integratori e consigli. Un'analisi del Pew Research Center su 535.512 post di 6.334 influencer di salute e benessere su Instagram, TikTok e YouTube, tra febbraio e aprile 2026, trova che il 38% promuove un prodotto o un servizio. Secondo The Hustle la quota sale al 66% per i post su farmaci da banco e integratori e al 56% per quelli sulla salute maschile.",
+      "note": "Ho confermato solo il 38% e le dimensioni del campione; le altre percentuali e il parere di un medico, secondo cui molti uomini non hanno il testosterone basso, vengono da The Hustle.",
       "source": "The Hustle",
-      "url": "https://fashionunited.com/news/business/unspun-and-arvind-partner-to-scale-yarn-to-garment-3d-weaving/2026111075651"
+      "url": "https://www.pewresearch.org/data-labs/2026/10/07/what-do-health-and-wellness-influencers-post-about/"
     },
     {
-      "tag": "Tendenze",
-      "k": "Riciclo sportivo",
-      "title": "Corde da tennis usate trasformate in magliette: la startup LET della Boston University",
-      "summary": "LET, nata fra studenti di tennis della Boston University e prima chiamata Orobor, raccoglie corde di poliestere usate da tornei, circoli e negozi e le ricicla in granuli che diventano fibra per abbigliamento sportivo. Ha più di cento punti di raccolta nel mondo e il torneo di Winston-Salem l'ha scelta come partner per il riciclo. Ha presentato una prima collezione di magliette ed è fra le ottanta finaliste dell'Hult Prize, su oltre 18.000 squadre.",
-      "note": "Le cifre vengono da pagine dell'università e della startup. La newsletter parla di sette Paesi: non l'ho trovato confermato.",
+      "tag": "Curiosità",
+      "k": "Sale Maldon",
+      "title": "Il sale Maldon usa anche salgemma tedesco, rivela un'inchiesta dell'Observer",
+      "summary": "Un'inchiesta dell'Observer ha rivelato che Maldon, il celebre sale in fiocchi inglese, usa anche salgemma importato dalla Germania. L'azienda difende l'etichetta «100% sale marino»: sostiene che il salgemma, derivato da antichi mari, non fa differenza. Secondo The Grocer le norme britanniche sull'etichettatura non vengono violate, e in un sondaggio il 47% degli intervistati dice che la notizia non lo farà smettere di comprarlo.",
+      "note": "Si basa sull'inchiesta di un solo giornale; non ho trovato decisioni delle autorità. L'azienda non nega la presenza di salgemma nel prodotto finale.",
       "source": "The Hustle",
-      "url": "https://www.bu.edu/innovate/profile/let/"
+      "url": "https://www.thegrocer.co.uk/news/maldon-salt-under-fire-after-investigation-reveals-use-of-german-rock-salt/725940.article"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Hershey a 5 centesimi",
+      "title": "Hershey riporta per un giorno la tavoletta a 5 centesimi, come nel 1900",
+      "summary": "Il 25 novembre Hershey vende per un solo giorno la classica tavoletta di cioccolato al latte a cinque centesimi, il prezzo della prima, del 1900, per festeggiare l'uscita nei cinema statunitensi del film «Hershey», sulla vita del fondatore Milton Hershey e della moglie Catherine. L'offerta vale solo per poche tavolette a persona, in punti come il Chocolate World e Times Square, Walmart e Amazon.",
+      "note": "I limiti di acquisto cambiano da una fonte all'altra; l'offerta è riservata agli Stati Uniti e a scorte limitate.",
+      "source": "The Hustle",
+      "url": "https://www.boston25news.com/news/trending/sweet-deal-hersheys-brings-back-5-cent-candy-bar-find-out-when-where-get-one/ZYVR4VH3OJG5XDDWMP64XU5ROY/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Dolori lievi e forti",
+      "title": "Perché superiamo prima i dolori forti di quelli lievi: il «paradosso della regione beta»",
+      "summary": "Secondo lo psicologo Daniel Gilbert e colleghi, spesso ci riprendiamo più in fretta da un colpo forte che da uno lieve. Nell'esperimento citato dalla newsletter, chi era stato insultato da una persona con cui doveva interagire si sentiva meno turbato cinque minuti dopo di chi era stato insultato da un estraneo: l'offesa più forte attiva subito le difese psicologiche, quella lieve resta e si sopporta a lungo.",
+      "note": "«Paradosso della regione beta» è un'etichetta informale: lo studio originale (Psychological Science, 2004) si intitola «The peculiar longevity of things not so bad». Il dettaglio dell'esperimento è quello riportato dalla newsletter.",
+      "source": "Why We Buy",
+      "url": "https://scilit.com/publications/ad1c29d623a9787e134edc7f90d8821e"
     }
   ]
 }

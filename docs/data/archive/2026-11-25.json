@@ -1,0 +1,234 @@
+{
+  "date": "2026-11-25",
+  "edition": "mattina",
+  "newsletters": 28,
+  "news": [
+    {
+      "k": "Cybersicurezza",
+      "title": "CrowdStrike compra Zscaler per circa 44 miliardi di dollari, tutto in azioni",
+      "summary": "Il 23 novembre CrowdStrike ha annunciato l'accordo per acquistare Zscaler, azienda di sicurezza informatica nel cloud, con un'operazione interamente in azioni da circa 43,9 miliardi di dollari. Gli azionisti di Zscaler riceveranno 1,135 azioni CrowdStrike per ogni azione posseduta, con un premio di circa il 34% rispetto all'ultima chiusura prima dell'annuncio. L'accordo non è ancora concluso: servono il voto degli azionisti e il via libera delle autorità.",
+      "note": "Termini dichiarati dalle due aziende nei documenti depositati alla Sec. I tempi di chiusura, circa un anno, vengono dalla newsletter The Update.",
+      "source": "The Update",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm"
+    },
+    {
+      "k": "Agenti per il codice",
+      "title": "Anthropic lancia Claude Ship: agenti che rivedono, correggono e approvano il codice",
+      "summary": "Il 23 novembre Anthropic ha presentato Claude Ship, tre agenti per le modifiche al codice su GitHub. Code Review, già disponibile, cerca e verifica gli errori. PR Steward sistema controlli falliti e conflitti e spiega come annullare ogni correzione. Claude Approvals approva le modifiche di routine seguendo regole scritte dal team, che decide quando serve una persona. Gli ultimi due sono in beta per i piani Team ed Enterprise.",
+      "note": "Si paga a consumo e non è disponibile con conservazione dei dati zero, HIPAA o chiavi di cifratura gestite dal cliente. Anthropic avverte che l'AI può non vedere bug o falle e consiglia di partire in modalità solo osservazione.",
+      "source": "Horizon AI · The Code",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship"
+    },
+    {
+      "k": "OpenAI OpenWorks",
+      "title": "OpenWorks: OpenAI paga fino a 8.000 dollari al mese chi porta l'AI nelle piccole imprese",
+      "summary": "OpenAI ha avviato OpenWorks, un programma pilota che recluta esperti di AI in 20 comunità degli Stati Uniti. I partner, che sono collaboratori esterni, ricevono fino a 8.000 dollari al mese per aiutare ristoranti, negozi, fabbriche e servizi indipendenti a usare l'AI e per tenere un laboratorio al mese. Le imprese partecipanti ricevono assistenza gratuita e tre mesi di ChatGPT Business; sono escluse quelle di software, finanziate da venture capital o controllate da fondi di private equity.",
+      "note": "Impegno minimo indicato da OpenAI: quattro giornate piene al mese più un laboratorio. Per The Rundown AI 15 delle 20 città sono nel Midwest o nel Sud: non l'ho verificato.",
+      "source": "The Rundown AI · What's Up in AI",
+      "url": "https://openai.com/openworks/"
+    },
+    {
+      "k": "Google e i tuoi dati",
+      "title": "Google collega la modalità AI della Ricerca a Wallet, Drive e app Gemini",
+      "summary": "Il 23 novembre Google ha ampliato Personal Intelligence nella modalità AI della Ricerca. Chi lo sceglie può collegare da subito Google Wallet, di cui l'AI può solo leggere i dati senza muovere denaro. Drive, con documenti, fogli e PDF, e l'app Gemini arriveranno nelle prossime settimane. I collegamenti sono facoltativi e si possono disattivare in qualsiasi momento dalle impostazioni di personalizzazione della Ricerca.",
+      "note": "Alcune newsletter scrivono che Drive è già attivo: per Google arriverà nelle prossime settimane. Non ho trovato date per l'Italia: le espansioni precedenti riguardavano gli utenti negli Stati Uniti.",
+      "source": "Horizon AI · The Update",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+    },
+    {
+      "k": "Amazon e Decart",
+      "title": "Amazon vicina all'acquisto di Decart per circa 7 miliardi, ma senza conferme ufficiali",
+      "summary": "Secondo le newsletter Amazon sta per comprare Decart, startup israeliana che ottimizza i modelli di AI: il team passerebbe ad Amazon per farli girare in modo più veloce ed economico sui suoi chip Trainium, in concorrenza con Nvidia. Le cifre divergono: Humans at Magica parla di 7,5 miliardi di dollari, mentre le notizie del Wall Street Journal di ottobre riferivano di trattative per circa 7 miliardi. Nessuna delle due aziende ha confermato.",
+      "note": "Vaibhav Sisinty scrive che l'accordo è vicino ma non confermato. Non ho trovato un annuncio ufficiale di Amazon.",
+      "source": "Humans at Magica · Vaibhav Sisinty",
+      "url": "https://www.techrepublic.com/article/news-amazon-decart-ai-acquisition-talks/"
+    },
+    {
+      "k": "Sicurezza Linux",
+      "title": "Cisco e OpenAI presentano Shirudo: scudi temporanei per Linux in attesa della correzione",
+      "summary": "Il 23 novembre Cisco e OpenAI hanno presentato Shirudo, un progetto open source per proteggere i sistemi Linux in funzione mentre si prepara la correzione di una falla. Agenti AI individuano la vulnerabilità e scrivono uno «scudo», un piccolo programma firmato che blocca lo sfruttamento senza fermare il servizio né riavviare il server. Chi gestisce il sistema approva ogni scudo, che viene ritirato quando arriva la correzione definitiva.",
+      "note": "Il progetto è ancora in fase pre-release su GitHub e richiede un kernel con modifiche specifiche e un modulo TPM 2.0. Le prove su falle Java e PHP sono dichiarate dalle aziende.",
+      "source": "The Code · The Update",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
+    },
+    {
+      "k": "Meta, Alexandr Wang",
+      "title": "Alexandr Wang, capo AI di Meta: «la superintelligenza sta arrivando», serve cambiare rotta",
+      "summary": "Secondo The Rundown AI e Humans at Magica, Alexandr Wang, responsabile dell'AI di Meta, ha pubblicato su X un saggio in cui scrive che «la superintelligenza sta arrivando». Cita l'aiuto di Claude nella dimostrazione dell'ipotesi di Riemann, prevede modelli presto «sovrumani» nel migliorare se stessi e chiede all'industria «azioni molto diverse» dal percorso attuale, perché la società non accetti un «passaggio di consegne» all'AI.",
+      "note": "Non ho trovato il testo originale: contenuti e citazioni vengono da due newsletter. Sono parole di un dirigente, non decisioni di Meta.",
+      "source": "The Rundown AI · Humans at Magica",
+      "url": null
+    },
+    {
+      "k": "Calcolo quantistico",
+      "title": "Google: agenti AI scrivono algoritmi quantistici con prova di correttezza e costi ridotti",
+      "summary": "Ricercatori di Google DeepMind e Google Quantum AI hanno fatto lavorare squadre di agenti AI su algoritmi quantistici: i programmi sono accompagnati da dimostrazioni di correttezza e di costo verificate da un computer. Secondo lo studio le risorse necessarie si riducono di circa 10,9 volte per una simulazione legata alla fusione nucleare, 8 volte per la fotochimica e 2,5 volte per un modello del metabolismo dei farmaci.",
+      "note": "Lo studio è del 10 novembre e le newsletter lo riprendono ora. I risultati sono degli autori e il codice non è ancora pubblico: le simulazioni complete richiedono ancora molte più risorse di quelle previste per i primi computer quantistici a prova di errore.",
+      "source": "Humans at Magica · The Rundown AI",
+      "url": "https://thequantuminsider.com/2026/11/10/google-researchers-use-ai-and-mathematical-proofs-to-cut-quantum-computing-requirements/"
+    },
+    {
+      "k": "Grok e deepfake",
+      "title": "Virginia e Oregon fanno causa a SpaceX per i deepfake sessuali creati con Grok",
+      "summary": "Secondo quattro newsletter, gli Stati della Virginia e dell'Oregon hanno fatto causa a SpaceX, di cui fa parte xAI, l'azienda di Grok. L'accusa è di aver permesso agli utenti di creare e diffondere immagini sessuali false di persone reali, anche minorenni, senza protezioni adeguate. A gennaio 35 procuratori generali americani, tra cui quelli dei due Stati, avevano già chiesto a xAI di fermare questi contenuti.",
+      "note": "Non ho trovato gli atti della causa. In ottobre SpaceX aveva comunicato che la Virginia valutava un'azione legale; per l'Oregon trovo solo la lettera di gennaio.",
+      "source": "The Rundown AI · Humans at Magica",
+      "url": null
+    },
+    {
+      "k": "AI e salute",
+      "title": "Un'AI dell'Università di Plymouth segnala il tumore alla vescica fino a cinque anni prima",
+      "summary": "Ricercatori dell'Università di Plymouth hanno sviluppato PRECISE-AGZ, uno strumento che analizza le cartelle cliniche di quasi 70.000 pazienti: tra 48.261 possibili segnali ne usa i 38 più utili. Riconosce l'85% dei malati di tumore alla vescica e il 91% di chi non lo ha; in alcuni casi coglie indizi fino a cinque anni prima della diagnosi e supera le linee guida attuali del servizio sanitario britannico per scegliere chi mandare agli esami.",
+      "note": "Lo studio risulta pubblicato a gennaio su una rivista scientifica e va ancora provato su pazienti di altri sistemi sanitari prima di arrivare negli ospedali.",
+      "source": "Mindstream · There's An AI For That",
+      "url": "https://www.plymouth.ac.uk/news/bladder-cancer-detected-up-to-five-years-before-diagnosis-thanks-to-ai"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Design con agenti",
+      "title": "Canva MCP",
+      "summary": "Server MCP di Canva, ora disponibile per tutti gli sviluppatori: permette ad assistenti AI e agenti di usare le funzioni di design di Canva per creare e modificare grafiche, senza passare dall'editor. L'accesso è in autonomia, senza richieste.",
+      "note": "Esiste anche un server separato per chi sviluppa app per Canva: non è questo. Prezzi non indicati.",
+      "source": "The Rundown AI",
+      "url": "https://www.canva.dev/blog/developers/canva-mcp-ga/"
+    },
+    {
+      "k": "3D",
+      "title": "Meshy",
+      "summary": "Trasforma la foto di un oggetto, o fino a quattro viste dello stesso, in un modello 3D pronto per la stampa. Fa anche modelli da testo, texture e scheletro automatico. Si può provare gratis, senza carta di credito.",
+      "note": "La newsletter riporta uno sconto del 70% sul primo mese per i nuovi abbonati mensili: verifica i prezzi sul sito.",
+      "source": "There's An AI For That",
+      "url": "https://www.meshy.ai/"
+    },
+    {
+      "k": "Finanza personale",
+      "title": "Sure",
+      "summary": "App open source per tenere conti, spese e budget in un posto solo, con un assistente AI a cui chiedere, per esempio, quanto puoi risparmiare ogni mese. Si installa sul proprio server con Docker e si usa da browser o da telefono. È gratuita.",
+      "note": "È un progetto della comunità nato da Maybe Finance, non collegato a quell'azienda. Non è chiaro se l'assistente AI richieda la chiave di un servizio esterno.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/we-promise/sure"
+    },
+    {
+      "k": "Ricerca",
+      "title": "alphaXiv",
+      "summary": "Estensione per Chrome e Firefox che permette di leggere e salvare i PDF scientifici (arXiv, bioRxiv, medRxiv, IEEE), vedere l'anteprima dei riferimenti e chattare con un'AI sul testo del documento.",
+      "note": "La versione per Firefox è più limitata di quella per Chrome. Prezzi non indicati.",
+      "source": "alphaXiv",
+      "url": "https://chromewebstore.google.com/detail/alphaxiv-understand-resea/liihfcjialakefgidmaadhajjikbjjab"
+    },
+    {
+      "k": "Revisione del codice",
+      "title": "Open Code Review",
+      "summary": "Strumento open source di Alibaba che legge le modifiche al codice e lascia commenti sulle righe da correggere. Si usa da terminale o dentro Claude Code, Codex e Cursor, con il modello AI che preferisci. Licenza Apache 2.0.",
+      "note": "Esistono altri progetti con nome simile: il link porta a quello di Alibaba.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "k": "Email per agenti",
+      "title": "Hostinger Agentic Mail",
+      "summary": "Funzione della posta di Hostinger che dà agli agenti AI un indirizzo di posta tutto loro: possono leggere, cercare, rispondere e inviare messaggi tramite MCP o API, con notifiche in tempo reale. Funziona con n8n, Make, Zapier e altri strumenti.",
+      "note": "Le pagine di Hostinger non chiariscono quale piano di posta la includa. Prezzi non indicati.",
+      "source": "There's An AI For That",
+      "url": "https://www.hostinger.com/agentic-mail"
+    },
+    {
+      "k": "Confronto modelli",
+      "title": "ChatPlayground AI",
+      "summary": "Invia lo stesso messaggio a più modelli, come ChatGPT, Claude e Gemini, e mostra le risposte una accanto all'altra. Il sito dichiara oltre 30 modelli; il piano Pro ne confronta 4 alla volta, quello Unlimited 6.",
+      "note": "A pagamento: il sito indica 15 e 25 dollari al mese con fatturazione annuale, ma una pagina di acquisto mostra prezzi diversi.",
+      "source": "There's An AI For That",
+      "url": "https://www.chatplayground.ai/"
+    },
+    {
+      "k": "Teleprompter",
+      "title": "Wispim",
+      "summary": "Teleprompter che segue la voce: il testo scorre mentre parli e si ferma quando fai pausa. Esiste per iPhone, iPad, Android, Mac e Windows, e in una versione gratuita nel browser che tiene lo script sul tuo dispositivo.",
+      "note": "L'app gratuita ha un limite di 6 registrazioni; il piano Pro costa 9,99 dollari al mese o 199,99 una tantum. La newsletter parla di 31 lingue: non l'ho verificato.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://wispim.com/"
+    },
+    {
+      "k": "Dettatura",
+      "title": "VoiceType AI",
+      "summary": "App per Mac e Windows che trasforma quello che dici in testo ripulito, senza esitazioni e con la punteggiatura, in qualsiasi app dove si può scrivere. Si può provare gratis; per le funzioni complete serve un abbonamento.",
+      "note": "Precisione (99,7%) e velocità (360 parole al minuto) sono dichiarate dal produttore e non verificate da fonti indipendenti.",
+      "source": "There's An AI For That",
+      "url": "https://voicetype.com/download"
+    },
+    {
+      "k": "Spiegazioni a schermo",
+      "title": "Squint",
+      "summary": "Trascini un riquadro su qualsiasi cosa sullo schermo e un'AI ti spiega il contenuto accanto. Funziona su Windows e Linux. Secondo la newsletter ci sono 3 acquisizioni gratuite al giorno, oppure si paga 5 dollari al mese.",
+      "note": "Non risulta una versione per Mac. I prezzi sono quelli dati dalla newsletter: non li ho trovati sul sito.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://www.squint.ai/"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Sinner operato",
+      "title": "Sinner operato in Finlandia: stop di circa tre mesi, salta gli Australian Open",
+      "summary": "Il 24 novembre Jannik Sinner è stato operato al ginocchio destro a Turku, in Finlandia, dal chirurgo Lasse Lempainen: l'intervento, riuscito, ha allungato la bandelletta ileo-tibiale. Lo stop stimato è di circa tre mesi e Sinner salterà gli Australian Open; il rientro è previsto più probabilmente sulla terra rossa europea. Secondo Sky Sport Insider perderà almeno 900 punti nel ranking fino a Doha e dal 10 gennaio potrà chiedere il ranking protetto.",
+      "note": "I punti persi e il ranking protetto vengono da Sky Sport Insider; le date di rientro sono stime della stampa. Il giorno prima l'operazione era solo annunciata.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/11/24/sinner-operato-al-ginocchio-in-finlandia-intervento-riuscito_2f14a8e6-4a0b-4ce2-b7a5-23561133f659.html"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Coppa d'Africa",
+      "title": "Il Tas riassegna la Coppa d'Africa al Senegal: annullato lo 0-3 a tavolino",
+      "summary": "Il 24 novembre il Tribunale arbitrale dello sport ha accolto il ricorso del Senegal e annullato lo 0-3 a tavolino che la Caf gli aveva inflitto il 17 marzo per essere uscito momentaneamente dal campo nella finale con il Marocco. Il Senegal torna così campione, con la vittoria per 1-0 ottenuta sul campo. Per il collegio solo l'arbitro poteva decidere se la gara potesse proseguire: il comportamento dei giocatori poteva avere conseguenze disciplinari, ma non cambiare il risultato.",
+      "note": "Secondo i resoconti la decisione è stata presa all'unanimità. Non ho trovato ancora commenti ufficiali della Caf o del Marocco.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/24/accolto-il-ricorso-il-tas-riassegna-la-coppa-dafrica-al-senegal_fb549a4f-f3b1-4aca-83c1-99c2f080b74b.html"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Pordenone 2027",
+      "title": "Pordenone 2027 a Palazzo Chigi: i primi appuntamenti da Capitale della Cultura",
+      "summary": "Il 24 novembre il progetto di Pordenone Capitale italiana della Cultura 2027 è stato presentato a Roma, a Palazzo Chigi, con i primi grandi appuntamenti dell'anno. Nei commenti raccolti dal Messaggero Veneto, Ciriani parla di «pregiudizi, scetticismo e stereotipi» vinti e Parigi di una città «sotto i riflettori dell'Italia intera». La città ha ottenuto il titolo nel marzo 2025, con un contributo statale di un milione di euro, per il progetto «Pordenone 2027. Città che sorprende».",
+      "note": "Non ho trovato una seconda fonte sulla presentazione di Palazzo Chigi. L'elenco degli appuntamenti non è nella newsletter, che rimanda all'articolo.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Testosterone online",
+      "title": "T-boosting sui social: il 38% dei post degli influencer del benessere vende qualcosa",
+      "summary": "Online cresce il «T-boosting», l'ottimizzazione del testosterone con integratori e consigli. Un'analisi del Pew Research Center su 535.512 post di 6.334 influencer di salute e benessere su Instagram, TikTok e YouTube, tra febbraio e aprile 2026, trova che il 38% promuove un prodotto o un servizio. Secondo The Hustle la quota sale al 66% per i post su farmaci da banco e integratori e al 56% per quelli sulla salute maschile.",
+      "note": "Ho confermato solo il 38% e le dimensioni del campione; le altre percentuali e il parere di un medico, secondo cui molti uomini non hanno il testosterone basso, vengono da The Hustle.",
+      "source": "The Hustle",
+      "url": "https://www.pewresearch.org/data-labs/2026/10/07/what-do-health-and-wellness-influencers-post-about/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Sale Maldon",
+      "title": "Il sale Maldon usa anche salgemma tedesco, rivela un'inchiesta dell'Observer",
+      "summary": "Un'inchiesta dell'Observer ha rivelato che Maldon, il celebre sale in fiocchi inglese, usa anche salgemma importato dalla Germania. L'azienda difende l'etichetta «100% sale marino»: sostiene che il salgemma, derivato da antichi mari, non fa differenza. Secondo The Grocer le norme britanniche sull'etichettatura non vengono violate, e in un sondaggio il 47% degli intervistati dice che la notizia non lo farà smettere di comprarlo.",
+      "note": "Si basa sull'inchiesta di un solo giornale; non ho trovato decisioni delle autorità. L'azienda non nega la presenza di salgemma nel prodotto finale.",
+      "source": "The Hustle",
+      "url": "https://www.thegrocer.co.uk/news/maldon-salt-under-fire-after-investigation-reveals-use-of-german-rock-salt/725940.article"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Hershey a 5 centesimi",
+      "title": "Hershey riporta per un giorno la tavoletta a 5 centesimi, come nel 1900",
+      "summary": "Il 25 novembre Hershey vende per un solo giorno la classica tavoletta di cioccolato al latte a cinque centesimi, il prezzo della prima, del 1900, per festeggiare l'uscita nei cinema statunitensi del film «Hershey», sulla vita del fondatore Milton Hershey e della moglie Catherine. L'offerta vale solo per poche tavolette a persona, in punti come il Chocolate World e Times Square, Walmart e Amazon.",
+      "note": "I limiti di acquisto cambiano da una fonte all'altra; l'offerta è riservata agli Stati Uniti e a scorte limitate.",
+      "source": "The Hustle",
+      "url": "https://www.boston25news.com/news/trending/sweet-deal-hersheys-brings-back-5-cent-candy-bar-find-out-when-where-get-one/ZYVR4VH3OJG5XDDWMP64XU5ROY/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Dolori lievi e forti",
+      "title": "Perché superiamo prima i dolori forti di quelli lievi: il «paradosso della regione beta»",
+      "summary": "Secondo lo psicologo Daniel Gilbert e colleghi, spesso ci riprendiamo più in fretta da un colpo forte che da uno lieve. Nell'esperimento citato dalla newsletter, chi era stato insultato da una persona con cui doveva interagire si sentiva meno turbato cinque minuti dopo di chi era stato insultato da un estraneo: l'offesa più forte attiva subito le difese psicologiche, quella lieve resta e si sopporta a lungo.",
+      "note": "«Paradosso della regione beta» è un'etichetta informale: lo studio originale (Psychological Science, 2004) si intitola «The peculiar longevity of things not so bad». Il dettaglio dell'esperimento è quello riportato dalla newsletter.",
+      "source": "Why We Buy",
+      "url": "https://scilit.com/publications/ad1c29d623a9787e134edc7f90d8821e"
+    }
+  ]
+}
