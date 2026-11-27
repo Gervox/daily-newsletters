@@ -3,7 +3,7 @@
 Creato il 2026-11-16
 
 ## Scopo
-App mobile (web + Android + iOS) che mostra ogni giorno 10 notizie tech/AI, 10 tool da provare e la sezione "Fuori scaffale" (attualità, tendenze, curiosità), ricavate dalle newsletter di Luca.
+App mobile (web + Android + iOS) che mostra ogni giorno 10 notizie tech/AI, 10 tool da provare e la sezione "Fuori scaffale" (attualità, tendenze, curiosità), ricavate dalle newsletter a cui è iscritto il proprietario. Questo file è pubblico: non scriverci nomi, email o altri dati personali.
 
 ## Stack
 - `docs/`: app web in HTML/CSS/JS puro (nessuna build). È anche la cartella servita da GitHub Pages.
