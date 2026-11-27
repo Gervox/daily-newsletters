@@ -1,16 +1,18 @@
 #!/bin/zsh
-# Controlla i dati del giorno e li pubblica su GitHub Pages.
+# Controlla i dati del giorno, ne salva una copia nell'archivio e li pubblica su GitHub Pages.
+# Funziona anche con bash (la routine cloud lo lancia con: bash scripts/publish.sh).
 # Uso: ./scripts/publish.sh
 set -e
 cd "$(dirname "$0")/.."
 
 node scripts/validate-data.mjs
 
-DATA=$(node -p "require('./docs/data/latest.json').date")
+DATA=$(node -p "require('./docs/data/latest.json').date || ''")
+[ -n "$DATA" ] || DATA=$(TZ=Europe/Rome date +%Y-%m-%d)
 mkdir -p docs/data/archive
+# una copia per giorno: se esiste già, vale l'ultima versione del giorno
 cp docs/data/latest.json "docs/data/archive/$DATA.json"
-# tiene in archivio solo gli ultimi 14 giorni
-ls -1 docs/data/archive/*.json | sort -r | tail -n +15 | xargs -I{} rm -f {}
+node scripts/build-index.mjs
 
 git add docs/data
 if git diff --cached --quiet; then

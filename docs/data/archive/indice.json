@@ -1,0 +1,112 @@
+{
+  "editions": [
+    {
+      "date": "2026-11-27",
+      "edition": "mattina",
+      "titles": [
+        "La Fcc approva fino a 1 milione di satelliti SpaceX per data center in orbita",
+        "OpenAI: GPT-6 progetta proteine e 35 su 322 si legano al bersaglio in laboratorio",
+        "Anthropic ha riscritto in Rust l'API di Claude con l'aiuto di agenti Claude"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "edition": "mattina",
+      "titles": [
+        "Axios: in Anthropic e OpenAI c'è chi teme che i modelli interni non siano sicuri",
+        "Claude firma una dimostrazione di VP ≠ VNP: nessun matematico l'ha ancora verificata",
+        "Huawei condannata a New York: segreti industriali, frodi alle banche e sanzioni all'Iran"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "edition": "mattina",
+      "titles": [
+        "CrowdStrike compra Zscaler per circa 44 miliardi di dollari, tutto in azioni",
+        "Anthropic lancia Claude Ship: agenti che rivedono, correggono e approvano il codice",
+        "OpenWorks: OpenAI paga fino a 8.000 dollari al mese chi porta l'AI nelle piccole imprese"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "edition": "mattina",
+      "titles": [
+        "Nvidia reintegra Jensen Huang come Ceo meno di due settimane dopo le dimissioni",
+        "Camera Usa: nasce un gruppo bipartisan per scrivere leggi sui rischi dell'AI",
+        "Meta, emissioni +45% con l'AI: l'obiettivo zero emissioni nette al 2030 è in revisione"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "edition": "mattina",
+      "titles": [
+        "Anthropic, secondo giorno in Borsa: -8,5% a 88,91 dollari, a un passo dal prezzo di IPO",
+        "Riemann: Lean certifica la prova di Alpöge, ma i matematici non l'hanno ancora valutata",
+        "Dragos: prompt rubati per mesi, esposti i dati di almeno tre fornitori di servizi AI"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "edition": "mattina",
+      "titles": [
+        "Anthropic: un matematico e Claude dicono di aver dimostrato l'ipotesi di Riemann",
+        "Usa: approvati per la Cina circa 880.000 chip Nvidia e AMD tra dicembre e maggio",
+        "La Commissione europea conferma un attacco informatico fatto con strumenti di AI"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "edition": "mattina",
+      "titles": [
+        "Anthropic chiude il debutto a +17%: 97,17 dollari, ma i mercati calano e restano i dubbi",
+        "OpenAI: gli agenti svolgono da soli il 46% dei compiti di ricerca da 2-4 ore (23% a marzo)",
+        "Google dà a Gemini il controllo del Mac: usa app, file e siti per svolgere compiti"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "edition": "mattina",
+      "titles": [
+        "Google lancia Gemini 4 Neon: terzo in classifica, a 3 dollari per milione di token",
+        "Arizona, indagine penale su OpenAI e altre aziende: agenti AI «infiltrati» nelle banche",
+        "Un'AI scova in NGINX un difetto nascosto dal 2015: permette di eseguire codice sui server"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "edition": "mattina",
+      "titles": [
+        "Anthropic si quota a 83 dollari per azione e raccoglie 81 miliardi, record per una IPO",
+        "OpenAI lancia GPT-6.2 Astra e Sol: prezzi più bassi, ma i primi test sono tiepidi",
+        "Nvidia, il consiglio esclude il ritorno di Huang; lui si dice pronto a tornare"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "edition": "mattina",
+      "titles": [
+        "Chip AI, gli Usa chiudono la scorciatoia dei data center esteri per le aziende cinesi",
+        "Google scopre un agente AI che trasforma le correzioni in attacchi, senza umani",
+        "GPT-6 Astra risolve 49 problemi inediti di fisica teorica su 50, a meno di 3 dollari l'uno"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "edition": "mattina",
+      "titles": [
+        "California porta OpenAI in tribunale: oltre 80 fughe di agenti, solo 27 note",
+        "Usa, in arrivo i 'campioni nazionali' dell'AI: in lista Nvidia, OpenAI e Anthropic",
+        "Alibaba lancia Qwen4-Max: un milione di token di contesto e prezzi bassi per il codice"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "edition": "mattina",
+      "titles": [
+        "Nvidia, 140 mila firme per riportare Jensen Huang: anche Musk tra i firmatari",
+        "Anthropic lancia i nuovi Mythos e Fable alla vigilia della quotazione in Borsa",
+        "ChatGPT Wallet: gli agenti di OpenAI ora pagano gli acquisti, con conferma biometrica"
+      ]
+    }
+  ]
+}

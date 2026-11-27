@@ -7,9 +7,11 @@ App mobile (web + Android + iOS) che mostra ogni giorno 10 notizie tech/AI, 10 t
 
 ## Stack
 - `docs/`: app web in HTML/CSS/JS puro (nessuna build). È anche la cartella servita da GitHub Pages.
-- `docs/data/latest.json`: edizione del giorno, l'unico file che cambia ogni giorno.
+- `docs/data/latest.json`: edizione del giorno, il file che l'app mostra all'apertura.
+- `docs/data/archive/`: storico, una copia per giorno (`AAAA-MM-GG.json`, identica a latest.json di quel giorno) più `indice.json` (date dalla più recente, con i titoli delle prime tre notizie). Lo legge il selettore "Edizioni passate" dell'app e lo legge la routine del mattino per non ripetere notizie: non rinominare la cartella. Nessuna cancellazione automatica.
+- `scripts/build-index.mjs`: rigenera `indice.json` dai file presenti in archivio.
 - Capacitor 8: `android/` e `ios/` impacchettano `docs/` come app native.
-- `scripts/validate-data.mjs`: pulizia e controllo privacy dei dati. `scripts/publish.sh`: pubblicazione.
+- `scripts/validate-data.mjs`: pulizia e controllo privacy di latest.json e di tutti i file in archivio. `scripts/publish.sh`: valida, salva la copia del giorno in archivio (sovrascrive se esiste: vale l'ultima versione del giorno), rigenera l'indice, fa commit e push. Deve restare compatibile con bash: la routine cloud lo lancia con `bash scripts/publish.sh`.
 
 ## Come si lancia
 ```
@@ -36,4 +38,4 @@ export JAVA_HOME=/opt/homebrew/opt/openjdk@21 ANDROID_HOME=/opt/homebrew/share/a
 - `docs/config.js` (indirizzo da cui le app native scaricano i dati), salvo cambio di hosting.
 
 ## Stato attuale
-App pubblicata su GitHub Pages, APK di debug compilato, progetto iOS pronto per Xcode. Routine quotidiana in Claude Code (task schedulato `daily-newsletters-app`).
+App pubblicata su GitHub Pages, APK di debug compilato, progetto iOS pronto per Xcode. Storico delle edizioni dal 16 novembre 2026. Routine quotidiana: routine cloud "Daily Newsletters - edizione del mattino" (7:18 ora di Roma), che clona il repo e lancia `bash scripts/publish.sh`; il vecchio task locale `daily-newsletters-app` è disattivato. Lavorando in locale, fai prima `git pull`: la routine pubblica direttamente su GitHub.

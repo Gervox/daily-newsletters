@@ -32,14 +32,36 @@
     return d && typeof d.date === "string" && Array.isArray(d.news) && Array.isArray(d.tools) && Array.isArray(d.extra);
   }
   function stamp(d) { return d.date + (d.edition === "sera" ? "b" : "a"); }
-  function fetchJson(url, ms) {
+  // opts.cached: true per i file che non cambiano (edizioni passate), così restano in cache
+  function fetchJson(url, ms, opts) {
+    opts = opts || {};
+    var check = opts.check || valid;
     var ctl = new AbortController();
     var timer = setTimeout(function () { ctl.abort(); }, ms);
     var sep = url.indexOf("?") === -1 ? "?" : "&";
-    return fetch(url + sep + "t=" + Date.now(), { cache: "no-store", signal: ctl.signal })
+    var req = opts.cached ? fetch(url, { signal: ctl.signal }) : fetch(url + sep + "t=" + Date.now(), { cache: "no-store", signal: ctl.signal });
+    return req
       .then(function (r) { if (!r.ok) throw new Error("http"); return r.json(); })
-      .then(function (d) { if (!valid(d)) throw new Error("schema"); return d; })
+      .then(function (d) { if (!check(d)) throw new Error("schema"); return d; })
       .finally(function () { clearTimeout(timer); });
+  }
+  // l'archivio sta accanto a latest.json: le app native lo scaricano dallo stesso indirizzo di config.js,
+  // con la copia inclusa nell'app come riserva
+  function archiveBases() {
+    var bases = [], remote = CFG.remoteUrl || "";
+    try { if (remote && new URL(remote).origin !== location.origin) bases.push(new URL("archive/", remote).href); } catch (e) {}
+    bases.push("data/archive/");
+    return bases;
+  }
+  function fetchArchive(name, opts) {
+    var bases = archiveBases();
+    function attempt(i) {
+      return fetchJson(bases[i] + name, 7000, opts).catch(function (err) {
+        if (i + 1 < bases.length) return attempt(i + 1);
+        throw err;
+      });
+    }
+    return attempt(0);
   }
   function load() {
     var remote = CFG.remoteUrl || "";
@@ -84,14 +106,14 @@
     });
   }
 
-  function render(d) {
+  function render(d, past) {
     data = d;
     var when = longDate(d.date) + (d.edition ? " · " + d.edition : "");
     $("date-label").textContent = when;
     $("foot-date").textContent = "Edizione di " + when;
 
     var stale = $("stale");
-    if (d.date < todayIso()) {
+    if (!past && d.date < todayIso()) {
       stale.textContent = "Stai leggendo l'edizione di " + longDate(d.date) + ". La nuova arriva in mattinata.";
       stale.hidden = false;
     } else { stale.hidden = true; }
@@ -157,7 +179,7 @@
   }
 
   /* ---------- scheda di dettaglio ---------- */
-  var detail = $("detail"), panel = detail.querySelector(".detail-panel"), lastFocus = null;
+  var detail = $("detail"), panel = detail.querySelector(".detail-panel"), lastFocus = null, sheetKind = null;
   function openDetail(kind, i, color) {
     var item = data && data[kind] && data[kind][i];
     if (!item) return;
@@ -166,8 +188,7 @@
     var label = isTool ? "Apri " + item.title : "Apri la notizia originale";
     var kicker = kind === "extra" ? (item.tag || item.k) : item.k;
     var num = kind === "news" ? "Notizia " + pad(i + 1) : isTool ? "Tool " + pad(i + 1) : "Fuori scaffale";
-    panel.style.setProperty("--c", color || "var(--accent)");
-    $("detail-body").innerHTML =
+    showSheet("item", color,
       '<div class="detail-meta"><span class="tag" style="--c:' + (color || "var(--accent)") + '">' + esc(kicker) + '</span><span class="num">' + esc(num) + "</span></div>" +
       '<h3 id="detail-title">' + esc(item.title) + "</h3>" +
       '<p class="text">' + esc(item.summary) + "</p>" +
@@ -175,7 +196,12 @@
       '<p class="src">Fonte: <b>' + esc(item.source) + "</b></p>" +
       (url
         ? '<a class="btn btn--accent btn--block" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + " " + icon("i-out") + "</a>"
-        : '<p class="nolink">Per questa notizia non c\'è un link pubblico alla fonte.</p>');
+        : '<p class="nolink">Per questa notizia non c\'è un link pubblico alla fonte.</p>'));
+  }
+  function showSheet(kind, color, html) {
+    sheetKind = kind;
+    panel.style.setProperty("--c", color || "var(--accent)");
+    $("detail-body").innerHTML = html;
     $("detail-body").scrollTop = 0;
     lastFocus = document.activeElement;
     detail.hidden = false;
@@ -223,6 +249,64 @@
     var card = e.target.closest("[data-kind]");
     if (card) openDetail(card.getAttribute("data-kind"), +card.getAttribute("data-i"), card.style.getPropertyValue("--c"));
   });
+
+  /* ---------- edizioni passate ---------- */
+  var today = null, viewing = null;
+  var DAY = /^\d{4}-\d{2}-\d{2}$/;
+  function archiveHead() {
+    return '<div class="detail-meta"><span class="tag" style="--c:var(--accent)">Archivio</span></div>' +
+      '<h3 id="detail-title">Edizioni passate</h3>';
+  }
+  function openArchive() {
+    showSheet("archive", "var(--accent)", archiveHead() + '<p class="src">Carico l\'elenco dei giorni…</p>');
+    fetchArchive("indice.json", { check: function (x) { return x && Array.isArray(x.editions); } }).then(function (idx) {
+      if (sheetKind !== "archive" || detail.hidden) return;
+      var days = idx.editions.filter(function (e) { return e && DAY.test(e.date); });
+      $("detail-body").innerHTML = archiveHead() +
+        '<p class="src">Tocca un giorno per rileggere la sua edizione completa.</p>' +
+        '<div class="days">' + days.map(function (e) {
+          var isLatest = today && e.date === today.date;
+          var isOpen = data && e.date === data.date;
+          var badge = isLatest ? "Ultima" : isOpen ? "In lettura" : "";
+          var titles = Array.isArray(e.titles) ? e.titles.join(" · ") : "";
+          return '<button type="button" class="day' + (isOpen ? " is-current" : "") + '" data-day="' + e.date + '">' +
+            "<b>" + esc(longDate(e.date)) + (badge ? "<span>" + badge + "</span>" : "") + "</b>" +
+            (titles ? "<small>" + esc(titles) + "</small>" : "") +
+            "</button>";
+        }).join("") + "</div>";
+    }, function () {
+      if (sheetKind !== "archive" || detail.hidden) return;
+      $("detail-body").innerHTML = archiveHead() +
+        '<p class="nolink">Non riesco a caricare l\'elenco delle edizioni passate. Controlla la connessione e riprova: intanto puoi continuare a leggere l\'edizione di oggi.</p>';
+    });
+  }
+  function openDay(date) {
+    if (today && date === today.date) return backToToday();
+    fetchArchive(date + ".json", { cached: true }).then(function (d) {
+      viewing = d.date;
+      render(d, true);
+      document.documentElement.classList.add("is-past");
+      $("past-date").textContent = longDate(d.date);
+      $("pastbar").hidden = false;
+      window.scrollTo({ top: 0, behavior: "instant" });
+      setTab("oggi");
+    }, function () { toast("Edizione non disponibile, riprova"); });
+  }
+  function backToToday() {
+    if (!viewing) return;
+    viewing = null;
+    document.documentElement.classList.remove("is-past");
+    $("pastbar").hidden = true;
+    if (today) render(today); else return location.reload();
+    window.scrollTo({ top: 0, behavior: "instant" });
+    setTab("oggi");
+  }
+  document.addEventListener("click", function (e) {
+    if (e.target.closest("[data-archive]")) return openArchive();
+    var day = e.target.closest("[data-day]");
+    if (day) { closeDetail(); openDay(day.getAttribute("data-day")); }
+  });
+  $("back-today").addEventListener("click", backToToday);
 
   /* ---------- carosello ---------- */
   var featuredEl = $("featured");
@@ -287,23 +371,26 @@
     toastTimer = setTimeout(function () { t.classList.remove("is-on"); }, 2400);
   }
   $("refresh").addEventListener("click", function () {
+    backToToday();
     var btn = this, before = data ? stamp(data) : "";
     btn.classList.remove("is-spinning");
     void btn.offsetWidth;
     btn.classList.add("is-spinning");
     load().then(function (d) {
       if (!d) return toast("Nessuna connessione");
-      if (stamp(d) !== before) { render(d); toast("Nuova edizione caricata"); }
+      if (viewing) return;
+      if (stamp(d) !== before) { today = d; render(d); toast("Nuova edizione caricata"); }
       else toast("Hai già l'ultima edizione");
     });
   });
   document.addEventListener("visibilitychange", function () {
-    if (document.visibilityState !== "visible" || !data || data.date >= todayIso()) return;
-    load().then(function (d) { if (d && stamp(d) !== stamp(data)) { render(d); toast("Nuova edizione caricata"); } });
+    if (document.visibilityState !== "visible" || viewing || !data || data.date >= todayIso()) return;
+    load().then(function (d) { if (d && !viewing && stamp(d) !== stamp(data)) { today = d; render(d); toast("Nuova edizione caricata"); } });
   });
 
   /* ---------- avvio ---------- */
   function start(d) {
+    today = d;
     if (d) render(d);
     else {
       $("date-label").textContent = "Nessuna edizione disponibile";

@@ -38,6 +38,9 @@ Le notizie stanno in `docs/data/latest.json`. Ogni mattina il task schedulato di
 ```
 Le app (web, Android, iOS) scaricano l'edizione nuova da GitHub Pages a ogni apertura: non serve reinstallarle.
 
+## Edizioni passate
+Lo script di pubblicazione salva anche una copia di ogni edizione in `docs/data/archive/` (un file per giorno, per esempio `2026-11-27.json`) e aggiorna l'elenco `docs/data/archive/indice.json`. Nell'app tocca **Edizioni passate** (in alto, sotto la data, oppure l'icona calendario nella barra) e scegli un giorno: si apre l'edizione completa di quel giorno. Il pulsante **Torna a oggi** riporta all'edizione del giorno. Le edizioni non vengono mai cancellate.
+
 ## Ricompilare l'APK dopo modifiche alla grafica
 ```bash
 export JAVA_HOME=/opt/homebrew/opt/openjdk@21 ANDROID_HOME=/opt/homebrew/share/android-commandlinetools && npx cap sync android && cd android && ./gradlew assembleDebug
