@@ -136,7 +136,7 @@
     {
       "k": "Agenti AI",
       "title": "Glasshand",
-      "summary": "Servizio che affitta agli agenti AI iPhone e Mac veri, ospitati in un data center e usabili via API da strumenti come Claude Code, Codex o Cursor. Serve per provare app iOS o usare app che richiedono un telefono; a fine noleggio i dati sono cancellati.",
+      "summary": "Servizio che affitta agli agenti AI iPhone e Mac veri, ospitati in un data center e usabili via API da strumenti come Claude Code, Codex o Cursor. Serve per provare app iOS o app che richiedono un telefono; a fine noleggio i dati sono cancellati.",
       "note": "Prezzi da elenchi di terzi (circa 60 dollari al mese per un iPhone e 90 per un Mac), non verificati sul sito ufficiale, che non ho potuto aprire.",
       "source": "Horizon AI",
       "url": "https://glasshand.com/"
