@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-11-28",
+      "edition": "mattina",
+      "titles": [
+        "Nvidia ferma le spedizioni di server AI verso Malaysia, Singapore, Thailandia e Indonesia",
+        "OpenAI contrattacca Apple: accuse di segreti rubati e pressioni sui fornitori",
+        "Fisico di Stanford propone una teoria della gravità quantistica con GPT-6 Astra"
+      ]
+    },
+    {
       "date": "2026-11-27",
       "edition": "mattina",
       "titles": [

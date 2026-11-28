@@ -1,252 +1,245 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "edition": "mattina",
-  "newsletters": 32,
+  "newsletters": 21,
   "news": [
     {
-      "k": "Spazio e AI",
-      "title": "La Fcc approva fino a 1 milione di satelliti SpaceX per data center in orbita",
-      "summary": "Il 25 novembre la Commissione federale delle comunicazioni (Fcc) ha dato a SpaceX un'approvazione condizionata per Starmind, una rete di fino a un milione di satelliti che eseguono calcoli di intelligenza artificiale in orbita, tra 500 e 1.002 chilometri di quota. Amazon, Viasat e la Società astronomica americana si erano opposte per detriti e interferenze. SpaceX ha sette anni per mettere in servizio il primo satellite e quattordici per completare la costellazione.",
-      "note": "È una licenza, non un data center funzionante: prima di lanciare oltre i 600 km serve un piano per i detriti e la Fcc non ha ancora deciso sulla deroga per il rientro dei satelliti. Vale solo per gli Stati Uniti.",
-      "source": "Horizon AI · The Update · 8020AI · Humans at Magica",
-      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+      "k": "Chip e Cina",
+      "title": "Nvidia ferma le spedizioni di server AI verso Malaysia, Singapore, Thailandia e Indonesia",
+      "summary": "Secondo Financial Times e Wall Street Journal, Nvidia ha chiesto a partner come Dell e Super Micro di sospendere le spedizioni di server AI verso Malaysia, Singapore, Thailandia e Indonesia, finché non verifica che rispettino le regole americane sull'export. La mossa segue la norma del Dipartimento del Commercio in vigore dal 19 novembre, che chiude la scorciatoia con cui aziende cinesi affittavano potenza di calcolo in data center del Sud-est asiatico. Un istituto di ricerca stima che questi impianti fornissero circa il 24% del calcolo AI cinese.",
+      "note": "La durata della pausa non è stata comunicata e Dell e Super Micro non hanno commentato. Non ho potuto aprire gli articoli originali: i dettagli vengono da cronache che li citano.",
+      "source": "FutureTools · Humans at Magica · Horizon AI",
+      "url": "https://qz.com/nvidia-pauses-server-shipments-southeast-asia-export-controls-112726"
     },
     {
-      "k": "AI e biologia",
-      "title": "OpenAI: GPT-6 progetta proteine e 35 su 322 si legano al bersaglio in laboratorio",
-      "summary": "Secondo un lavoro pubblicato da OpenAI il 24 novembre, il modello GPT-6.2 ha disegnato nuove proteine usando solo ragionamento e codice. In laboratorio 35 delle 322 piccole proteine «leganti» progettate con il suo aiuto si sono attaccate al bersaglio (10,9%), su cinque bersagli diversi; in un secondo test 14 su 107 sequenze nuove hanno funzionato. Il modello ha anche ridisegnato parti di anticorpi che hanno mantenuto il legame.",
-      "note": "È un testo non ancora valutato da altri scienziati. Nei test altri modelli specializzati hanno scelto le sequenze e, per alcune cronache, i risultati migliori vengono da un modello interno e non da quello pubblico. Non ho trovato la pagina originale di OpenAI.",
-      "source": "Humans at Magica · The Rundown AI",
-      "url": "https://www.unite.ai/openai-reports-gpt-6-designs-proteins-with-reasoning-and-code/"
+      "k": "Cause legali",
+      "title": "OpenAI contrattacca Apple: accuse di segreti rubati e pressioni sui fornitori",
+      "summary": "Il 27 novembre OpenAI ha presentato domande riconvenzionali nella causa che Apple le aveva intentato a luglio. Sostiene che Apple abbia ottenuto informazioni riservate sui suoi futuri dispositivi riassumendo un ex dipendente e che faccia pressione sui fornitori perché rivelino i progetti per OpenAI e i dipendenti con esperienza Apple. Le accuse comprendono furto di segreti industriali, interferenza contrattuale e concorrenza sleale. Apple parla di un modo per distrarre dal merito della sua causa, il cui processo è fissato al 19 luglio 2027.",
+      "note": "Nessuna accusa è stata provata in tribunale. Molte cronache parlano di «nuova causa», ma si tratta di richieste dentro il procedimento già aperto. Il testo depositato non è stato letto direttamente.",
+      "source": "What's Up in AI",
+      "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html"
     },
     {
-      "k": "Software e AI",
-      "title": "Anthropic ha riscritto in Rust l'API di Claude con l'aiuto di agenti Claude",
-      "summary": "Anthropic ha spostato da Python a Rust il servizio Messages API, quello che gestisce ogni richiesta a Claude. Agenti Claude hanno cercato le differenze fra vecchia e nuova versione usando il traffico reale, senza interruzioni. La newsletter 8020AI, citando un articolo tecnico di Anthropic, parla di circa il 70% di CPU in meno per richiesta e di un primo token più rapido del 20%. I test passavano al 98%, ma sul traffico vero solo il 25% delle risposte era identico.",
-      "note": "I numeri vengono da 8020AI: non ho trovato l'articolo originale di Anthropic. Altre cronache, da un podcast, indicano un calo di CPU del 40-50%, quindi il 70% non è confermato.",
-      "source": "8020AI",
-      "url": "https://aiweekly.co/alerts/anthropic-rewrote-claudes-messages-api-in-rust-in-5-months"
+      "k": "Fisica e AI",
+      "title": "Fisico di Stanford propone una teoria della gravità quantistica con GPT-6 Astra",
+      "summary": "Venkatesa Chandrasekaran, fisico di Stanford che lavora anche con OpenAI, ha pubblicato il 25 novembre su arXiv un testo di 83 pagine che propone un modo di descrivere la gravità con la meccanica quantistica. Scrive che GPT-6 Astra l'ha aiutato per mesi con calcoli e dimostrazioni, per circa 400 milioni di token. Il testo riguarda solo lo spazio vuoto, senza materia. Sam Altman lo ha elogiato; Jonathan Oppenheim (UCL) dice che non stabilisce una teoria quantistica della gravità, Peter Woit (Columbia) lo giudica una mossa pubblicitaria.",
+      "note": "È un preprint non ancora valutato da altri fisici e non è precisato quali parti abbia svolto l'AI. Non ho potuto aprire il testo su arXiv: i dettagli vengono da cronache.",
+      "source": "The Rundown AI · Humans at Magica",
+      "url": "https://forklog.com/en/ai-assisted-quantum-gravity-approach-sparks-debate/"
     },
     {
-      "k": "Privacy",
-      "title": "Signal limita gli screenshot sui telefoni per tenere fuori gli agenti AI dalle chat",
-      "summary": "Signal ha attivato nelle app per telefono nuove restrizioni agli screenshot, perché gli assistenti AI integrati nei sistemi operativi potrebbero catturare messaggi privati anche se l'app è cifrata. Su iPhone con la versione più recente c'è un'impostazione che blocca Siri e altri assistenti, attiva di default; su Android la protezione scatta quando l'app rileva un assistente che prova a leggere lo schermo. Si può disattivare, ma Signal avverte che così restano esposti anche i messaggi dei contatti.",
-      "note": "Secondo la presidente Meredith Whittaker la misura è incompleta: non impedisce agli agenti di leggere i file già salvati sul telefono. La data dell'annuncio cambia da una cronaca all'altra (20-21 novembre).",
-      "source": "FutureTools",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
+      "k": "AI cinese",
+      "title": "Cina: i nuovi modelli di Zhipu e Moonshot slittano per i limiti Usa su chip e dati",
+      "summary": "Secondo Reuters, le restrizioni americane stanno rallentando i principali laboratori cinesi. Zhipu AI (Z.ai) ha rimandato GLM-5.5, previsto per novembre, a inizio 2027 o oltre. Moonshot AI prevede che l'intervallo fra due modelli di punta possa passare da circa sei mesi a un anno o più, e che Kimi K4 arrivi verso metà 2027. Pesano la regola Usa del 19 novembre sul calcolo nei data center esteri e le difese di OpenAI e Anthropic contro la «distillazione», cioè l'addestramento su risposte di altri modelli.",
+      "note": "Le informazioni vengono da fonti anonime citate da Reuters: non ho potuto aprire l'originale e le date di uscita possono cambiare. Per GLM-5.5 le cronache indicano «inizio 2027», non una data certa.",
+      "source": "Horizon AI · The Rundown AI · Humans at Magica",
+      "url": "https://finimize.com/content/chinas-ai-labs-are-hitting-a-longer-release-cycle"
+    },
+    {
+      "k": "Neurotecnologie",
+      "title": "Neuralink: la Fda autorizza LINK, studio «pivotal» dell'impianto su persone con SLA",
+      "summary": "Il 25 novembre Neuralink ha annunciato che la Fda, l'ente americano per i farmaci, ha autorizzato LINK, uno studio «pivotal», cioè di fase avanzata, del suo impianto cerebrale in adulti con sclerosi laterale amiotrofica. Servirà a verificare se persone con grave paralisi possono controllare dispositivi digitali col pensiero e a seguirne la sicurezza a lungo termine in più centri. L'azienda dice di avere già più di 30 partecipanti in studi precedenti negli Stati Uniti, in Canada e nel Regno Unito. Il permesso riguarda lo studio, non la vendita del dispositivo.",
+      "note": "Tutto parte dall'annuncio dell'azienda: numero di partecipanti, sedi e criteri oltre alla diagnosi non sono stati resi noti. Il «primo studio pivotal» negli Usa è una definizione di Neuralink, non della Fda.",
+      "source": "The Update",
+      "url": "https://thenextweb.com/news/neuralink-fda-approval-link-pivotal-study-als"
     },
     {
       "k": "Acquisti con l'AI",
-      "title": "Walmart apre a Muse di Meta per il Black Friday; Amazon resta chiusa agli agenti",
-      "summary": "Walmart permette ai clienti di fare acquisti con Muse, l'assistente AI di Meta: si collega il proprio account, Muse cerca i prodotti, confronta i prezzi e prepara il carrello. Il cliente può fissare limiti di spesa e chiedere conferma prima di ogni acquisto. Walmart dice che Muse non vede lo storico degli acquisti né i dati personali e prevede di aprire il suo Agent Gateway ad altri assistenti. Amazon, invece, ha bloccato gli agenti AI esterni.",
-      "note": "Le funzioni vengono da Mindstream. Il link spiega l'integrazione di Muse con Walmart, ma non ho trovato la pagina sulle offerte del Black Friday. Muse è indicato per adulti negli Stati Uniti.",
-      "source": "Mindstream",
-      "url": "https://cryptobriefing.com/meta-muse-walmart-gap-best-buy-integration/"
+      "title": "Amazon e Meta trattano per riaprire lo store all'agente Muse: nodi su pubblicità e ricerca",
+      "summary": "Secondo Fortune, che cita persone informate sui colloqui, Amazon e Meta si sono incontrate più volte per discutere se l'agente AI Muse possa tornare a fare acquisti su Amazon, da cui è stato bloccato a settembre. Restano aperti due nodi: come mostrare i risultati di ricerca e come trattare la pubblicità, che per Amazon è una fonte importante di ricavi. Un accordo richiederebbe il via libera dei due amministratori delegati. Meta vende già tramite Muse con Walmart, Shopify e Best Buy.",
+      "note": "Nessun accordo è stato annunciato e le aziende non hanno commentato: le fonti di Fortune sono anonime e i termini possono cambiare. Aggiorna la notizia del 27 novembre sul blocco di Amazon.",
+      "source": "AI for Ecommerce and Amazon Sellers",
+      "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/"
     },
     {
       "k": "Chat e privacy",
-      "title": "Character.AI in bancarotta: gli Stati Usa vogliono vincoli sulla vendita delle chat",
-      "summary": "Character.AI, la piattaforma di chatbot in bancarotta (Chapter 11) negli Stati Uniti dall'ottobre scorso, è al centro di un braccio di ferro: un gruppo di procuratori generali statali chiede al tribunale del Delaware di porre condizioni a chi comprerà l'azienda, come controlli sull'età, tutele per i minori, cancellazione dei dati e limiti all'uso delle chat private per addestrare l'AI. Le conversazioni riguardano oltre 20 milioni di utenti, fra cui più di due milioni di minorenni.",
-      "note": "Humans at Magica parla di 42 Stati, 21 milioni di account e di un acquirente anonimo: non ho trovato conferme. Le fonti che ho letto parlano di circa 40 procuratori e di un'asta fissata per il 23 novembre, di cui non conosco l'esito.",
-      "source": "Humans at Magica",
-      "url": "https://ppc.land/character-ai-faces-40-attorneys-general-over-who-can-buy-its-users-chats/"
+      "title": "Character.AI: 42 Stati chiedono di bloccare l'asta delle chat, prevista il 1° dicembre",
+      "summary": "Una coalizione di 42 procuratori generali statali ha chiesto al tribunale fallimentare del Delaware di impedire a Character.AI di mettere all'asta le chat private di oltre 21 milioni di account americani, insieme a indirizzi IP e altri metadati. Secondo la coalizione, circa 2,1 milioni di account sarebbero di minorenni. Gli Stati vogliono almeno che le conversazioni dei minori e i dati sensibili siano esclusi e che chi compra rispetti vincoli di privacy. La società, in bancarotta da ottobre, aveva promesso agli utenti di non vendere dati personali.",
+      "note": "Aggiorna la notizia del 27 novembre: le fonti indicano l'asta il 1° dicembre, mentre una cronaca parla di un'udienza il 3 e 4 dicembre. Il dato sui minori compare in meno fonti di quello sui 21 milioni.",
+      "source": "Horizon AI · Mindstream",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
     },
     {
-      "k": "Commercio online",
-      "title": "Amazon prepara un archivio di quasi tutti i prodotti in vendita nel mondo",
-      "summary": "Secondo un documento interno di pianificazione citato da Reuters il 13 novembre, Amazon lavora a un progetto chiamato World Product Graph: raccogliere dati dettagliati su quasi ogni prodotto in vendita, anche quelli che non tiene a magazzino. I dati arriverebbero da marchi e rivenditori e dalle pagine di altri negozi. L'obiettivo è che gli acquirenti non vadano su Google o sugli agenti AI per confrontare i prodotti. La data di uscita indicata è il 1° ottobre 2027.",
-      "note": "Amazon dice che il documento potrebbe non rispecchiare la strategia attuale e che alcuni numeri sono superati. La data è «ambiziosa» e il progetto potrebbe cambiare o fermarsi.",
-      "source": "AI for Ecommerce and Amazon Sellers",
-      "url": "https://cryptobriefing.com/amazon-world-product-graph-plan-2027/"
+      "k": "App e privacy",
+      "title": "Google Play mostrerà telefono e indirizzo degli sviluppatori indipendenti da marzo 2027",
+      "summary": "Google Play chiede agli sviluppatori di dichiarare entro il 1° febbraio 2027 se operano come «trader», cioè come professionisti, e dal 1° marzo 2027 mostrerà pubblicamente i loro contatti. Per chi lavora da solo e guadagna nello Spazio economico europeo o nel Regno Unito con app a pagamento, acquisti in-app o pubblicità, significa numero di telefono e indirizzo verificato; le caselle postali non sono accettate. La regola nasce dalle norme europee sui mercati online e ha già suscitato proteste di chi lavora da casa.",
+      "note": "Le fonti non concordano se i dati saranno visibili solo in Europa e Regno Unito o in tutto il mondo: conviene controllare la pagina di assistenza di Google. Non ho potuto aprire l'articolo.",
+      "source": "Mindstream",
+      "url": "https://www.androidauthority.com/google-forcing-developers-publish-addresses-online-3739622/"
     },
     {
-      "k": "Programmazione",
-      "title": "Cognition lancia SWE-2.1 per Devin: Terminal-Bench da 24,2 a 50,0",
-      "summary": "Cognition, l'azienda di Devin, ha presentato il modello SWE-2.1: nel test Terminal-Bench 4.1 passa da 24,2 a 50,0 punti e in FrontierCode 2.0 da 24,1 a 41,3. Esistono una versione per la sicurezza informatica e una «Lightning», circa dieci volte più veloce, che gira su chip Cerebras a circa 600 token al secondo. È gratuito per i piani Devin a pagamento fino all'8 dicembre.",
-      "note": "Punteggi dichiarati dall'azienda e non verificati: non ho trovato la pagina ufficiale. The Code riferisce che sulla sicurezza resta dietro i modelli di Anthropic e OpenAI (80 contro 91 e 100 su ExploitBench).",
-      "source": "8020AI · The Code",
-      "url": null
+      "k": "ChatGPT",
+      "title": "ChatGPT unisce Chat e Work in un'unica esperienza con un solo limite d'uso",
+      "summary": "OpenAI sta unendo le schede Chat e Work di ChatGPT in un'unica esperienza, provata prima con un piccolo gruppo di abbonati Pro. Le due funzioni condivideranno un solo limite d'uso, mentre le chat con il modello Instant restano fuori dal conteggio. Da dicembre un'allocazione condivisa riguarderà ChatGPT e Codex per i piani Plus, Pro e Business. OpenAI dice che la maggior parte degli utenti non noterà differenze, ma chi lo usa molto potrebbe raggiungere i limiti prima, e alcuni abbonati protestano.",
+      "note": "I dettagli vengono da cronache che citano l'email agli abbonati, inviata a inizio novembre, e la pagina di assistenza: non ho letto la pagina originale. OpenAI non ha pubblicato i valori esatti dei limiti.",
+      "source": "Mindstream · The Code",
+      "url": "https://letsdatascience.com/news/openai-to-merge-chatgpt-chat-and-work-tabs-pool-codex-usage-a4ede6bc"
     },
     {
-      "k": "Dati e giochi",
-      "title": "Karpathy trasforma i dati pubblici Usa in una mappa a esagoni stile Civilization",
-      "summary": "Andrej Karpathy ha chiesto a Claude di costruire una mappa degli Stati Uniti come in un gioco di strategia, con caselle esagonali e numeri reali. Secondo le newsletter il modello ha lavorato circa sette ore, usato 31 fonti pubbliche e scritto 45.000 righe di codice. Ogni zona riceve un ruolo in base ai dati, per esempio un campus scientifico dove un lavoratore su quattro è nella scienza o nella tecnologia, e si può passare a reddito o disastri passati. Karpathy dice di averla fatta perché è divertente da esplorare.",
-      "note": "Dettagli da TAAFT e The Code: non ho trovato la pagina del progetto né altre fonti. The Code scrive che ha usato Opus 5.5 e consumato metà della quota settimanale.",
-      "source": "TAAFT · The Code",
-      "url": null
-    },
-    {
-      "k": "TV e AI",
-      "title": "Google deposita un brevetto per un canale TV con l'AI in cui sei tu il protagonista",
-      "summary": "Google ha depositato un brevetto per «My Channel», un canale televisivo che crea programmi su misura con l'AI. Usa ciò che sa di te, come cosa guardi, lingua, età e luogo, per scrivere la richiesta a un modello video, costruisce un avatar dalle tue foto e usa come battute le frasi che dici all'assistente della TV. Il brevetto lascia spazio anche a pubblicità dentro i video.",
-      "note": "È solo un brevetto: Google non ha annunciato un prodotto e molti brevetti non diventano mai servizi. Non ho trovato la pubblicazione ufficiale; la descrizione viene da The Update e TAAFT.",
-      "source": "The Update · TAAFT",
-      "url": null
+      "k": "Lingue e costi",
+      "title": "Studio CLEAR: lo stesso testo può richiedere fino a 17 volte più token in alcune lingue",
+      "summary": "Una ricerca della Coalition for Language Equity in AI Research (CLEAR), su circa 200 lingue, mostra che i «tokenizer», i programmi che spezzano le parole in pezzi per i modelli AI, trattano le lingue in modo molto diverso. Lo stesso contenuto può richiedere fino a 17 volte più token, e quindi costare di più, nelle lingue servite peggio. Nel tokenizer di GPT-5 una frase vale 13 token in inglese, 26 in malayalam e 78 in amarico. Nelle 20 lingue più usate online lo scarto va da 1,5 a 5 volte.",
+      "note": "Lo studio è del 29 settembre e The Batch lo riprende ora. Il 17 è un conteggio di token, non la spesa reale per svolgere un compito.",
+      "source": "The Batch",
+      "url": "https://restofworld.org/2026/ai-tokenizer-tax-non-english-languages-cost-inequity/"
     }
   ],
   "tools": [
     {
-      "k": "Note e agenti",
-      "title": "Obsidian Skills",
-      "summary": "Raccolta gratuita e open source di istruzioni che insegna ad agenti come Claude Code e Codex a lavorare dentro le note di Obsidian, rispettandone i formati senza rompere collegamenti o canvas. Si installa da GitHub.",
-      "note": "Un'analisi di terzi segnala che il contenuto viene aggiornato di rado: le funzioni nuove di Obsidian possono non essere coperte subito.",
-      "source": "TAAFT",
-      "url": "https://github.com/kepano/obsidian-skills"
-    },
-    {
-      "k": "Slide",
-      "title": "Pitch",
-      "summary": "Programma per presentazioni il cui agente AI crea una presentazione da una richiesta scritta e da file allegati, con i colori e i font del tuo marchio. Ogni slide resta modificabile e si scarica in PowerPoint o PDF.",
-      "note": "Funzioni descritte dall'azienda; prezzi non verificati.",
-      "source": "TAAFT",
-      "url": "https://pitch.com/"
-    },
-    {
-      "k": "Immagini e video",
-      "title": "Artlist",
-      "summary": "Piattaforma che riunisce in un unico abbonamento oltre cento modelli di AI per immagini, video, voce e musica, senza aprire account separati con ogni fornitore.",
-      "note": "Non tutti i modelli sono inclusi senza crediti e la generazione illimitata vale solo per alcuni: controlla il piano prima di pagare.",
-      "source": "TAAFT",
-      "url": "https://artlist.io/ai/models"
-    },
-    {
-      "k": "Siti web",
-      "title": "Agent Ready Scanner (Elementor)",
-      "summary": "Strumento gratuito: inserisci l'indirizzo di un sito pubblico e ottieni un punteggio che dice quanto è facile per agenti come ChatGPT, Claude o Perplexity trovarlo, leggerlo e usarlo, con un consiglio per ogni controllo non superato.",
-      "note": "Non serve usare Elementor, ma le correzioni guidate sono pensate per WordPress. Non vede le pagine riservate.",
-      "source": "TAAFT",
-      "url": "https://elementor.com/checker/"
-    },
-    {
-      "k": "SEO e blog",
-      "title": "The SEO Agent",
-      "summary": "Servizio che prepara articoli per il tuo sito: li approvi uno per uno nel pannello e un plugin li pubblica su WordPress. Pubblica anche su Webflow, Shopify e Wix. Prova a 1 dollaro per tre giorni, poi 99 dollari al mese.",
-      "note": "Prezzo e funzionamento del plugin vengono dalla sua scheda su WordPress; un articolo al giorno e la scelta delle parole chiave sono dichiarati dalla newsletter.",
-      "source": "What's Up in AI",
-      "url": "https://theseoagent.ai/"
-    },
-    {
-      "k": "Test del software",
-      "title": "TestSprite",
-      "summary": "Agente AI che pianifica, genera ed esegue test su applicazioni frontend e backend e suggerisce le correzioni. Si usa da terminale con una CLI open source oppure con il server MCP in editor come Cursor, VS Code e Claude Code.",
-      "note": "Il risparmio sui costi di test fino al 90% è un dato dichiarato dall'azienda.",
-      "source": "Horizon AI",
-      "url": "https://testsprite.com/"
+      "k": "Browser",
+      "title": "Ladybird",
+      "summary": "Browser indipendente costruito da zero, senza codice di Chrome, Safari o Firefox, sviluppato da un'organizzazione senza scopo di lucro che vive di donazioni. La versione alpha è pensata per sviluppatori e curiosi, per Linux e Mac con processore Apple.",
+      "note": "Non ho trovato conferma che l'alpha sia già uscita: il sito parla di «entro quest'anno». Non è adatto all'uso quotidiano.",
+      "source": "The Update",
+      "url": "https://ladybird.org/"
     },
     {
       "k": "AI offline",
-      "title": "Tiiny AI Pocket Lab",
-      "summary": "Scatola grande come un power bank che esegue modelli AI di grandi dimensioni sul dispositivo: dopo il download del modello funziona senza internet, si collega a un Mac o a un PC e tiene i file cifrati al suo interno.",
-      "note": "È un prodotto fisico a pagamento: prezzi e disponibilità attuali non verificati (cronache d'inizio anno parlavano di una raccolta fondi con prezzo da 1.399 dollari). Prestazioni dichiarate dall'azienda.",
+      "title": "Ternary Bonsai (PrismML)",
+      "summary": "Versione compressa del modello Qwen3.8 da 27 miliardi di parametri, grande circa 5,9 GB, pensata per far girare un assistente di programmazione sul proprio computer senza inviare il codice a servizi esterni. Licenza Apache 2.0, con istruzioni per llama.cpp e MLX.",
+      "note": "Prestazioni dichiarate dall'azienda (circa il 98% del modello originale); su Terminal-Bench 2.1 un'analisi indipendente indica 52,8 contro 69,7. La newsletter cita la versione 2.5: ho trovato la scheda del modello 27B.",
+      "source": "The Code",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf"
+    },
+    {
+      "k": "Modelli locali",
+      "title": "Magnitude",
+      "summary": "Programma open source che analizza il tuo computer, consiglia i modelli AI adatti e li ottimizza per quell'hardware, così girano in locale senza chiavi API né invio dei dati a servizi esterni. Funziona su Apple Silicon, schede Nvidia e AMD o con il solo processore.",
+      "note": "Sul supporto a Windows le fonti non concordano (nativo o tramite WSL) e una recensione segnala errori iniziali: controlla la documentazione.",
       "source": "TAAFT",
-      "url": "https://www.tiiny.ai/"
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "k": "AI offline",
+      "title": "llama.cpp",
+      "summary": "Programma open source per eseguire modelli linguistici sul proprio computer, anche senza scheda grafica. Ha raggiunto la versione 1.0.0 dopo oltre tre anni e alimenta app come Ollama e LM Studio. Include un server compatibile con le interfacce di OpenAI e Anthropic.",
+      "note": "Servono modelli in formato GGUF. Secondo le fonti la 1.0.0 è del 13 novembre e introduce versioni numerate che segnalano le incompatibilità.",
+      "source": "The Batch",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "k": "Siti web",
+      "title": "Cloudflare AI Search",
+      "summary": "Servizio di Cloudflare che costruisce un motore di ricerca sui contenuti del tuo sito o dei tuoi dati, così gli agenti AI possono interrogarli con parole chiave o domande. È disponibile in via generale dal 1° ottobre, con una quota mensile gratuita sui piani Workers.",
+      "note": "La newsletter parla di un'opzione «Search for Agents» e di invio email gratuito sul piano base: non ho trovato conferma di nessuna delle due (l'invio email richiede il piano a pagamento).",
+      "source": "The Code",
+      "url": "https://developers.cloudflare.com/ai-search/"
+    },
+    {
+      "k": "Giochi",
+      "title": "Wanaka Studio",
+      "summary": "Ambiente che trasforma una descrizione scritta in un gioco 3D giocabile nel browser: un agente AI propone meccaniche e risorse, poi si può modificare il mondo con un editor visivo. I giochi finiti si condividono con un link, senza scaricare nulla.",
+      "note": "Funzioni descritte dal lancio su Product Hunt e da elenchi di prodotti; prezzi non verificati (indicato come «freemium»). Non ho potuto aprire il sito.",
+      "source": "Horizon AI",
+      "url": "https://studio.wanaka.app/"
     },
     {
       "k": "Agenti AI",
-      "title": "MyClaw",
-      "summary": "Servizio che ospita online, senza installazioni, un agente OpenClaw sempre attivo su un'istanza privata con backup giornalieri. L'agente può usare app e browser per svolgere compiti da solo.",
-      "note": "Un listino di terzi indica prezzi da 19 dollari al mese. La memoria condivisa fra più persone citata dalla newsletter non l'ho trovata confermata.",
+      "title": "Glasshand",
+      "summary": "Servizio che affitta agli agenti AI iPhone e Mac veri, ospitati in un data center e usabili via API da strumenti come Claude Code, Codex o Cursor. Serve per provare app iOS o usare app che richiedono un telefono; a fine noleggio i dati sono cancellati.",
+      "note": "Prezzi da elenchi di terzi (circa 60 dollari al mese per un iPhone e 90 per un Mac), non verificati sul sito ufficiale, che non ho potuto aprire.",
       "source": "Horizon AI",
-      "url": "https://myclaw.ai/"
+      "url": "https://glasshand.com/"
     },
     {
-      "k": "Vendite",
-      "title": "ChatGPT for Sales",
-      "summary": "Plugin di OpenAI per ChatGPT che porta nel lavoro commerciale i dati di Salesforce, HubSpot, Close o monday CRM, per preparare le chiamate, rivedere gli impegni presi con i clienti e pianificare i passi successivi.",
-      "note": "Lo attiva l'amministratore dei piani ChatGPT Business o Enterprise, quindi non è pensato per l'uso personale. Prezzi non indicati.",
-      "source": "The Rundown AI",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales/"
-    },
-    {
-      "k": "Vendite",
-      "title": "PitchMonster",
-      "summary": "Piattaforma in cui i venditori fanno pratica con acquirenti simulati dall'AI: chiamate a freddo, incontri di scoperta, demo e obiezioni, con punteggio e consigli dopo ogni prova. Si collega a Salesforce e Gong.",
-      "note": "Prova gratuita di 14 giorni secondo la newsletter; gli elenchi di terzi indicano da 39 dollari a utente al mese. I miglioramenti sulle vendite sono dichiarati dall'azienda.",
-      "source": "What's Up in AI",
-      "url": "https://pitchmonster.io/"
+      "k": "Dettatura",
+      "title": "Wispr Flow",
+      "summary": "App di dettatura vocale che trascrive ciò che dici ovunque scrivi. L'azienda ha presentato il modello Canto, pensato per capire meglio la voce in ambienti rumorosi o con più lingue, e dichiara un errore del 3,4% sulle parole nell'inglese di uso reale.",
+      "note": "Numeri dichiarati dall'azienda e non verificati da terzi. La newsletter cita «Canto-2»: ho trovato solo il modello Canto.",
+      "source": "Wispr Flow",
+      "url": "https://wisprflow.ai/"
     }
   ],
   "extra": [
     {
-      "tag": "Curiosità",
-      "k": "Il Ringraziamento",
-      "title": "Il Thanksgiving nacque dalla campagna di Sarah Josepha Hale, iniziata nel 1827",
-      "summary": "Il Ringraziamento americano, festeggiato ieri, deve molto a Sarah Josepha Hale, direttrice di una rivista femminile. Dal 1827 scrisse articoli per chiedere una festa nazionale annuale e il 28 settembre 1863, in piena guerra civile, scrisse a Lincoln proponendo di seguire l'esempio di Washington, che nel 1789 aveva proclamato un Ringraziamento nazionale. Lincoln emanò il proclama nell'ottobre 1863; il testo fu redatto dal segretario di Stato William Seward.",
-      "note": "Mindstream scrive che Hale scrisse a cinque presidenti: non l'ho trovato nelle fonti che ho letto. Gli storici discutono quanto peso dare al suo ruolo.",
-      "source": "Mindstream",
-      "url": "https://www.history.com/news/abraham-lincoln-and-the-mother-of-thanksgiving"
+      "tag": "Attualità",
+      "k": "Lavoro in regione",
+      "title": "Osoppo, muore a 26 anni l'operaio schiacciato alla Pittini: sciopero nei reparti a caldo",
+      "summary": "È morto dopo cinque giorni Samuele Corva, 26 anni, di Raveo, rimasto gravemente ferito domenica 22 novembre nello stabilimento Pittini di Osoppo. Durante un intervento di manutenzione è stato schiacciato da un pesante manufatto in acciaio ed era stato ricoverato in condizioni disperate a Udine. Fim Cisl, Fiom Cgil e Uilm Uil hanno proclamato uno sciopero immediato negli stabilimenti a caldo, fino alle 6 di sabato 28 novembre, chiedendo che si faccia piena luce sulla dinamica e si accertino le responsabilità.",
+      "note": "La dinamica è ancora in accertamento. Le cronache non concordano su un dettaglio: una dice che è morto la notte precedente, altre venerdì 27 novembre.",
+      "source": "Messaggero Veneto",
+      "url": "https://www.messaggeroveneto.it/cronaca/osoppo-morto-loperaio-di-26-anni-schiacciato-da-un-manufatto-dacciaio-alla-pittini-xar810hg"
     },
     {
-      "tag": "Curiosità",
-      "k": "Storia di un oggetto",
-      "title": "Il pluriball nacque nel 1957 come carta da parati e fu poi usato per un computer IBM",
-      "summary": "Nel 1957 due ingegneri, Alfred Fielding e Marc Chavannes, saldarono due tende da doccia per ottenere una carta da parati con rilievo: nessuno la volle. Provarono a venderla come isolante per serre, senza successo. Nel 1960 fondarono la Sealed Air e la svolta arrivò quando IBM cercò un modo per spedire in sicurezza il computer 1401. Oggi il prodotto si chiama Bubble Wrap, in italiano pluriball.",
-      "note": "I dettagli cambiano da fonte a fonte: per esempio chi fece scoppiare per primo le bolle e l'anno dell'uso con IBM (1960 o 1961).",
-      "source": "Mindstream",
-      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+      "tag": "Attualità",
+      "k": "Medio Oriente",
+      "title": "Kuwait, morti due tecnici italiani di Rheinmetall in un raid con droni attribuito all'Iran",
+      "summary": "Antonio Saccoccio, 65 anni, ed Emanuele Lo Russo, 36, entrambi del Lazio, sono morti in Kuwait colpiti da schegge di droni. Erano tecnici di Rheinmetall Italia, esperti del sistema di difesa Skyguard. Le autorità locali attribuiscono il raid all'Iran; il ministro degli Esteri Tajani ha detto che ci si lamenterà con Teheran, ma l'Iran nega ogni coinvolgimento e si dice pronto a una commissione d'inchiesta congiunta. Si valuta di rafforzare la sicurezza del contingente italiano in Libia.",
+      "note": "L'attribuzione all'Iran viene dalle autorità kuwaitiane e Teheran la respinge. La procura di Roma ha aperto un'indagine; non risulta ancora costituita la commissione congiunta.",
+      "source": "Sky TG24 Insider · The Update",
+      "url": "https://tg24.sky.it/mondo/2026/11/27/kuwait-attacco-droni-morti-due-italiani-cosa-e-successo"
     },
     {
-      "tag": "Curiosità",
-      "k": "Trent'anni fa",
-      "title": "26 novembre 1996: la Juventus vince la Coppa Intercontinentale con un gol di Del Piero",
-      "summary": "Il 26 novembre 1996, allo stadio Nazionale di Tokyo, la Juventus batté 1-0 il River Plate nella Coppa Intercontinentale. Il gol decisivo lo segnò Alessandro Del Piero all'81° minuto e fu scelto come migliore in campo. I bianconeri erano campioni d'Europa dalla primavera e con quella vittoria si presero anche il titolo mondiale per club: per la Juventus fu la seconda Intercontinentale.",
-      "note": "Ricorrenza ricordata da Sky Sport Insider; i dati della partita vengono dalle pagine storiche della Juventus.",
+      "tag": "Attualità",
+      "k": "Banca centrale",
+      "title": "I Paesi dell'euro appoggiano Hernández de Cos come prossimo presidente della Bce",
+      "summary": "I Paesi dell'Eurozona hanno concordato di raccomandare lo spagnolo Pablo Hernández de Cos, direttore generale della Banca dei regolamenti internazionali ed ex governatore della Banca di Spagna, come successore di Christine Lagarde, che lascerà l'incarico entro il 7 febbraio 2027. La nomina formale spetta al Consiglio europeo a dicembre, dopo il parere del Parlamento europeo e del Consiglio direttivo della Bce. L'unico altro candidato era l'olandese Klaas Knot.",
+      "note": "Non è ancora una nomina definitiva: serve la decisione a maggioranza qualificata rafforzata. Le informazioni vengono da Xinhua e dal Consiglio Ue; non ho letto il testo integrale della raccomandazione.",
+      "source": "Sky TG24 Insider · The Update",
+      "url": "https://english.news.cn/20261127/250460ad0af44bdea5cdc93ea8ddfe7a/c.html"
+    },
+    {
+      "tag": "Attualità",
+      "k": "MotoGP",
+      "title": "Marc Márquez annuncia il ritiro dalla MotoGP: l'ultima gara sarà a Valencia, domenica 29",
+      "summary": "Cinque giorni dopo aver vinto il decimo titolo mondiale, Marc Márquez ha annunciato il ritiro durante le prove libere del Gran Premio di Valencia, mostrando alle telecamere una serie di cartelli senza parlare. L'ultima gara sarà domenica 29 novembre, con il team Ducati. Ha spiegato di aver avuto paura, non della moto o della velocità: è cambiato il valore che dà alle cose, e avrebbe smesso anche senza vincere il Mondiale. Tra i progetti, dice, c'è anche annoiarsi un po'.",
+      "note": "Le frasi riportate vengono dalla newsletter Sky Sport Insider e da cronache della conferenza stampa: non ho trovato il testo integrale.",
       "source": "Sky Sport Insider",
-      "url": "https://www.juventus.com/it/club/la-storia/la-juve-in-cima-al-mondo"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Dati e acquisti",
-      "title": "Come Target indovinava le gravidanze dagli acquisti: il caso che si racconta dal 2012",
-      "summary": "La storia più nota sull'inferenza dei dati è quella di Target, grande catena americana. Lo statistico Andrew Pole individuò circa 25 prodotti che, analizzati insieme, permettevano di dare a ogni cliente un punteggio di probabile gravidanza, per mandare buoni sconto adatti a ogni fase. Il New York Times Magazine la raccontò nel 2012, con l'aneddoto di un padre arrabbiato per i coupon per neonati arrivati alla figlia ancora al liceo.",
-      "note": "Il modello di Pole è documentato, ma l'episodio del padre e della figlia adolescente è molto contestato dai critici e non l'ho trovato confermato da fonti indipendenti.",
-      "source": "Mossa 37",
-      "url": "https://www.kdnuggets.com/2014/05/target-predict-teen-pregnancy-inside-story.html"
+      "url": "https://www.ilpost.it/2026/11/27/marc-marquez-ritiro-moto-gp/"
     },
     {
       "tag": "Attualità",
-      "k": "Dazi Usa",
-      "title": "Gli Usa propongono nuovi dazi su Cina, Ue e altri 12 Paesi per sovrapproduzione",
-      "summary": "Secondo Sky TG24 Insider l'amministrazione Trump propone nuovi dazi contro 14 partner commerciali, tra cui Cina e Unione europea, accusati di sovrapproduzione in alcuni settori industriali a danno delle aziende americane. Le misure potrebbero entrare in vigore da fine gennaio. Arrivano poche settimane dopo le elezioni di metà mandato, dopo le quali nel Partito repubblicano sono cresciute le critiche interne, e riaprono il fronte della guerra commerciale con Pechino e Bruxelles.",
-      "note": "Dettagli da Sky TG24 Insider: non ho trovato il testo della proposta. Washington aveva già avviato un'indagine su 16 economie per sovracapacità industriale, che potrebbe essere il quadro di riferimento.",
-      "source": "Sky TG24 Insider",
-      "url": null
-    },
-    {
-      "tag": "Attualità",
-      "k": "Neve in Friuli",
-      "title": "Prima nevicata dell'inverno sulle montagne del Friuli, da Piancavallo a Tarvisio",
-      "summary": "Giovedì mattina moltissime località di montagna del Friuli si sono svegliate imbiancate dalla prima vera nevicata della stagione. I fiocchi più abbondanti sono caduti dalla notte tra mercoledì e giovedì su Tarvisio, Sappada, Forni di Sopra e Piancavallo, con quota neve intorno agli 800 metri. Il maltempo ha creato problemi anche sulla costa: a Grado sono suonate le sirene per l'acqua alta e un albero è crollato accanto al palazzo dei congressi.",
-      "note": "Dati dal Messaggero Veneto: non ho trovato una seconda fonte né la pagina diretta dell'articolo.",
-      "source": "Messaggero Veneto",
-      "url": null
-    },
-    {
-      "tag": "Attualità",
-      "k": "Cronaca in regione",
-      "title": "Finta carabiniera «controlla l'oro» in un negozio, ma il titolare la smaschera",
-      "summary": "Una donna si è presentata in un negozio dicendo di essere una carabiniera in borghese e di dover controllare l'oro. Il titolare non ci è cascato e ha chiamato i veri militari. Il commerciante era stato prima contattato per telefono da un complice, che gli aveva annunciato un'indagine sui monili. La donna è stata denunciata all'autorità giudiziaria ed è stata proposta per il foglio di via.",
-      "note": "La newsletter non indica il luogo del fatto e non ho trovato altre cronache dello stesso caso.",
-      "source": "Messaggero Veneto",
-      "url": null
-    },
-    {
-      "tag": "Attualità",
-      "k": "Clima",
-      "title": "Per la prima volta sei giorni di fila con la Terra oltre 2 °C sopra l'era preindustriale",
-      "summary": "Secondo The Update, per la prima volta il mondo ha registrato sei giorni consecutivi con temperature superiori di 2 °C rispetto ai livelli preindustriali. Lunedì la temperatura media globale della superficie terrestre ha raggiunto il livello record di 2,24 °C sopra il riferimento e si prevede che la tendenza continui.",
-      "note": "Dato riportato da The Update: non ho trovato la conferma di Copernicus. Qualche giorno sopra i 2 °C non significa aver superato l'obiettivo dell'Accordo di Parigi, che riguarda medie su molti anni.",
+      "k": "Lavoro e commercio",
+      "title": "Amazon, proteste nel Black Friday in oltre 20 Paesi e sciopero in 11 siti tedeschi",
+      "summary": "I lavoratori di Amazon protestano nel Black Friday e fino al Cyber Monday in oltre 20 Paesi, in una campagna promossa da UNI Global Union e Progressive International. In Germania il sindacato Verdi ha proclamato lo sciopero in 11 stabilimenti: chiede che Amazon riconosca i contratti collettivi del commercio e un accordo sulla salute sul lavoro. Negli Stati Uniti sono previste proteste il 30 novembre a Los Angeles e Chicago, non uno sciopero nazionale. Amazon risponde di offrire buone retribuzioni e benefici.",
+      "note": "Verdi accusa Amazon di controllare circa 40.000 dipendenti con dispositivi digitali, cosa che l'azienda tedesca nega. Il numero di siti può essere cambiato dopo l'annuncio.",
       "source": "The Update",
-      "url": null
+      "url": "https://www.retailgazette.co.uk/blog/2026/11/amazon-workers-at-11-sites-to-strike-on-black-friday/"
     },
     {
       "tag": "Tendenze",
-      "k": "Moda online",
-      "title": "Shein, secondo The Update: fatturato europeo giù di quasi il 28% dopo il nuovo prelievo Ue",
-      "summary": "The Update riferisce che Shein ha perso quasi il 28% del fatturato europeo nel trimestre dopo il nuovo contributo comunitario sulle importazioni online, mentre il giro d'affari complessivo è sceso. L'utile operativo è invece cresciuto grazie a un forte taglio delle spese di marketing. L'azienda parla di consumatori più prudenti in tutto il mondo, in un mercato in cui il prelievo ha eroso il vantaggio di prezzo del fast fashion cinese.",
-      "note": "Cifra riportata solo da The Update e non verificata. Per il secondo trimestre altre cronache di settembre indicavano un calo europeo del 13,9% e un prelievo di 3 euro per categoria di prodotto, non per articolo.",
+      "k": "Farmaci e conti",
+      "title": "GLP-1: secondo Oxford Economics costeranno agli Usa il triplo della stima del Congresso",
+      "summary": "Secondo una nuova stima di Oxford Economics, la copertura pubblica dei farmaci contro l'obesità, i cosiddetti GLP-1, costerà al bilancio federale americano circa 107 miliardi di dollari lordi fra il 2026 e il 2034, circa il triplo di quanto stimato dall'ufficio bilancio del Congresso. Al netto dei risparmi, l'effetto sul deficit sarebbe di circa 18 miliardi di dollari. Per The Update le famiglie che usano questi farmaci taglierebbero la spesa alimentare di circa 500 dollari l'anno.",
+      "note": "Il dato dei 500 dollari l'ho trovato solo in una sintesi di seconda mano. I 107 miliardi sono il costo lordo, i 18 quello netto.",
       "source": "The Update",
-      "url": null
+      "url": "https://fortune.com/2026/11/26/us-treasury-weight-loss-budget-deficit-drugs/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Energia",
+      "title": "Batterie agli ioni di sodio: un investitore le indica come la prossima svolta dopo l'LFP",
+      "summary": "In un articolo ospite sul blog Noahpinion, Alex Shoer, socio di GridVest, azienda di accumulo di energia, sostiene che le batterie agli ioni di sodio si imporranno come è successo al litio-ferro-fosfato (LFP): non perché migliori, ma perché abbastanza buone, più economiche e fatte con materiale che nessuno può accaparrarsi. Ricorda che l'LFP è passato da meno di un quinto delle batterie per auto nel 2020 a oltre il 55% nel 2025 e che la domanda mondiale di batterie ha superato 1 terawattora nel 2024.",
+      "note": "È un testo d'opinione di un investitore del settore, e lo stesso autore ammette che oggi il sodio non costa meno né ha più densità energetica dell'LFP. Pv magazine, il 13 novembre, citava celle commerciali da 175 Wh/kg per l'accumulo fisso.",
+      "source": "Noahpinion",
+      "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Origini",
+      "title": "Il «Black Friday» nacque come lamentela della polizia di Filadelfia, non dai conti in nero",
+      "summary": "L'idea che il nome venga dai conti dei negozi che passano «in nero» è un mito: secondo storici e archivi giornalistici, la polizia di Filadelfia usava l'espressione, fra la fine degli anni Cinquanta e gli anni Sessanta, per il giorno dopo il Ringraziamento, fatto di traffico, folla e incidenti in centro. I commercianti la detestavano e provarono a lanciare «Big Friday», senza successo. La spiegazione contabile compare in stampa solo dal 1981.",
+      "note": "Le fonti non concordano sull'anno esatto in cui l'uso nacque; la prima stampa nota è del 1966. Mindstream dà una versione sintetica della stessa storia.",
+      "source": "Mindstream",
+      "url": "https://www.history.com/articles/black-friday-thanksgiving-origins-history"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Percezione",
+      "title": "Dopo un intervento al cervello vede gli occhi del suo gatto sui volti delle persone",
+      "summary": "Un giovane operato per rimuovere un groviglio di vasi sanguigni ha perso una piccola parte del cervello che aiuta a riconoscere i volti. Da allora vede sui volti degli altri gli occhi del suo gatto, Luna, e a volte tratti umani sulla gatta. Lo studio, pubblicato su Cortex, ha usato generatori di immagini AI per ricostruire ciò che vede, correggendole in base alle sue indicazioni. I cambiamenti riguardano solo gli occhi, e questo mette in dubbio l'idea che il cervello percepisca un volto come un insieme unico.",
+      "note": "La newsletter parla di un insegnante di 29 anni operato nel 2024 e cita Science News; altre fonti indicano 28 anni. Le immagini AI sono ricostruzioni, non registrazioni della visione.",
+      "source": "TAAFT",
+      "url": "https://www.popsci.com/health/man-demon-face-syndrome-cat-eyes-human-faces/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "AI e fiducia",
+      "title": "Le risposte AI sembrano migliori se compaiono scritte lentamente: 57% contro 29% dei voti",
+      "summary": "Un preprint su dati dell'arena francese compar:IA, dove si votano alla cieca due risposte AI, mostra che lo stesso identico testo vinceva il 57% dei voti decisivi quando compariva parola per parola e solo il 29% quando appariva tutto insieme. Chi votava giudicava la versione istantanea meno completa, più superficiale e più spesso sbagliata, anche se le parole erano le stesse. Una risposta più lenta non conquistava più voti, ma riduceva le domande successive.",
+      "note": "È un preprint non ancora valutato da altri studiosi e i dati vengono da una sola arena: le cifre vanno prese come provvisorie.",
+      "source": "TAAFT",
+      "url": "https://arxiv.org/abs/2611.33050"
     }
   ]
 }
