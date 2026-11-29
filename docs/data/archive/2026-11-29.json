@@ -1,0 +1,227 @@
+{
+  "date": "2026-11-29",
+  "edition": "mattina",
+  "newsletters": 33,
+  "news": [
+    {
+      "k": "Borsa e AI",
+      "title": "Anthropic ha impegni di spesa per circa 900 miliardi di dollari fino al 2045",
+      "summary": "Dal prospetto per la quotazione risultano impegni di spesa per circa 895 miliardi di dollari, tra contratti di acquisto e affitti legati soprattutto a calcolo e infrastrutture: circa 447 miliardi da sostenere entro il 2030, il resto fino al 2045. Una bozza successiva indica 900,9 miliardi. Business Lunch ricorda che Anthropic è fra i titoli scesi con il calo dei valori AI e riporta che il Wall Street Journal parla del rischio di debito «spazzatura».",
+      "note": "Sono impegni contrattuali, non debiti già emessi. L'articolo del Wall Street Journal non l'ho trovato: Axios cita il Financial Times, secondo cui Anthropic potrebbe non ottenere un rating da investimento.",
+      "source": "Business Lunch",
+      "url": "https://axios.com/2026/11/02/anthropic-spending-revenue-surge"
+    },
+    {
+      "k": "Chip e Congresso",
+      "title": "Huang sarà sentito dalla Camera il 1° dicembre; Nvidia cede il 9,5% dopo il rientro",
+      "summary": "Jensen Huang ha accettato di essere sentito il 1° dicembre, a porte chiuse, da tre commissioni della Camera Usa (Esteri, Intelligence e Cina); il giorno dopo toccherà al legale di Nvidia. Intanto il titolo ha chiuso mercoledì a 149,30 dollari, il 9,5% sotto lunedì, quando il suo ritorno come Ceo l'aveva spinto su del 31% in una seduta. Business Lunch osserva che il calo era iniziato prima: i listini Usa scendono da ottobre per timori su spese AI, tassi e inflazione.",
+      "note": "Business Lunch parla anche di un'audizione pubblica in Senato il 3 dicembre: non l'ho trovata confermata. Il link è la notizia dell'accordo di Huang a testimoniare.",
+      "source": "Business Lunch",
+      "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+    },
+    {
+      "k": "OpenAI",
+      "title": "OpenAI corregge un errore di conteggio: i limiti di GPT-6.2 Astra finiscono il 40% prima",
+      "summary": "OpenAI dice di aver corretto un errore di fatturazione al lancio di GPT-6.2, che contava meno del dovuto l'uso dei modelli Astra e Sol. Ora gli abbonati arrivano ai limiti il 40% prima con Astra e il 25% prima con Sol. I prezzi dei piani non cambiano e il consumo passato non viene riaddebitato. Secondo The Code è previsto un reset una tantum dei limiti per i piani Go, Plus, Pro e Business, ma gli sviluppatori non gradiscono lo scambio.",
+      "note": "Le cronache riprendono un annuncio su X di un dirigente OpenAI; il reset una tantum va controllato nel proprio account.",
+      "source": "The Rundown AI · The Code",
+      "url": "https://www.infoworld.com/article/4253883/openais-gpt%E2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee.html"
+    },
+    {
+      "k": "Modelli Google",
+      "title": "Google lancia Gemini 4 Hydrogen e Neon: in Antigravity un modello pianifica e uno esegue",
+      "summary": "Il 12 novembre Google ha presentato Gemini 4 Hydrogen, veloce ed economico per codice e compiti d'agente, e il 18 Neon, con prestazioni vicine a Carbon a costo e velocità intermedi. In Antigravity la nuova opzione Orchestrator fa pianificare a un modello più grande e fa eseguire a Hydrogen, in un'unica conversazione. Via API Hydrogen costa 1,50 dollari per milione di token in ingresso e 7,50 in uscita, Neon 3 e 15.",
+      "note": "Prezzi e punteggi sono quelli riportati da The Batch; Hydrogen al massimo ragionamento ha prodotto più token di Carbon (304 contro 205 milioni). Le fonti non concordano su quali abbonamenti includano Orchestrator.",
+      "source": "The Batch",
+      "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+    },
+    {
+      "k": "Robot umanoidi",
+      "title": "XPeng mostra IRON all'AI Day: l'umanoide risponde ai giornalisti e fa domande a sua volta",
+      "summary": "Il 25 novembre, all'AI Day di XPeng, il robot IRON ha fatto una sessione di domande dal vivo con i giornalisti: passa dall'inglese al cinese, riconosce l'ambiente e a un certo punto ha intervistato a sua volta chi lo interrogava. Secondo la newsletter la produzione di serie parte a gennaio 2027, l'arrivo nei negozi XPeng nel primo trimestre e il lancio commerciale nel secondo; i lavori domestici verrebbero dopo.",
+      "note": "Date e dettagli vengono da What's Up in AI: non ho trovato cronache dell'evento. In autunno XPeng parlava di produzione di massa entro fine 2026 e consegne nel primo semestre 2027. Il link è l'anteprima dell'evento.",
+      "source": "What's Up in AI",
+      "url": "https://cnevpost.com/2026/11/19/xpeng-to-hold-2026-ai-day-nov-25/"
+    },
+    {
+      "k": "ChatGPT",
+      "title": "ChatGPT per Android: nel codice funzioni per leggere e inviare SMS e telefonare",
+      "summary": "Esaminando il codice dell'ultimo aggiornamento Android di ChatGPT, qualcuno ha trovato richieste di permesso per leggere e inviare messaggi, telefonare su comando, vedere lo schermo e mettere in pausa o saltare la musica. Ogni azione chiederebbe prima conferma e ci sono indizi che funzioni anche a telefono bloccato e che possa diventare l'assistente predefinito. Non c'è nessuna data e per ora compare solo su Android.",
+      "note": "Sono indizi nel codice, non un annuncio di OpenAI. Non ho trovato l'articolo di Android Authority citato dalla newsletter, per questo manca il link.",
+      "source": "There's An AI For That",
+      "url": null
+    },
+    {
+      "k": "Agenti AI",
+      "title": "OS-Omni: gli agenti AI al computer restano sotto gli umani, soprattutto su iOS e macOS",
+      "summary": "Il benchmark OS-Omni, presentato a NeurIPS 2026, misura agenti che usano Windows, Ubuntu, macOS, iOS, Android e web, anche con compiti che uniscono computer e telefono. Secondo la newsletter 8020AI, Claude Opus 5.5 ha un successo medio del 68,5% contro il 77,3% degli umani. I modelli di punta battono gli umani su Linux ma restano indietro di oltre 25 punti su iOS e macOS: il mobile è il punto debole.",
+      "note": "Il benchmark esiste (1.200 compiti), ma non ho ritrovato questi punteggi nel testo del paper: li riporta solo la newsletter.",
+      "source": "8020AI",
+      "url": "https://neurips.cc/virtual/2026/poster/139359"
+    },
+    {
+      "k": "Ricerca AI",
+      "title": "StateBridge: agenti AI si scambiano stati interni invece di testo, senza riaddestramento",
+      "summary": "Un metodo chiamato StateBridge permette ad agenti basati sullo stesso modello di comunicare passandosi gli «stati nascosti» del modello invece delle parole, che perdono parte dell'informazione. Con una trasformazione matematica chiusa, gli stati del mittente vengono adattati allo spazio d'ingresso del ricevente, senza toccare i pesi. Secondo il paper batte i metodi basati su testo e su cache in otto prove con quattro modelli, con più vantaggio sui compiti difficili.",
+      "note": "Funziona solo con agenti basati sullo stesso modello e con lunghezza fissa del prefisso; i modelli diversi sono lavoro futuro. Codice con licenza Apache 2.0, secondo The Batch.",
+      "source": "The Batch",
+      "url": "https://arxiv.org/pdf/2608.13317"
+    },
+    {
+      "k": "Robot umanoidi",
+      "title": "Musk accusa le demo dei robot umanoidi di essere finte; Figure risponde con un video",
+      "summary": "Secondo TAAFT, Elon Musk ha detto a un evento tecnologico che le dimostrazioni dei robot umanoidi sono preparate e «non sono vere». Pochi giorni dopo Brett Adcock, che guida Figure, ha pubblicato un video di 41 secondi: il robot prende una mela, la posa, il tavolo viene spostato con la mela sopra e il robot la riprende dove si trova ora. Adcock dice che nessuno lo guida e che il compito non era mai stato provato.",
+      "note": "Sono dichiarazioni di Adcock e di Musk riportate da TAAFT: non ho trovato né il video né una verifica indipendente. Musk annuncia una dimostrazione di Optimus fra uno o due mesi.",
+      "source": "There's An AI For That",
+      "url": null
+    },
+    {
+      "k": "Lavoro e AI",
+      "title": "Jane Street cambia un po' i colloqui: meno codice, più design, revisione e uso di LLM",
+      "summary": "Jane Street, società di trading quantitativo, spiega che la maggior parte dei suoi ingegneri usa ogni giorno modelli linguistici per scrivere, leggere e correggere codice, mentre i colloqui sono rimasti quasi uguali. Matthew Saffer sostiene che oggi il valore sta nel gusto su cosa costruire, nelle astrazioni e nella correttezza. Da quest'estate per i candidati dei campus ci sono prove sperimentali di progettazione, di revisione del codice e di lavoro con un modello. I colloqui tradizionali senza AI restano la maggioranza.",
+      "note": "Il post è del 2 novembre; non ho trovato l'indirizzo esatto sul blog di Jane Street. Il formato potrebbe cambiare ancora nei prossimi mesi, dice l'azienda.",
+      "source": "The Code",
+      "url": null
+    }
+  ],
+  "tools": [
+    {
+      "k": "Agenti AI",
+      "title": "CLI-Anything",
+      "summary": "Progetto open source che genera un'interfaccia a riga di comando per programmi esistenti, come GIMP, Blender e LibreOffice, così che agenti come Claude Code, Codex o Cursor li usino con comandi testuali strutturati. Licenza Apache-2.0.",
+      "note": "È per sviluppatori: serve un agente di programmazione già configurato.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "k": "Hardware",
+      "title": "TokenTV",
+      "summary": "Trasforma un orologio da scrivania Wi-Fi GeekMagic SmallTV, circa 5 dollari su AliExpress, in uno schermo con piccoli personaggi che reagiscono ai tuoi agenti Claude Code e Codex e mostrano i limiti di utilizzo. Non serve cambiare il firmware: si avvia con un comando.",
+      "note": "Serve un computer sempre acceso sulla stessa rete Wi-Fi, con Claude Code e Codex già configurati.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/click6067-ship-it/token-tv"
+    },
+    {
+      "k": "3D",
+      "title": "Hyper3D",
+      "summary": "Piattaforma che trasforma testi o immagini in modelli 3D modificabili. La funzione di modifica permette di correggere un modello caricato descrivendo il cambiamento a parole. Esporta in GLB, OBJ, FBX, USDZ e STL.",
+      "note": "Non ho potuto aprire il sito: la pagina ufficiale risulta dalla ricerca. Un'intervista parla di generazione gratuita, ma i prezzi non sono confermati.",
+      "source": "There's An AI For That",
+      "url": "https://hyper3d.ai/"
+    },
+    {
+      "k": "Appunti",
+      "title": "remio",
+      "summary": "Raccoglie in un archivio personale pagine web, note, mail, file e registrazioni e permette di interrogarlo con una chat che cita le fonti. Funziona su Mac con chip Apple e, secondo una pagina più recente del sito, anche su Windows 10 o successivi.",
+      "note": "Non ho potuto aprire il sito: le pagine sulle piattaforme supportate non concordano e i prezzi non sono verificati.",
+      "source": "There's An AI For That",
+      "url": "https://www.remio.ai/"
+    },
+    {
+      "k": "Archivio",
+      "title": "Paperless-ngx",
+      "summary": "Sistema gratuito e open source che trasforma i documenti cartacei in un archivio digitale ricercabile, con riconoscimento del testo (OCR). Si installa su un proprio computer o server e i documenti restano in casa. Licenza GPL-3.0.",
+      "note": "L'installazione richiede un po' di pratica con i server.",
+      "source": "Business Lunch",
+      "url": "https://github.com/paperless-ngx/paperless-ngx"
+    },
+    {
+      "k": "Privacy",
+      "title": "Presidio",
+      "summary": "Strumento open source di Microsoft, con licenza MIT, che trova e rende anonimi i dati personali in testi, immagini e dati strutturati, come numeri di carta, nomi e luoghi. Serve per ripulire i documenti prima di darli a un modello AI.",
+      "note": "È una libreria per sviluppatori, non un'app pronta all'uso.",
+      "source": "Business Lunch",
+      "url": "https://github.com/microsoft/presidio"
+    },
+    {
+      "k": "Legale",
+      "title": "BetterCallClaude",
+      "summary": "Plugin per Claude Cowork che aiuta i professionisti del diritto svizzero con ricerca su leggi federali e dei 26 cantoni, strategia, stesura e verifica delle citazioni, in tedesco, francese, italiano e inglese. Licenza AGPL-3.0; si installa dal repository fedec65/bettercallclaude.",
+      "note": "È pensato per il diritto svizzero: le risposte legali vanno sempre controllate da un professionista. Le fonti non concordano sulle versioni per altri Paesi.",
+      "source": "Gladiatori Digitali",
+      "url": "https://github.com/fedec65/bettercallclaude"
+    },
+    {
+      "k": "Email",
+      "title": "Cloudflare Email Service",
+      "summary": "Servizio di Cloudflare per inviare e ricevere email da Workers e da agenti AI, con un gancio dell'Agents SDK per leggere e rispondere ai messaggi. L'invio a destinatari qualsiasi richiede il piano Workers Paid: 3.000 email al mese incluse, poi 0,35 dollari ogni mille.",
+      "note": "The Code parla di invio gratuito nel piano base, ma la documentazione lo limita agli indirizzi verificati. Il servizio è ancora in beta.",
+      "source": "The Code",
+      "url": "https://www.cloudflare.com/products/email-service"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Elezioni in Spagna",
+      "title": "Spagna al voto oggi: i sondaggi danno avanti i Popolari, Vox in forte crescita",
+      "summary": "Si vota oggi, 29 novembre, per le elezioni anticipate convocate dopo lo scioglimento delle Camere da parte di Pedro Sánchez a inizio ottobre. I sondaggi indicano i Popolari in testa e Popolari più Vox vicini o sopra i 176 seggi della maggioranza assoluta, mentre la sinistra cresce ma resta lontana. Sky TG24 segnala anche che il Partito popolare ha diffuso video generati con l'AI in cui persone legate ai socialisti sembrano ammettere illeciti, una mossa definita inedita.",
+      "note": "L'esito non è noto al momento della stesura. Il caso dei video AI viene dalla newsletter di Sky TG24 Insider.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.agi.it/estero/news/2026-10-05/spagna-elezioni-sondaggi-vittoria-popolari-39393479/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Nordest",
+      "title": "San Michele al Tagliamento, via al referendum per passare al Friuli: 17 voti su 17",
+      "summary": "Il consiglio comunale di San Michele al Tagliamento, nel Veneto orientale, ha approvato all'unanimità, con diciassette voti favorevoli su diciassette, la proposta di avviare il percorso per il referendum sul passaggio del Comune dal Veneto al Friuli Venezia Giulia. La seduta si è svolta davanti a un pubblico numeroso, che ha seguito in silenzio gli interventi. Secondo Il Foglio, altri comuni del Veneto orientale guardano allo stesso passaggio.",
+      "note": "Il voto viene dal Messaggero Veneto: non ho trovato una seconda fonte e per questo manca il link. Un comitato contrario, «No al Friuli», è attivo da anni.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "tag": "Attualità",
+      "k": "Sport",
+      "title": "Weekend di sport: finale di Coppa Davis Italia-Spagna e Sprint di Valencia a Bezzecchi",
+      "summary": "Secondo Sky Sport Insider, la finale di Coppa Davis sarà oggi Italia-Spagna, riedizione di quella del 2025 ma con Alcaraz in campo: la Spagna ha eliminato la Gran Bretagna. Ha vinto la coppa cinque volte, l'ultima nel 2019; l'Italia quattro, dopo il digiuno fra 1976 e 2023. A Valencia Marco Bezzecchi ha vinto l'ultima Sprint della stagione davanti a Martín e Bastianini, dopo che la moto di Márquez ha preso fuoco prima del via.",
+      "note": "Dettagli da Sky Sport Insider di ieri sera; le ricerche trovano solo la finale 2025, quindi non ho una seconda fonte.",
+      "source": "Sky Sport Insider",
+      "url": null
+    },
+    {
+      "tag": "Attualità",
+      "k": "Difesa europea",
+      "title": "Cinque Paesi europei comprano insieme oltre 430 blindati: contratto fino a 7,5 miliardi",
+      "summary": "Secondo The Update, Finlandia, Svezia, Norvegia, Lituania e Paesi Bassi comprano insieme oltre 430 veicoli blindati cingolati, in un contratto che può valere più di 7,5 miliardi di euro, con la divisione svedese di un gruppo britannico della difesa. Il ministro finlandese Antti Häkkänen lo definisce il più grande acquisto comune per la difesa terrestre oggi in corso nella Nato. Intanto la Nato manda un aereo radar in Polonia dopo la caduta di tre missili russi sul suo territorio, secondo la procura polacca.",
+      "note": "Non ho trovato una seconda fonte sul contratto: le ultime notizie che trovo, di giugno, parlavano ancora di trattative per il programma comune di veicoli CV90 guidato dalla Svezia.",
+      "source": "The Update",
+      "url": null
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Giovani e chat",
+      "title": "Telefono Azzurro: richieste di aiuto +87,2% in nove mesi, l'85% dei contatti via chat",
+      "summary": "Nei primi nove mesi del 2026 Telefono Azzurro ha registrato 1.286 casi, contro 687 dello stesso periodo del 2025, un aumento dell'87,2%. Circa l'85% dei primi contatti arriva ora via chat o WhatsApp e solo il 15% al telefono. La salute mentale pesa per il 35,7% delle richieste e in 417 casi si parla di pensieri suicidari o autolesionismo. Il presidente Caffo la definisce un'emergenza sociale; Sky TG24 collega il tema alla solitudine dei ragazzi nell'era dei chatbot.",
+      "note": "I dati vengono dalla stampa che riprende Telefono Azzurro: non ho trovato un comunicato ufficiale che spieghi come è fatto il confronto.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.orizzontescuola.it/salute-mentale-giovani-richieste-di-aiuto-aumentate-dell872-in-417-casi-pensieri-suicidari-o-autolesionismo/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Anziani e welfare",
+      "title": "RSA, la retta cambia da regione a regione: in media 1.900-2.500 euro al mese",
+      "summary": "Nella seconda parte della sua inchiesta sulle Rsa, Sky TG24 Insider spiega che la retta di una casa di riposo varia da una regione all'altra e a volte da una struttura all'altra, anche in base alla residenza dell'anziano. A Monza e in Calabria due esperienze mostrano che un'alternativa è possibile, ma il sistema pubblico fatica a sostenerla. Per un quadro dei costi, Money.it stima che nel 2026 una struttura privata costi in media tra 1.900 e 2.500 euro al mese.",
+      "note": "La cifra media viene da Money.it, non dall'inchiesta di Sky TG24; la quota a carico dell'ospite e della Asl cambia da regione a regione.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.money.it/rsa-e-case-di-riposo-quanto-costano-davvero-al-mese-e-cosa-copre-lo-stato"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Spazio",
+      "title": "Il telescopio Euclid scopre per caso la sua prima cometa, su un'orbita di migliaia di anni",
+      "summary": "Il telescopio spaziale Euclid dell'Esa, nato per studiare materia ed energia oscura, ha scoperto la sua prima cometa sconosciuta, C/2026 S1 (Euclid). È comparsa nelle immagini del 16-24 settembre, notata da un dottorando dell'Università di Helsinki, e il Minor Planet Center l'ha confermata l'8 ottobre. Si trova a circa 1,3 miliardi di chilometri dalla Terra, su un'orbita lunghissima: secondo Mindstream, il suo ultimo giro intorno al Sole potrebbe essere precedente all'invenzione del telescopio.",
+      "note": "L'Esa dice che il periodo orbitale verrà precisato con nuovi dati; una cronaca parla di circa 345.000 anni.",
+      "source": "Mindstream",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_new_comet"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Storia del web",
+      "title": "Il primo oggetto venduto su eBay fu un puntatore laser rotto: 14,83 dollari",
+      "summary": "Pierre Omidyar creò il sito che sarebbe diventato eBay nel weekend del Labor Day del 1995 e vi mise in vendita un puntatore laser rotto. Fu venduto per 14,83 dollari. Sorpreso, Omidyar scrisse all'acquirente per chiedergli se sapesse che era rotto, e la risposta fu che collezionava puntatori laser rotti. eBay ha raccontato nel 2015 chi era il compratore: Mark Fraser, che secondo Mindstream conserva ancora il puntatore.",
+      "note": "Mindstream aggiunge che Omidyar lo aveva comprato a 30 dollari per far giocare il gatto e che eBay vale oggi 25 miliardi: non ho trovato conferma di questi due dettagli.",
+      "source": "Mindstream",
+      "url": "https://www.ebayinc.com/stories/news/meet-the-buyer-of-the-broken-laser-pointer/"
+    }
+  ]
+}
