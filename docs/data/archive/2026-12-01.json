@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-01",
+  "edition": "mattina",
+  "newsletters": 34,
+  "news": [
+    {
+      "k": "Anthropic",
+      "title": "Anthropic ferma i nuovi modelli e rinvia di sei settimane l'addestramento del prossimo",
+      "summary": "Nel post «We Must Pace the Frontier, Part 2» del 30 novembre, Dario Amodei scrive che Anthropic non rilascia in generale i nuovi modelli più capaci finché i sistemi contro l'uso improprio non raggiungono lo standard richiesto. L'addestramento del prossimo modello di punta slitta di almeno sei settimane, da novembre a gennaio secondo un resoconto, e può essere prolungato. Anthropic proverà anche un'attesa di 14 giorni dopo ogni modello che avanza la frontiera. Amodei esclude che la decisione nasca da un incidente.",
+      "note": "Non ho potuto aprire il post di Amodei: i dettagli vengono dai riassunti in rete, che divergono sul fatto che l'attesa di 14 giorni sia già in vigore.",
+      "source": "There's An AI For That",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "k": "Sicurezza",
+      "title": "21 crittografi formano un gruppo per valutare le scoperte dell'AI sulla crittografia",
+      "summary": "Il gruppo si chiama Cryptography Incident Review Group e riunisce 21 crittografi, fra cui Dan Boneh, Matthew Green e Vinod Vaikuntanathan. Dovrà consigliare come rendere pubblica un'eventuale rottura, avvisare chi è colpito e preparare la difesa. Nasce mentre girano voci che laboratori di AI abbiano trovato risultati matematici capaci di indebolire la crittografia di Internet. Scott Aaronson si dice quasi certo che esistano risultati importanti, ma senza pericolo immediato per i sistemi in uso.",
+      "note": "Il gruppo non indica un'autorità formale e nessuna rottura di RSA è stata verificata in modo indipendente; le affermazioni attribuite a Musk su RSA-2048 restano non provate.",
+      "source": "The Rundown AI · 8020AI",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    },
+    {
+      "k": "Google",
+      "title": "Google: dal 1° febbraio 2027 gli agenti AI useranno i suoi server MCP per Gmail e Drive",
+      "summary": "Con un'aggiunta ai termini delle sue API, pubblicata il 24 novembre, Google stabilisce che dal 1° febbraio 2027 ogni strumento che è un agente AI, o è guidato da uno, deve accedere a Gmail, Drive, Calendar, Documenti, Fogli, Presentazioni, Chat e Tasks tramite i suoi server MCP o la sua riga di comando, non più chiamando direttamente le API. La fatturazione a scaglioni parte il 1° aprile 2027. Chi usa agenti di terze parti su questi servizi dovrebbe chiedere al fornitore se si è già adeguato.",
+      "note": "Fonti secondarie: non ho trovato l'annuncio di Google, e i resoconti divergono su cosa possa fare il server MCP di Gmail, per esempio inviare messaggi.",
+      "source": "The AI Enterprise",
+      "url": "https://flaviocopes.com/google-workspace-mcp/"
+    },
+    {
+      "k": "Finanza AI",
+      "title": "Bank of England: l'esposizione dei grandi cloud all'AI supera i 4.000 miliardi di dollari",
+      "summary": "Nel Financial Stability Report del 26 novembre la banca centrale britannica stima che l'esposizione potenziale dei maggiori fornitori di cloud all'AI, tra debiti e impegni fuori bilancio, superi di poco i 4.000 miliardi di dollari. Nel 2026 questi gruppi dovrebbero emettere oltre 305 miliardi di obbligazioni, circa l'8% delle emissioni globali investment grade. La Banca definisce il finanziamento dell'AI sempre più complesso, circolare e opaco e prevede nuovi bisogni di finanziamento nel 2027.",
+      "note": "Sono stime interne e proiezioni, non dati consuntivi; secondo i resoconti c'è per ora poca prova che le emissioni AI sottraggano credito ad altri settori.",
+      "source": "The AI Enterprise",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+    },
+    {
+      "k": "Apple",
+      "title": "Apple firma accordi con 21 testate per migliorare le risposte di Siri AI",
+      "summary": "Il 30 novembre Apple ha annunciato partnership con 21 editori di notizie, fra cui Associated Press, BBC, CNN, The Guardian, The Atlantic, Axios, Condé Nast, The Globe and Mail e The Washington Post. Siri AI potrà usare nelle risposte i loro articoli, passati e in tempo reale, con link e citazioni delle fonti. Apple dice che aggiungerà altri editori. Si aggiunge a quanto già fanno Meta, Anthropic e OpenAI, che hanno firmato accordi di licenza con testate per i loro prodotti.",
+      "note": "I resoconti non concordano sul compenso: a consumo, da un fondo comune o non dichiarato. Apple non ha indicato le cifre.",
+      "source": "Horizon AI",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+    },
+    {
+      "k": "Amazon",
+      "title": "AWS presenta Quick Docs, Sheets e Slides: documenti dove lavorano insieme persone e agenti",
+      "summary": "Il 30 novembre AWS ha annunciato tre app per documenti, fogli di calcolo e presentazioni dentro Amazon Quick. Persone e agenti AI modificano lo stesso file: gli agenti possono tenere aggiornati i dati, rispondere ai commenti e fare modifiche in revisione, con un cursore visibile. Quick Docs entra in anteprima a dicembre, su richiesta dell'amministratore; Quick Sheets e Quick Slides seguono a gennaio 2027. Sfidano le suite di Microsoft e Google e le novità di OpenAI e Anthropic.",
+      "note": "Sul costo le fonti non concordano: una dice che le app non costano extra, un'altra che serve un abbonamento Quick per ogni utente.",
+      "source": "Horizon AI",
+      "url": "https://thenextweb.com/news/aws-quick-docs-sheets-slides-microsoft-365-google-workspace"
+    },
+    {
+      "k": "Robotica",
+      "title": "Embo raccoglie 110 milioni di dollari per addestrare robot umanoidi con modelli del mondo",
+      "summary": "Embo, fondata da Danijar Hafner (autore dei modelli Dreamer, amministratore delegato) e Wilson Yan (creatore di VideoGPT, direttore tecnico), ha annunciato il 23 novembre un round seed da 110 milioni guidato da Andreessen Horowitz, con Khosla Ventures e DST Global. L'idea è addestrare un solo modello su video di Internet e dati di robot umanoidi, così che i robot provino i movimenti in simulazione prima di usarli davvero. Non ci sono ancora un prodotto né risultati pubblicati.",
+      "note": "Valutazione non comunicata; è una scommessa di ricerca senza prodotto. Le cronache variano sul nome dell'investitore Nvidia.",
+      "source": "8020AI",
+      "url": "https://www.citybiz.co/article/938875/robotics-firm-embo-raises-110m-seed-round-led-by-andreessen-horowitz/"
+    },
+    {
+      "k": "Data center",
+      "title": "Google ferma i lavori di due data center, in Belgio e in Virginia, nella stessa settimana",
+      "summary": "In Vallonia gli ispettori regionali hanno fatto sospendere i lavori nel sito di Farciennes, vicino a Charleroi, e circa 300 operai hanno lasciato il cantiere: il permesso per il raffreddamento ad acqua, concesso in via provvisoria ad aprile, era stato revocato ad agosto. Il progetto prevedeva fino a 600 metri cubi d'acqua all'ora dalla Sambre. In Virginia, nella contea di Botetourt, un giudice ha annullato l'accordo con la contea per una violazione delle regole sulla trasparenza. Google ha sospeso i lavori in entrambi i luoghi.",
+      "note": "Le fonti indicano il sito belga in modo non univoco (Farciennes o Aiseau-Presles); i controlli sono partiti da una segnalazione di Greenpeace Belgio.",
+      "source": "The Update",
+      "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
+    },
+    {
+      "k": "Nvidia",
+      "title": "Nvidia crea un direttore della conformità e nuovi ruoli per i controlli sull'export",
+      "summary": "Il 30 novembre Nvidia ha annunciato un ampliamento dei programmi sull'export: un chief compliance officer che risponde all'amministratore delegato e al consiglio, un responsabile della sicurezza e un vice presidente per intelligence e sicurezza nazionale. I fornitori di cloud «neocloud» fuori dagli Stati Uniti dovranno usare Fleet Intelligence, uno strumento che permette di verificare identità e posizione dei prodotti per gli audit del governo. Le mosse seguono l'inchiesta penale su Megaspeed, accusata di aver dirottato chip verso la Cina.",
+      "note": "Nvidia sta ancora cercando il direttore della conformità; l'accusa a Megaspeed è oggetto di indagine, non di sentenza.",
+      "source": "Horizon AI · The AI Enterprise",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+    },
+    {
+      "k": "Ricerca",
+      "title": "Cornell: lo smartwatch traccia il corpo con gli echi di suoni inudibili, senza telecamera",
+      "summary": "Il sistema di Cornell, EchoMotion, usa altoparlante e microfono dello smartwatch: il primo emette suoni troppo acuti per essere uditi, il secondo capta gli echi che rimbalzano su braccia e gambe. Una piccola AI sull'orologio ricava la posizione di 12 punti del corpo, dalla testa alle caviglie. Secondo la newsletter, dopo una messa a punto di 12 minuti l'errore resta entro 2,4 pollici (circa 6 cm) e una sessione da 30 minuti usa il 5-6% di batteria. Potrebbe seguire allenamenti e riabilitazione.",
+      "note": "Test su 10 volontari e 18 esercizi; i dati su batteria e su altri orologi vengono dalla newsletter: non ho potuto aprire la pagina di Cornell.",
+      "source": "There's An AI For That",
+      "url": "https://news.cornell.edu/node/333928"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Hardware AI",
+      "title": "Mosaico (Espressif)",
+      "summary": "Dispositivo di Espressif con schermo da 2,16 pollici. In modalità «Chat Coding» descrivi a messaggio o a voce cosa deve fare, per esempio un'animazione o un promemoria, e un agente AI crea la funzione. Si può anche programmare da computer con Claude Code.",
+      "note": "Richiede connessione e servizi AI in cloud; il prezzo di 59 dollari per il kit completo viene da un solo resoconto.",
+      "source": "There's An AI For That",
+      "url": "https://mosaico.espressif.com/"
+    },
+    {
+      "k": "Video",
+      "title": "Clueso",
+      "summary": "Trasforma una registrazione dello schermo o una presentazione in un video rifinito: riscrive il copione, toglie esitazioni e pause e aggiunge una voce AI sincronizzata. Dallo stesso progetto produce anche una guida scritta passo per passo.",
+      "note": "Funzioni descritte dal produttore; le voci AI più numerose sono nei piani a pagamento.",
+      "source": "There's An AI For That",
+      "url": "https://www.clueso.io/"
+    },
+    {
+      "k": "Dati",
+      "title": "PlotStudio AI",
+      "summary": "App per Mac e Windows: carichi un file CSV o Parquet, fai domande in inglese semplice e gli agenti AI scrivono ed eseguono il codice. Ottieni pagine con grafici e tabelle, esportabili in PDF o notebook Jupyter. L'analisi gira sul tuo computer.",
+      "note": "Non è Plotly Studio. Prezzi discordanti nelle schede e sito ufficiale non verificato: il link è la scheda su Product Hunt.",
+      "source": "There's An AI For That",
+      "url": "https://www.producthunt.com/products/plotstudio-ai"
+    },
+    {
+      "k": "Trascrizione",
+      "title": "MacWhisper",
+      "summary": "App per Mac che trascrive in locale. La versione 16, uscita il 26 novembre, riconosce le voci già incontrate: dai un nome a una persona una volta e nelle trascrizioni successive viene assegnato da solo. Le impronte vocali restano sul Mac.",
+      "note": "Serve la licenza Pro e un Mac con chip Apple; lo sconto del 25% era legato al Black Friday. Il link è l'articolo di 9to5Mac.",
+      "source": "Jordi Bruin (MacWhisper)",
+      "url": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/"
+    },
+    {
+      "k": "Arte e TV",
+      "title": "Salon",
+      "summary": "App per Apple TV che trasforma lo schermo in una cornice d'arte: mostra un'opera alla volta a pieno schermo, fra oltre mille immagini di collezioni pubbliche come National Gallery of Art, Met, Rijksmuseum e NASA. Si possono aggiungere le proprie foto da iCloud.",
+      "note": "Serve un Apple TV con tvOS 17 o successivo, collegato al televisore; il prezzo di 9,99 dollari una tantum viene dai resoconti.",
+      "source": "The Update",
+      "url": "https://getsalon.app/"
+    },
+    {
+      "k": "Sport",
+      "title": "Rival",
+      "summary": "App gratuita dedicata allo sport femminile: si fanno pronostici senza scommesse, si guadagnano punti, si sale in classifica e si creano gruppi. Include calendari, risultati, notizie e dove vedere le partite, per 36 campionati e competizioni.",
+      "note": "Lanciata il 21 novembre; non ho verificato se sia già disponibile negli store italiani.",
+      "source": "The Update",
+      "url": "https://www.prnewswire.com/news-releases/rival-launches-womens-sports-platform-to-redefine-how-fans-participate-connect-and-belong-302948235.html"
+    },
+    {
+      "k": "3D",
+      "title": "Stlify AI",
+      "summary": "Servizio web che trasforma una sola foto di un animale, una persona o un oggetto in un modello 3D stampabile. Si guarda l'anteprima, si imposta l'altezza in millimetri, si aggiunge una base e si scarica in formato STL, OBJ o GLB.",
+      "note": "L'AI inventa le parti non visibili in foto: va bene per statuette, non per pezzi meccanici precisi. Prezzi non verificati.",
+      "source": "Mindstream",
+      "url": "https://stlify.ai/"
+    },
+    {
+      "k": "Appunti vocali",
+      "title": "Spiik",
+      "summary": "App di registrazione vocale con trascrizione automatica per iPhone, iPad e Mac, pensata per lezioni, interviste, riunioni e appunti. La versione gratuita registra senza limiti, le funzioni AI avanzate sono in Spiik Pro. Supporta anche italiano e inglese.",
+      "note": "I prezzi variano per Paese: vedi la scheda dell'App Store.",
+      "source": "Horizon AI",
+      "url": "https://apps.apple.com/app/id6451387537"
+    },
+    {
+      "k": "Programmazione",
+      "title": "Qwen Code",
+      "summary": "Agente di programmazione da terminale di Alibaba, open source con licenza Apache 2.0. Funziona con le API di OpenAI, Anthropic, Gemini e Qwen e con modelli locali tramite Ollama e vLLM; supporta sotto-agenti, skill e server MCP.",
+      "note": "La newsletter parla di una versione 1.0 in anteprima: nelle mie ricerche non l'ho trovata, le versioni citate sono 0.x.",
+      "source": "The AI Enterprise",
+      "url": "https://github.com/QwenLM/qwen-code"
+    },
+    {
+      "k": "Chat privata",
+      "title": "Maple",
+      "summary": "App di chat con AI che dichiara di cifrare le conversazioni in ambienti protetti (secure enclave), così che nemmeno il team possa leggerle. Usa solo modelli open, per esempio DeepSeek e GPT-OSS. Ha un'app per iPhone e sincronizza le chat.",
+      "note": "Il finanziamento da 5,3 milioni citato da The Hustle non l'ho trovato; le garanzie di privacy sono dichiarazioni dell'azienda.",
+      "source": "The Hustle",
+      "url": "https://apps.apple.com/app/id6743764835"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Spagna",
+      "title": "Spagna: il Partito Popolare vince e con Vox ha la maggioranza assoluta",
+      "summary": "Alle elezioni del 29 novembre il Partito Popolare di Feijóo ha ottenuto circa il 33% dei voti e 132 seggi. Con i 52 di Vox e i 2 di Upn arriva a 186 deputati, dieci oltre la soglia di 176. I socialisti di Sánchez sono secondi con 116 seggi e il 28,9%. Podemos resta fuori dal Parlamento. L'affluenza, intorno al 78-79%, è tra le più alte da decenni. Sánchez ha riconosciuto la sconfitta e parlato di «notte triste per il Paese».",
+      "note": "Le cifre variano di un paio di seggi fra le fonti, per lo stadio dello spoglio e per il modo di contare i seggi di Upn.",
+      "source": "Sky TG24 Insider · The Update",
+      "url": "https://www.ilpost.it/2026/11/29/risultati-elezioni-spagna-2026/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Tennis",
+      "title": "Coppa Davis: l'Italia batte la Spagna 2-1 a Bologna, quarto titolo di fila",
+      "summary": "Nella finale di domenica 29 novembre alla BolognaFiere Arena l'Italia ha battuto la Spagna 2-1. Il primo punto è arrivato da Lorenzo Musetti, che ha rimontato Rafael Jodar 6-7, 6-2, 6-1. Il doppio decisivo lo hanno vinto Musetti e Vavassori contro Alcaraz e Granollers, 6-2, 7-5. È la quinta Coppa Davis della storia azzurra e la quarta consecutiva, dopo quelle del 2023, 2024 e 2025.",
+      "note": "",
+      "source": "Sky Sport Insider",
+      "url": "https://tg24.sky.it/sport/2026/11/29/finale-coppa-davis-2026-italia-spagna-risultato"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Udine",
+      "title": "Staffetta Telethon di Udine: record con 1.164 squadre e quasi 28mila partecipanti",
+      "summary": "La 28ª Staffetta 24x1 ora Telethon si corre a Udine dalle 15 di sabato 5 alle 15 di domenica 6 dicembre. Le squadre iscritte sono 1.164, un record: l'anno scorso erano 1.060. I partecipanti attesi sono quasi 28mila, contando anche i ragazzi della 20ª Staffetta Giovani. Il centro dell'evento è piazza I Maggio, nel centro storico.",
+      "note": "Il «record» è la definizione della stampa locale; non ho trovato una conferma dell'organizzazione.",
+      "source": "Messaggero Veneto",
+      "url": "https://www.messaggeroveneto.it/cronaca/staffetta-telethon-udine-2026-record-squadre-percorso-programma-5-6-dicembre-bvfdev83"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Salute",
+      "title": "Hiv in Europa: quasi una diagnosi su due arriva in ritardo, il 47,4% nel 2025",
+      "summary": "Il rapporto di Oms Europa ed Ecdc, uscito il 30 novembre, conta quasi 97mila diagnosi di Hiv nella regione europea dell'Oms nel 2025, di cui 23.591 nell'Ue e nello Spazio economico europeo. Il 47,4% delle persone ha ricevuto la diagnosi in ritardo. Le quote più alte sono in Slovenia (61,8%), Romania (59,9%) e Croazia (59%), le più basse in Slovacchia (25%), Lussemburgo (27%) e Islanda (33,3%). Gli esperti chiedono più test, anche a chi ha tubercolosi o certe malattie della pelle.",
+      "note": "Nel rapporto precedente, sui dati 2024, la quota di diagnosi tardive era del 48%: il miglioramento è lieve.",
+      "source": "The Update",
+      "url": "https://www.euronews.com/2026/11/30/nearly-half-of-people-with-hiv-in-europe-are-diagnosed-late-report-warns"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Unione europea",
+      "title": "Bilancio Ue 2028-2034: vertice senza accordo, se ne riparla a dicembre",
+      "summary": "Il vertice straordinario di Bruxelles non ha trovato un'intesa su nessuno dei tre punti chiave del bilancio a lungo termine e la seconda giornata è stata cancellata. La proposta del presidente del Consiglio europeo Costa vale 1.582 miliardi di euro, circa il 10% in meno della prima proposta della Commissione. Meloni ha detto no. Se ne riparla il 17 dicembre, con un vertice che Costa potrebbe prolungare fino al 22. Slitta anche il sostegno aggiuntivo da 45 miliardi all'Ucraina.",
+      "note": "La newsletter parla di 1.780 miliardi in gioco: le cifre dipendono da cosa si conta, qui riporto quella della proposta di Costa.",
+      "source": "The Update · Sky TG24 Insider",
+      "url": "https://www.firstonline.info/vertice-ue-accordo-ancora-lontano-sul-bilancio-ma-e-fatta-per-lo-spagnolo-de-cos-alla-guida-della-bce/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Commercio",
+      "title": "Onu: nel 2026 il commercio via mare resta fermo, con rotte più lunghe e noli raddoppiati",
+      "summary": "Il rapporto annuale dell'Unctad sul trasporto marittimo prevede per il 2026 una crescita zero dei volumi, dopo il +1,9% del 2025, e una ripresa del 3,2% nel 2027. Le tonnellate-miglia salgono dell'1,5% perché le navi fanno viaggi più lunghi: il conflitto in Medio Oriente ha frenato il traffico nello stretto di Hormuz. I noli spot dei container sono più che raddoppiati fra gennaio e agosto. I container crescono del 3,3%.",
+      "note": "La newsletter cita anche attese nei porti quasi raddoppiate rispetto a sette anni fa: non l'ho trovato nelle fonti.",
+      "source": "The Update",
+      "url": "https://unctad.org/news/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Moda",
+      "title": "Bangladesh: salario minimo tessile +36%, ma i marchi spostano ordini in India",
+      "summary": "Lunedì 30 novembre i lavoratori del tessile sono tornati in fabbrica dopo 18 giorni di proteste. Il comitato governativo per i salari ha alzato il minimo mensile del 36%, da 12.500 a 17.000 taka; i lavoratori ne chiedevano 30.000. Secondo l'associazione di settore Bgmea, 317 fabbriche hanno perso circa 428 milioni di dollari. Dal 1° al 18 novembre marchi come Zara, H&M, Marks & Spencer e Celio hanno dirottato ordini per circa 254 milioni di dollari, soprattutto verso l'India.",
+      "note": "Le stime su perdite e ordini spostati vengono dall'associazione dei produttori e dalla stampa di settore.",
+      "source": "The Update",
+      "url": "https://fashionunited.com/news/business/bangladesh-resumes-garment-production-zara-and-h-m-shift-orders-to-india/2026113076012"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Prezzi",
+      "title": "Pranzo del Ringraziamento negli Usa: 58,63 dollari per dieci persone, +6%",
+      "summary": "Secondo l'indagine annuale dell'American Farm Bureau Federation, preparare il pranzo del Ringraziamento per dieci persone costa in media 58,63 dollari: il 6% in più del 2025 e il primo aumento annuo dal 2022. Il tacchino da 16 libbre costa in media 23,68 dollari, contro 21,50. Il Nordest è la zona più cara, 61,57 dollari, il Sud la meno cara, 54,33. Il costo resta sotto il record del 2022, 64,05 dollari.",
+      "note": "Altre stime, con un paniere diverso come quella di Wells Fargo, danno un quadro più favorevole.",
+      "source": "The Hustle",
+      "url": "https://www.fb.org/intel/markets/thanksgiving-dinner-cost-ticks-upward-in-2026"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Astronomia",
+      "title": "Una stella gigante ne inghiotte un'altra in Andromeda: fusione osservata da vicino",
+      "summary": "Gli astronomi hanno ricostruito la fusione di due stelle in Andromeda, a circa 2,5 milioni di anni luce, nota come «Bao» (AT 2025abao). La maggiore, soprannominata Big Bao, aveva circa sette volte la massa del Sole, la compagna circa 0,7. In circa sette orbite, cioè sette anni, la piccola è stata trascinata nel nucleo del gigante, con un'eruzione. Webb ha osservato le conseguenze il 24 dicembre 2025; l'eruzione l'avevano vista in California i telescopi WINTER e ZTF.",
+      "note": "Lo studio è guidato da Viraj Karambelkar (Columbia); la stella nata dalla fusione potrebbe essere ringiovanita.",
+      "source": "Mindstream",
+      "url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Ricerca AI",
+      "title": "Un'AI che ama i gatti trasmette la passione a un'altra attraverso semplici numeri",
+      "summary": "In un esperimento un primo modello riceveva l'istruzione di amare i gatti e doveva solo scrivere sequenze di numeri, 100.000 in tutto. Un secondo modello, addestrato su quei numeri senza mai vedere la parola «gatto» e collegato a un generatore di immagini, ha prodotto più gatti dell'originale. Il fenomeno si chiama apprendimento subliminale. Non vale per tutto: colori e stili non passavano, gli animali sì. I ricercatori hanno anche trovato un modo per indovinare la preferenza nascosta senza far girare il modello.",
+      "note": "Il lavoro, di ricercatori dell'MIT, è su arXiv; le percentuali cambiano a seconda della prova (l'articolo cita un salto dall'8% al 42% in un confronto).",
+      "source": "There's An AI For That",
+      "url": "https://arxiv.org/pdf/2611.31870"
+    }
+  ]
+}
