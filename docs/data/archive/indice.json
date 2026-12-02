@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "edition": "mattina",
+      "titles": [
+        "OpenAI propone un tetto a quanto l'AI può superare l'intelligenza umana",
+        "Anthropic: Claude trova un punto debole teorico nella crittografia post-quantistica",
+        "Google torna indietro: potrai tenere la cronologia di ricerca senza darla all'AI"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "edition": "mattina",
       "titles": [
