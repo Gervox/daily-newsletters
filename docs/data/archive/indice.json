@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "edition": "mattina",
+      "titles": [
+        "Amazon pubblica Ergo, il suo primo modello aperto da 1.100 miliardi di parametri",
+        "Huang, quasi 12 ore a porte chiuse alla Camera: «Non pensavo fosse una spia»",
+        "Google DeepMind rilascia CellGemma: prevede come le cellule reagiscono ai farmaci"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "edition": "mattina",
       "titles": [

@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-03",
+  "edition": "mattina",
+  "newsletters": 31,
+  "news": [
+    {
+      "k": "Amazon",
+      "title": "Amazon pubblica Ergo, il suo primo modello aperto da 1.100 miliardi di parametri",
+      "summary": "Amazon ha rilasciato Ergo, un modello «a pesi aperti» da 1.100 miliardi di parametri (55 miliardi attivi alla volta), pensato per programmare e per gli agenti AI. Su Amazon Bedrock genera oltre 400 token al secondo, 2.200 nella modalità turbo in anteprima sui chip Trainium. I pesi si scaricano da Hugging Face e l'uso commerciale è consentito con la licenza di Amazon. Per le aziende è un'alternativa americana ai modelli aperti cinesi.",
+      "note": "Velocità, costi e primato tra i modelli aperti americani sono dichiarati da Amazon e dalle newsletter: i punteggi indipendenti riportati dalle fonti non coincidono.",
+      "source": "The Rundown AI · Horizon AI · The Update",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "k": "Nvidia",
+      "title": "Huang, quasi 12 ore a porte chiuse alla Camera: «Non pensavo fosse una spia»",
+      "summary": "Il 1° dicembre Jensen Huang è stato interrogato a porte chiuse, per quasi 12 ore, dalle commissioni Esteri e Cina della Camera Usa sul caso Megaspeed. Ha detto di non aver creduto che una dirigente della società fosse una spia e che Nvidia non ha venduto di proposito chip vietati a chi li dirotta. Il presidente Mast parla di «cecità volontaria». Giovedì Huang deve deporre in pubblico davanti alla commissione Banche del Senato.",
+      "note": "La trascrizione non è ancora pubblica: i resoconti vengono da parlamentari e stampa, e le newsletter parlavano di «11 ore».",
+      "source": "Humans at Magica · Sky TG24 Insider",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+    },
+    {
+      "k": "Salute",
+      "title": "Google DeepMind rilascia CellGemma: prevede come le cellule reagiscono ai farmaci",
+      "summary": "CellGemma è un modello aperto di Google DeepMind che prevede come una cellula umana reagisce a un farmaco o a una modifica genetica, prima dell'esperimento. Con oltre un milione di simulazioni su circa 15.000 farmaci ha indicato composti che, in laboratorio, hanno permesso alle cellule CAR T di eliminare cellule di tumore alla tiroide resistenti. Gira su una sola scheda grafica da workstation e i pesi sono scaricabili con licenza Apache 2.0.",
+      "note": "È un risultato di laboratorio su linee cellulari, non su pazienti, e i dati sono quelli dichiarati da Google.",
+      "source": "The Rundown AI · Horizon AI · Humans at Magica",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "k": "Meta",
+      "title": "Meta apre gli ordini del Muse Charm: 299 dollari, l'agente Muse senza telefono",
+      "summary": "Meta ha aperto negli Stati Uniti gli ordini del Muse Charm, un dispositivo da tasca da 299 dollari che usa l'agente Muse senza bisogno del telefono. Ha un lettore di impronte, una batteria che dura fino a 24 ore e un anno di rete 5G Verizon incluso. Lo si ordina chiedendolo a Muse stesso e arriva nei negozi Meta giovedì 3 dicembre. Non può fare chiamate né inviare SMS.",
+      "note": "Il prezzo della rete dopo il primo anno non è stato indicato; secondo la prova di Bloomberg citata da una newsletter, con segnale debole le risposte rallentano.",
+      "source": "The Rundown AI · Horizon AI",
+      "url": "https://www.techtimes.com/articles/332070/20261202/meta-muse-charm-orders-open-299-12-months-verizon-5g-year-two-price-unstated.htm"
+    },
+    {
+      "k": "Spazio",
+      "title": "Nvidia e SpaceX presentano Kyber Galaxy: server AI per i satelliti",
+      "summary": "Nvidia e SpaceX hanno presentato Kyber Galaxy, una versione per lo spazio del rack Vera Rubin con 72 GPU e 36 CPU, in un volume pari a un terzo di quello dei sistemi a terra. È pensata per i satelliti Starmind di SpaceX, alimentati solo a energia solare e raffreddati per irraggiamento. Un primo lancio è indicato per il quarto trimestre 2027, con scala rilevante nel 2028. Servirà a elaborare in orbita, per esempio, le immagini satellitari.",
+      "note": "Il lancio resta un piano non ancora provato in orbita; le fonti discordano sul numero di chip (72 GPU, o 108 contando le CPU) e gli analisti dubitano di raffreddamento e radiazioni.",
+      "source": "There's An AI For That · The Rundown AI · Horizon AI",
+      "url": "https://www.techzine.eu/news/infrastructure/146240/nvidia-and-spacex-are-bringing-vera-rubin-data-centers-into-space/"
+    },
+    {
+      "k": "Sicurezza",
+      "title": "Canada colpita da un attacco con AI; Londra trova 1.300 falle con l'AI nei suoi sistemi",
+      "summary": "Il Canada ha scoperto il 25 novembre un'intrusione nel NEXCOL, il sistema dei permessi di esportazione, rimasto offline fino al 28 novembre; secondo il governo dietro ci sono probabilmente strumenti AI. Ottawa avverte che alcuni siti pubblici potrebbero andare offline. Nel Regno Unito una prova con strumenti AI su 18 dipartimenti ha trovato oltre 1.300 punti deboli: il governo dice che quelli critici sono stati corretti e che non risultano sfruttati.",
+      "note": "Per il Canada non è chiaro se siano stati sottratti dati; per il Regno Unito si parla di falle potenziali, senza dettagli sulla gravità. Il link riguarda il caso canadese.",
+      "source": "Humans at Magica · 8020AI",
+      "url": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/"
+    },
+    {
+      "k": "Scuola",
+      "title": "Otto genitori fanno causa a Google: via Gemini dai Chromebook scolastici",
+      "summary": "Il 1° dicembre otto genitori di otto Stati hanno presentato in Texas una class action contro Google, a nome degli studenti che usano i Chromebook a scuola. Sostengono che l'AI nei prodotti scolastici provochi un «declino cognitivo di massa» e chiedono al giudice di togliere Gemini o di tenerlo spento di default, salvo consenso dei genitori. Non chiedono risarcimenti. Google aveva già detto a novembre che Gemini sarà spento di default per gli studenti.",
+      "note": "Il «declino cognitivo» è un'accusa contenuta nella causa, non un fatto accertato; non ho trovato una risposta di Google.",
+      "source": "The Update",
+      "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/"
+    },
+    {
+      "k": "Dispositivi",
+      "title": "Tacit presenta cuffie da 499 dollari che trasformano le parole mimate in testo",
+      "summary": "La startup Tacit di San Francisco è uscita dall'anonimato con 93,5 milioni di dollari raccolti e cuffie che trasformano in testo, comandi o richieste all'AI le parole formulate in silenzio, senza emettere suoni. Usano sensori a onde radio che seguono labbra, lingua e mascella, senza microfono né fotocamera. Costeranno circa 499 dollari e arriveranno negli Stati Uniti in autunno 2027, con un deposito rimborsabile di 99 dollari.",
+      "note": "Le consegne dipendono dall'approvazione della Fcc e un resoconto dice che il prezzo definitivo non è annunciato; la precisione non è verificata da prove indipendenti.",
+      "source": "The Code · The Hustle",
+      "url": "https://www.digitaltrends.com/cool-tech/san-francisco-startup-tacit-turns-silent-speech-into-text-via-radio-signals/"
+    },
+    {
+      "k": "Programmazione",
+      "title": "Obvious Seal: un agente AI approva il codice, assicurato fino a 1 milione di dollari",
+      "summary": "La startup californiana Obvious ha lanciato Obvious Seal, che lascia a un agente AI l'approvazione finale delle modifiche al codice (le «pull request»), senza revisione umana. A sostenerlo c'è la compagnia Corgi, che offre una copertura di responsabilità fino a 1 milione di dollari. Gli agenti preparano un piano da far approvare, scrivono il codice in ambienti separati e allegano test, registrazioni e una matrice dei rischi.",
+      "note": "Le condizioni della polizza non sono pubbliche e i dati sull'efficacia (96% delle modifiche unite) sono dichiarati dall'azienda.",
+      "source": "The Code · FutureTools",
+      "url": "https://www.obvious.ai/"
+    },
+    {
+      "k": "Costi AI",
+      "title": "DoorDash taglia del 98% il costo della ricerca web usata dall'AI",
+      "summary": "DoorDash ha separato la ricerca web dal modello AI e l'ha messa dietro un gateway MCP condiviso da tutti gli agenti, con provider più economici e una cache che evita le ricerche ripetute. Il costo è sceso da 7,90 a 0,11 dollari ogni 1.000 ricerche, mentre l'accuratezza è salita dal 93,4% al 93,9% su circa 8.000 query. Il risparmio riguarda solo le tariffe di ricerca, non il calcolo del modello.",
+      "note": "Le cifre vengono dal rapporto di DoorDash riportato da più testate; non ho trovato una verifica indipendente.",
+      "source": "The Code",
+      "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Sicurezza",
+      "title": "SkillSpector",
+      "summary": "Scanner open source di NVIDIA che controlla una skill per agenti AI prima dell'installazione: cerca istruzioni nascoste, furto di dati e dipendenze a rischio e assegna un punteggio da 0 a 100. Si usa da riga di comando e funziona con Claude Code e Codex.",
+      "note": "Licenza Apache 2.0. Con l'analisi AI attiva il contenuto va al fornitore scelto (si disattiva con --no-llm); non è una sandbox.",
+      "source": "Gladiatori Digitali",
+      "url": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
+      "k": "Riparazioni",
+      "title": "FixOdds",
+      "summary": "App web gratuita che stima le probabilità che una riparazione funzioni, prima di buttare un oggetto. Indichi oggetto, età, marca e sintomi; il calcolo avviene nel browser, senza account, e mostra anche le emissioni e i rifiuti elettronici evitati.",
+      "note": "Si basa su circa 400.000 riparazioni dell'Open Repair Alliance (la pagina cita due totali diversi): sono probabilità statistiche, non una diagnosi.",
+      "source": "The Update",
+      "url": "https://yy5652-hash.github.io/fixodds/"
+    },
+    {
+      "k": "Studio",
+      "title": "OpenMAIC",
+      "summary": "Piattaforma open source (licenza MIT) che trasforma un argomento o un documento in una lezione interattiva, con insegnanti e compagni di classe AI che parlano, usano la lavagna e propongono quiz. Esporta in PowerPoint o HTML e ha una demo online.",
+      "note": "Nato nel gruppo THU-MAIC dell'università Tsinghua; installarlo in locale richiede Node, pnpm e PostgreSQL.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/THU-MAIC/OpenMAIC"
+    },
+    {
+      "k": "Appunti",
+      "title": "AFFiNE",
+      "summary": "Spazio di lavoro open source e local-first che riunisce documenti, lavagne e database in un unico posto, alternativa a Notion e Miro. I dati restano sul tuo computer e puoi installarlo sul tuo server. Ha anche funzioni AI per mappe mentali e slide.",
+      "note": "L'edizione Community è gratuita (licenza MIT) da installare in proprio; per i piani cloud e i prezzi rimanda al sito.",
+      "source": "FutureTools",
+      "url": "https://affine.pro/"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "Switch Buddy",
+      "summary": "Assistente di Switch, progetto che porta agenti come Claude Code o Codex in stanze condivise su Slack, Teams, Discord, Telegram e Mattermost. Ti guida a creare i primi agenti e a collegare l'app di chat del tuo gruppo.",
+      "note": "Licenza Apache 2.0 con Commons Clause (non è open source in senso pieno); telemetria anonima attiva di default; la versione cloud è «in arrivo».",
+      "source": "The Rundown AI",
+      "url": "https://github.com/sandbox-quantum/switch"
+    },
+    {
+      "k": "Agenti locali",
+      "title": "RailCall",
+      "summary": "Fa girare agenti AI e codice sul tuo Mac, senza mandare fuori i file per il lavoro di routine; i compiti più pesanti passano a un modello nel cloud, pagato a consumo. Secondo il sito l'uso in locale è gratuito.",
+      "note": "Le cifre sui costi (circa 0,008 dollari a compito) sono dello sviluppatore e non verificate; non ho trovato i dettagli del tetto di spesa.",
+      "source": "There's An AI For That",
+      "url": "https://railcall.ai/"
+    },
+    {
+      "k": "Vendere agli agenti",
+      "title": "ZeroClick",
+      "summary": "Crea una vetrina leggibile dagli agenti AI: trovano ciò che vendi, per esempio un servizio o un'API, e pagano da soli; l'incasso arriva sul tuo conto Stripe. Supporta il pagamento con carta e con protocolli pensati per gli agenti.",
+      "note": "Su commissioni e finanziamenti ho trovato solo siti di confronto non verificati: i dettagli sono dichiarati dall'azienda.",
+      "source": "There's An AI For That",
+      "url": "https://zeroclick.ai/"
+    },
+    {
+      "k": "Video musicali",
+      "title": "Melodious",
+      "summary": "Carichi una canzone già registrata e un «regista AI» prepara il video scena per scena; approvi lo storyboard prima della realizzazione. Il primo video da 30 secondi costa 19 dollari, in 720p e senza filigrana.",
+      "note": "Le pagine del sito divergono su quando si approvano le immagini; il prezzo è quello indicato dal sito, conviene ricontrollarlo nell'app.",
+      "source": "There's An AI For That",
+      "url": "https://www.melodious.ai/"
+    },
+    {
+      "k": "Dettatura",
+      "title": "Willow",
+      "summary": "App di dettatura con AI: parli e il testo compare in quasi ogni campo di scrittura, già formattato, con errori corretti e intercalari tolti. Disponibile per Mac, iPhone e Windows; si parte gratis, con un limite settimanale di parole.",
+      "note": "Il piano gratuito ha un tetto di parole a settimana (una fonte indica 2.000); la voce viene elaborata nel cloud.",
+      "source": "Horizon AI",
+      "url": "https://www.willowvoice.com/"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "Agents API di H Company",
+      "summary": "Interfaccia per sviluppatori per far lavorare agenti AI su browser e desktop al posto tuo, anche su software senza collegamenti ufficiali. La newsletter cita il caso di copiare le righe di un foglio in un CRM o ERP. Si crea una chiave sulla piattaforma H.",
+      "note": "Non ho trovato conferma del piano gratuito né un esempio ufficiale foglio-CRM: quei dettagli sono della newsletter.",
+      "source": "There's An AI For That",
+      "url": "https://hub.hcompany.ai/agents-api/overview"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Addio a Buffett",
+      "title": "È morto Warren Buffett a 96 anni, l'investitore che guidò Berkshire Hathaway",
+      "summary": "Warren Buffett, presidente emerito di Berkshire Hathaway, è morto il 1° dicembre a 96 anni, come ha annunciato la stessa società. Aveva lasciato la carica di amministratore delegato all'inizio del 2026, quando gli è subentrato Greg Abel. La causa della morte non è stata resa nota. Berkshire e la famiglia lo ricorderanno alla prossima assemblea annuale degli azionisti.",
+      "note": "Il patrimonio (circa 160 miliardi di dollari) e il valore di Borsa della società (1.200 miliardi) sono cifre della CNBC, non del comunicato di Berkshire.",
+      "source": "The Update · Sky TG24 Insider · The Hustle",
+      "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Cinema",
+      "title": "È morto Michael Caine a 93 anni: due Oscar e oltre 150 film",
+      "summary": "L'attore britannico Michael Caine è morto il 1° dicembre a 93 anni, a Londra, secondo il comunicato della famiglia. Aveva vinto due Oscar come attore non protagonista, nel 1987 e nel 2000, ed era il maggiordomo Alfred nella trilogia di Batman di Christopher Nolan. Negli ultimi anni viveva lontano dai riflettori, dopo un intervento alla colonna vertebrale nel 2022.",
+      "note": "Le cause della morte non sono state rese note.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/01/morte-michael-caine-attore-notizie/8590051/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Corea del Nord",
+      "title": "Kim Jong-un a Pechino: prima visita di Stato di un leader nordcoreano dal 1982",
+      "summary": "Kim Jong-un è arrivato a Pechino per la prima visita di Stato in Cina di un leader nordcoreano dal 1982, quella di Kim Il Sung. Ha incontrato Xi Jinping, che ha chiesto di tutelare gli interessi strategici comuni e di rafforzare i rapporti economici. Kim era già stato in Cina con visite di lavoro. Secondo gli analisti, Pechino vuole consolidare la propria influenza e un ruolo di mediazione fra Kim e Trump.",
+      "note": "La visita dura due giorni e i dettagli possono ancora cambiare.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Friuli",
+      "title": "Aviaria a Carlino: focolaio in un allevamento, abbattuti 120mila polli",
+      "summary": "Un focolaio di influenza aviaria è stato confermato il 2 dicembre in un allevamento di Carlino, nella Bassa Friulana, con circa 120.000 polli. L'unità di crisi regionale ha disposto l'abbattimento di tutti i volatili e ha istituito una zona di protezione di 3 chilometri e una di sorveglianza fino a 10. Sono previsti controlli sugli altri allevamenti di polli e tacchini della zona. Per la Regione non ci sono preoccupazioni per la salute umana.",
+      "note": "Non sono noti il sottotipo del virus né i tempi dell'abbattimento; un solo giornale parla di un blocco sanitario di 40 giorni.",
+      "source": "Messaggero Veneto",
+      "url": "https://www.ilfriuliveneziagiulia.it/linfluenza-aviaria-colpisce-un-allevamento-a-carlino-saranno-abbattuti-120mila-capi/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Nuoto",
+      "title": "Mondiali di nuoto in vasca corta: Sara Curtis argento nei 100 dorso, record europeo",
+      "summary": "Sara Curtis ha vinto l'argento nei 100 dorso ai Mondiali di nuoto in vasca corta con 54,61 secondi, migliorando di 5 centesimi il record europeo che aveva già stabilito in semifinale. L'oro è andato alla statunitense Claire Curzan con il nuovo record del mondo di 53,63, il bronzo a Katharine Berkoff in 54,90. Secondo Eurosport nessuna italiana era mai salita sul podio in questa gara ai Mondiali in vasca corta.",
+      "note": "La newsletter parla anche di due bronzi di Quadarella: non ho trovato conferma e non li riporto.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.eurosport.it/nuoto/mondiali-vasca-corta-2026-sara-curtis-leggenda-argento-nei-100-dorso-e-la-1a-italiana-di-sempre-a-podio-in-tale-evento.-curzan-oro-con-record_sto23360759/story.shtml"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Auto elettriche",
+      "title": "Nella Ue le auto elettriche superano per la prima volta quelle a benzina in un anno",
+      "summary": "Secondo il centro studi Ember, nei 12 mesi fino a ottobre le auto completamente elettriche hanno raggiunto il 23% delle nuove immatricolazioni nell'Ue, contro il 22% della benzina: 2,63 milioni contro 2,51 milioni. Le elettriche sono cresciute del 49% in un anno, la benzina è calata del 20%. Il sorpasso vale in 12 Paesi su 27, contro tre un anno fa.",
+      "note": "Diesel e benzina insieme restano comunque davanti sul totale annuo; le ibride hanno la quota più grande tra le auto elettrificate.",
+      "source": "The Update",
+      "url": "https://cleantechnica.com/2026/12/02/bev-sales-eu-beat-petrol-hybrids-us-lags/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Scorte di emergenza",
+      "title": "Gli americani fanno scorta: +450% di vendite per un rivenditore di kit di emergenza",
+      "summary": "Dopo le interruzioni informatiche di metà novembre negli Stati Uniti, molti americani hanno comprato scorte di emergenza. Il rivenditore Survival Frog dice di aver venduto il 450% in più tra il 27 ottobre e il 16 novembre; anche Costco e Walmart hanno visto salire acqua, propano e cibo in scatola. Un criminologo dell'università di Greenwich parla di un gruppo crescente di persone a metà tra chi si prepara per pochi giorni e i «preppers» veri e propri.",
+      "note": "La cifra è dichiarata dal rivenditore: l'articolo di Axios citato non è comparso nella ricerca, ma altri giornali la riportano.",
+      "source": "The Hustle",
+      "url": "https://thehustle.co/news/shelf-preservation-americas-newest-doomsday-preppers"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Colore 2027",
+      "title": "Pantone sceglie «Aqua Splash» come colore del 2027",
+      "summary": "Pantone ha annunciato Aqua Splash, un azzurro-verde (Pantone 14-4812), come colore dell'anno 2027. L'azienda lo lega a tecnologia, natura e benessere emotivo e lo descrive come una tinta che cambia con la luce e con i colori vicini. Prende il posto del bianco Cloud Dancer del 2026 ed è il quarto colore blu-verde scelto nella storia del programma. Pantone ha preparato anche sei palette di abbinamento.",
+      "note": "",
+      "source": "The Hustle",
+      "url": "https://www.pantone.com/eu/en-de/color-of-the-year/2027"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Aerei",
+      "title": "Perché sugli aerei c'è ancora il posacenere, anche se fumare è vietato",
+      "summary": "Fumare sui voli è vietato da anni, ma le regole della FAA (articolo 25.853) impongono ancora un posacenere removibile e ben visibile vicino alla porta di ogni bagno, anche sui voli dove non si fuma. L'agenzia ha rifiutato di far togliere i posacenere: li considera attrezzatura necessaria, perché chi fuma di nascosto abbia un posto sicuro dove spegnere la sigaretta ed evitare incendi nei cestini.",
+      "note": "L'episodio del 747 di British Airways fermato nel 2009 viene dalla newsletter: non l'ho trovato, e le fonti non sono d'accordo sul fatto che il posacenere sia nella lista dell'attrezzatura minima.",
+      "source": "Mindstream",
+      "url": "https://simpleflying.com/why-airplnes-ashtrays-lavatories/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Neuroni a noleggio",
+      "title": "Computer fatti di neuroni umani: 4.000 persone in lista d'attesa",
+      "summary": "Cortical Labs, azienda di Melbourne, vende un dispositivo chiamato CL1 con oltre 200.000 neuroni vivi, che risponde ai comandi con segnali elettrici. Costa circa 38.000 dollari. Secondo l'azienda lo usano già circa 40 tra laboratori, gruppi di ricerca, aziende e privati, anche a distanza, e altre 4.000 persone sono in lista d'attesa. Così gli scienziati possono lavorare con i biocomputer senza coltivare le cellule da sé.",
+      "note": "Numeri e lista d'attesa sono dichiarati dall'azienda e non verificati in modo indipendente; i ricercatori avvertono che i biocomputer pratici sono ancora lontani.",
+      "source": "The Update",
+      "url": "https://www.nature.com/articles/d41586-026-03514-0"
+    }
+  ]
+}
