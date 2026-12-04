@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "edition": "mattina",
+      "titles": [
+        "Anthropic: un modello di Claude risolve un problema di matematica aperto da decenni",
+        "Il senatore Sanders definisce l'AI «emergenza nazionale» e chiede una pausa",
+        "Google lancia Gemini 4 Live: risponde a voce in 0,39 secondi e traduce oltre 70 lingue"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "edition": "mattina",
       "titles": [
