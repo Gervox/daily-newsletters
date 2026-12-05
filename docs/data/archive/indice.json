@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-05",
+      "edition": "mattina",
+      "titles": [
+        "Huang al Senato: ammette il contrabbando di chip in Cina, i senatori lo attaccano",
+        "Tesla e SpaceX, indiscrezioni: fusione annunciata forse prima di Natale",
+        "Cina: linee guida etiche per i robot, devono dichiararsi non umani e poter essere spenti"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "edition": "mattina",
       "titles": [

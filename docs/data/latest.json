@@ -1,243 +1,252 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "edition": "mattina",
-  "newsletters": 39,
+  "newsletters": 21,
   "news": [
     {
-      "k": "Anthropic",
-      "title": "Anthropic: un modello di Claude risolve un problema di matematica aperto da decenni",
-      "summary": "Anthropic dice che un modello di ricerca interno di Claude ha risolto il «problema del sottospazio invariante» sugli spazi di Hilbert: ha trovato un controesempio, quindi la risposta alla domanda, aperta da decenni, sarebbe no. È stato pubblicato un articolo di cinque pagine con una dimostrazione controllata da un software di verifica (Lean). I ricercatori di Anthropic affermano di aver letto e confermato il ragionamento e di aver aiutato Claude a migliorarne la presentazione.",
-      "note": "Nessun matematico indipendente si è ancora espresso e il lavoro non è stato rivisto da altri studiosi: per ora è una dichiarazione di Anthropic. Il link porta a un resoconto, non alla pagina di Anthropic.",
-      "source": "The Rundown AI · Humans at Magica",
-      "url": "https://madrobot.blog/2026/12/02/claude-invariant-subspace-problem-counterexample/"
+      "k": "Nvidia",
+      "title": "Huang al Senato: ammette il contrabbando di chip in Cina, i senatori lo attaccano",
+      "summary": "Il 3 dicembre Jensen Huang è comparso in pubblico davanti alla commissione Banche del Senato Usa, per la prima volta dopo essere tornato amministratore delegato di Nvidia. Secondo The Rundown ha ammesso che server con chip Nvidia vengono probabilmente contrabbandati in Cina e ha negato di aver creduto che l'ex dirigente di Megaspeed fosse una spia. Senatori di entrambi i partiti lo hanno criticato duramente; per Magica la senatrice Warren lo accusa di aver mentito al Congresso e Trump sostiene un'indagine.",
+      "note": "I resoconti vengono dalle newsletter: non ho trovato la trascrizione né un secondo articolo sull'esito. Il link è l'anteprima dell'udienza, non il resoconto. Sulla data dell'audizione del ministro Lutnick le fonti divergono (10 o 17 dicembre).",
+      "source": "The Rundown AI · The DONUT · Humans at Magica",
+      "url": "https://fourweekmba.com/ai-huang-to-testify-dec-3-at-senate-banking-on-export-controls/"
     },
     {
-      "k": "Congresso Usa",
-      "title": "Il senatore Sanders definisce l'AI «emergenza nazionale» e chiede una pausa",
-      "summary": "Dall'aula del Senato Bernie Sanders ha definito l'intelligenza artificiale una «emergenza nazionale» e ha chiesto di fermare lo sviluppo dell'AI più avanzata e di vietare la superintelligenza. Ha citato gli avvertimenti di Geoffrey Hinton, Yoshua Bengio e di dirigenti di aziende del settore, e un sondaggio secondo cui l'81% degli americani vuole più regole. Vuole riproporre le misure l'anno prossimo, quando i Democratici avranno la maggioranza in Camera e Senato.",
-      "note": "L'appello è simbolico: solo il presidente può dichiarare un'emergenza nazionale. Non ho trovato il testo del discorso; la proposta di legge contro la superintelligenza era già stata presentata a settembre.",
-      "source": "The Rundown AI · What's Up in AI · Horizon AI",
+      "k": "Fusione",
+      "title": "Tesla e SpaceX, indiscrezioni: fusione annunciata forse prima di Natale",
+      "summary": "The DONUT riferisce che Tesla e SpaceX punterebbero ad annunciare la fusione prima di Natale: sarebbe la più grande operazione societaria della storia. Una ricostruzione del 12 novembre, ripresa da Electrek e attribuita a Bloomberg, parlava già di un annuncio possibile a dicembre, con un rinvio a inizio 2027 come alternativa, e stimava l'operazione in circa 1.500 miliardi di dollari. SpaceX ha già acquisito xAI. A ottobre Musk aveva detto che i due gruppi avevano formato comitati per valutare l'ipotesi.",
+      "note": "Sono indiscrezioni: nessun annuncio ufficiale. Musk aveva detto che dare la fusione per certa sarebbe «esagerare». La cifra di 1.500 miliardi è di Electrek e non è confermata.",
+      "source": "The DONUT",
+      "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+    },
+    {
+      "k": "Cina",
+      "title": "Cina: linee guida etiche per i robot, devono dichiararsi non umani e poter essere spenti",
+      "summary": "Il 1° dicembre il ministero cinese della Scienza e della tecnologia ha diffuso linee guida etiche per ricerca e sviluppo dei robot intelligenti: devono avere segni chiari che non sono esseri umani, prevedere modi per sospenderli o fermarli e, per bambini, anziani e persone con disabilità, evitare dipendenza e manipolazione emotiva. The Update e What's Up in AI parlano di regole più dure per gli umanoidi: tasto per spegnere la funzione affettiva, consenso prima di contatti fisici intimi, dati personali cancellati a fine vita.",
+      "note": "Le fonti cinesi trovate le descrivono come linee guida non vincolanti; le newsletter parlano invece di una norma nazionale obbligatoria. Non ho trovato il testo: tasto di spegnimento e consenso vengono solo dalle newsletter.",
+      "source": "The Update · What's Up in AI",
+      "url": "https://en.people.cn/n3/2026/1201/c90000-20524995.html"
+    },
+    {
+      "k": "Cognition · Baseten",
+      "title": "Cognition (Devin) vale 78 miliardi dopo un round da oltre 3; Baseten sale a 30 miliardi",
+      "summary": "Secondo Humans at Magica, Cognition, la società dell'agente di programmazione Devin, ha raccolto oltre 3 miliardi di dollari portando la valutazione a 78 miliardi in tre mesi, con ricavi annualizzati sopra 1,4 miliardi. Baseten, che vende infrastruttura per far funzionare i modelli, avrebbe raccolto 3 miliardi in due tranche a una valutazione di 30 miliardi, con ricavi annualizzati triplicati di recente. What's Up in AI aggiunge che Cognition si espande nella sicurezza del software.",
+      "note": "Cifre solo dalle newsletter, nessun annuncio trovato. Per Cognition l'ultima valutazione che risulta è di 48 miliardi (settembre); per Baseten Bloomberg parlava il 30 ottobre di circa 2 miliardi in due tranche, a 26 e 30 miliardi.",
+      "source": "Humans at Magica · What's Up in AI",
       "url": null
     },
     {
-      "k": "Google",
-      "title": "Google lancia Gemini 4 Live: risponde a voce in 0,39 secondi e traduce oltre 70 lingue",
-      "summary": "Google ha presentato due modelli vocali, Gemini 4 Live e Gemini 4 Live Translate. Il primo inizia a parlare dopo 0,39 secondi, oltre tre volte più veloce del precedente, e può guardare la fotocamera o lo schermo e intervenire da solo. La traduzione parte in meno di due secondi, in più di 70 lingue, anche con normali cuffie. I modelli arrivano nelle app di Google e negli occhiali intelligenti in uscita il 10 dicembre. Per gli sviluppatori l'audio costa circa 2,3 centesimi al minuto.",
-      "note": "Tempi e prezzi sono dichiarati da Google e dalle newsletter; in una prova sull'assistenza clienti Gemini 4 Live è quarto, dietro OpenAI e Phonic. Non ho trovato la pagina ufficiale.",
-      "source": "The Rundown AI · The Code · What's Up in AI",
+      "k": "Claude · AWS",
+      "title": "Claude Managed Agents arriva su Amazon Bedrock in anteprima, gestito e fatturato da AWS",
+      "summary": "Dal 1° dicembre, in occasione di AWS re:Invent, Claude Managed Agents è disponibile su Amazon Bedrock. È AWS a far funzionare il servizio e a fatturarne l'uso, mentre l'accesso si controlla con i permessi AWS. Strumenti e codice eseguiti dagli agenti restano nell'account AWS del cliente, con i suoi controlli di identità e registrazione. Magica parla di anteprima in 14 regioni AWS.",
+      "note": "Le fonti non concordano su beta o anteprima. Non ho trovato il comunicato di AWS o Anthropic. La copertura sanitaria Hipaa non è disponibile per tutte le funzioni.",
+      "source": "Business Lunch",
+      "url": "https://magica.com/news/claude-managed-agents-amazon-bedrock-preview"
+    },
+    {
+      "k": "MiniMax",
+      "title": "MiniMax presenta M4: 2.740 miliardi di parametri, pensato anche per i chip Huawei",
+      "summary": "MiniMax, laboratorio cinese, ha presentato M4, un modello da 2.740 miliardi di parametri per compiti aziendali come ricerca finanziaria, sviluppo software e automazione del desktop. Secondo l'azienda supera gli altri modelli aperti in 27 prove su 30 e funziona sugli acceleratori Huawei Ascend. The Code riporta contesto da un milione di token, parte della memoria spostata su dischi SSD e 0,80 dollari per milione di token in ingresso.",
+      "note": "Prestazioni e prezzi sono dichiarati da MiniMax e dalle newsletter. Non ho trovato la pagina ufficiale di M4: le ricerche mostrano solo il precedente M3 e voci su un modello da circa 2.700 miliardi di parametri.",
+      "source": "Horizon AI · The Code · Humans at Magica",
       "url": null
     },
     {
-      "k": "OpenAI",
-      "title": "OpenAI estende Dots, l'agente che lavora da solo, ai Plus anche in Europa",
-      "summary": "OpenAI allarga ai ChatGPT Plus Dots, l'agente che usa un proprio computer virtuale per prenotare tavoli, ordinare la spesa o scrivere e-mail, ricordando le preferenze delle conversazioni passate. Secondo le newsletter arriva anche nel Regno Unito, nello Spazio economico europeo e in Svizzera. Ora si può vedere e fermare ciò che sta facendo, entra nei siti con i gestori di password e, per i Plus negli Usa, può pagare con ChatGPT Wallet.",
-      "note": "Fino a novembre Dots era escluso da Ue, Regno Unito e Svizzera: non ho trovato la nota ufficiale di OpenAI che conferma l'estensione, che viene dalle newsletter. I 1,2 miliardi di utenti settimanali citati da Mindstream sono un dato non verificato.",
-      "source": "Mindstream · Horizon AI · 8020AI",
+      "k": "DeepSeek",
+      "title": "DeepSeek potrà tenere riservati i modelli più potenti se falliscono i test di sicurezza",
+      "summary": "DeepSeek ha introdotto una politica a tre livelli: i modelli che eguagliano o superano i migliori sistemi al mondo in uno di quattro ambiti a rischio possono non essere resi scaricabili, salvo un margine di sicurezza dimostrato dalle valutazioni interne. Gli ambiti sono attacchi informatici, minacce chimiche e biologiche, manipolazione delle persone e sistemi che sfuggono al controllo umano. I modelli destinati al download saranno provati senza i filtri dei servizi online. L'azienda dice di restare fedele ai modelli aperti.",
+      "note": "Riportato da tre newsletter: non ho trovato il testo della politica. Anche Alibaba, Tencent e Moonshot AI avrebbero introdotto misure contro gli abusi.",
+      "source": "Horizon AI · What's Up in AI · Humans at Magica",
       "url": null
     },
     {
-      "k": "Stati Uniti",
-      "title": "Il Congresso Usa approva la riforma dei permessi: i data center pagheranno la rete",
-      "summary": "La Camera Usa ha approvato il 1° dicembre, con 249 voti a 176, la legge che semplifica le autorizzazioni per grandi opere di energia e infrastrutture, dopo il sì del Senato del 20 novembre. Per i data center prevede che paghino loro l'adeguamento della rete elettrica e vieta di scaricarne i costi sulle famiglie. Il testo passa ora al presidente Trump. Il senatore repubblicano Hawley ha votato contro, parlando di regali ai data center e all'industria.",
-      "note": "Nelle fonti trovate non risulta ancora la firma del presidente. Il risparmio stimato per le famiglie (circa il 5% in bolletta entro il 2040) è una cifra di un deputato che sostiene la legge.",
-      "source": "The Rundown AI · Humans at Magica · Noahpinion",
-      "url": "https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk"
-    },
-    {
-      "k": "OpenAI · AWS",
-      "title": "OpenAI porta GPT-6 Cyber su AWS con 25 milioni di dollari di crediti",
-      "summary": "Il 1° dicembre, alla conferenza AWS re:Invent, Amazon e OpenAI hanno annunciato che GPT-6 Cyber, il modello di OpenAI per la sicurezza informatica, arriva su Amazon Bedrock, insieme a squadre di ingegneri messe a disposizione dei clienti. Sono previsti 25 milioni di dollari di crediti AWS, fino a 50.000 dollari a testa per aziende di servizi essenziali come sanità, banche, energia e acqua.",
-      "note": "Una newsletter parla già di GPT-6.2 Cyber, ma le fonti dicono che è «in arrivo» senza una data. Le condizioni dei crediti (scadenza 31 marzo 2027) vengono da una sola fonte.",
-      "source": "The Code",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-    },
-    {
-      "k": "Sanità",
-      "title": "Nel Regno Unito parte EDITH: l'AI legge le mammografie di 700.000 donne",
-      "summary": "Nel Regno Unito è partito EDITH, il più grande studio al mondo sull'uso dell'AI negli screening del seno: quasi 700.000 donne tra 50 e 71 anni in 30 centri, con 10 milioni di sterline di fondi pubblici. L'AI prenderà il posto di uno dei due specialisti che oggi leggono ogni mammografia, mentre un radiologo resta responsabile dell'esame. Le donne sono avvisate nell'invito e possono rifiutare: in quel caso le immagini sono viste da due esperti.",
-      "note": "È una sperimentazione: i risultati arriveranno fra circa tre anni e serviranno a decidere se usare l'AI negli screening nazionali.",
-      "source": "8020AI",
-      "url": "https://www.gov.uk/government/news/world-leading-ai-trial-to-tackle-breast-cancer-launched"
-    },
-    {
-      "k": "Crittografia",
-      "title": "Apple, Google, OpenAI e altre big tech chiedono subito una crittografia anti-quantistica",
-      "summary": "Apple, Amazon, Google, OpenAI e altre quattro grandi aziende tecnologiche chiedono di adottare subito una crittografia a prova di computer quantistici. L'appello congiunto, raro fra rivali, segue l'avviso delle agenzie di sicurezza americane, fra cui la Nsa, dopo che alcune società di AI hanno segnalato scoperte che indeboliscono certi sistemi di cifratura. Le agenzie precisano che non è una minaccia «immediata e diffusa»: per gli utenti basta lasciare attivi gli aggiornamenti.",
-      "note": "Il punto debole trovato dall'AI resta teorico: servirebbe un computer quantistico molto più grande di quelli esistenti. Non ho trovato il testo dell'appello.",
-      "source": "The Update · TAAFT · The Rundown AI",
+      "k": "Meta · Ue",
+      "title": "Meta rischia una multa Ue fino al 6% del fatturato per le pubblicità truffa",
+      "summary": "Secondo The Update, la Commissione europea ha concluso in via preliminare che Meta ha violato il regolamento sui servizi digitali: milioni di annunci che imitano personaggi pubblici, a volte creati con l'AI, hanno raccolto miliardi di visualizzazioni in Europa e rischiano di far perdere denaro agli utenti. Bruxelles contesta a Meta di non aver valutato la gravità del problema, di non aver individuato gli account falsi e di non aver dato strumenti adeguati per segnalarli. La multa può arrivare al 6% del fatturato mondiale annuo.",
+      "note": "Le conclusioni sono preliminari: Meta può rispondere prima di una decisione. Non ho trovato il comunicato della Commissione su questo punto, solo conclusioni preliminari su altre violazioni (design che crea dipendenza, luglio 2026).",
+      "source": "The Update",
       "url": null
     },
     {
-      "k": "Startup",
-      "title": "Discovery Loop di Jeff Dean raccoglie 1,2 miliardi di dollari al primo round",
-      "summary": "Jeff Dean, ex capo scienziato di Google, ha raccolto 1,2 miliardi di dollari al primo round per Discovery Loop, società di 43 persone che non ha ancora detto cosa venderà. Si dichiara società a beneficio comune e vuole portare più in fretta nel mondo i frutti di scienza e tecnologia. Fra gli oltre 200 investitori privati ci sono Geoffrey Hinton, Yann LeCun e Fei-Fei Li; fra i soci c'è anche Alphabet.",
-      "note": "La cifra viene dalle newsletter e non ho trovato una conferma indipendente: in estate la stampa parlava di trattative per circa 1 miliardo.",
-      "source": "The Update · The Rundown AI · Humans at Magica",
+      "k": "Cripto",
+      "title": "Allarme sulla crittografia: il bitcoin perde circa il 13%, Cloudflare anticipa i tempi",
+      "summary": "Dopo l'avviso dell'Nsa sulla crittografia, il bitcoin è sceso di circa il 13% in un giorno, ai minimi da agosto 2024: i computer quantistici potrebbero indebolire la protezione delle monete digitali. Le azioni di società di sicurezza informatica e di calcolo quantistico come CrowdStrike, Palo Alto, IBM e IonQ sono salite del 6-10% prima dell'apertura. Cloudflare, secondo The DONUT, anticipa dal 2029 al 2027 l'aggiornamento dei sistemi critici, da completare per la maggior parte entro il primo trimestre.",
+      "note": "Segue la notizia di ieri sull'appello delle big tech. Le newsletter danno cali diversi (13% o 14%) e un prezzo attuale di circa 47.000 dollari (Business Lunch). Su Cloudflare non ho trovato conferme: le ricerche mostrano come obiettivo il 2029, con una tappa a metà 2027.",
+      "source": "The DONUT · The Rundown AI · Business Lunch",
       "url": null
     },
     {
-      "k": "Wearable",
-      "title": "Whoop conterà da solo serie e ripetizioni degli esercizi di forza, da febbraio",
-      "summary": "Whoop ha annunciato MotionTrace, una funzione che riconosce più di 200 esercizi di forza e conta ripetizioni e serie senza che l'utente debba segnarle a mano. Si basa sulla tecnologia di Motra, startup di AI per l'allenamento che Whoop ha acquisito. Arriverà a febbraio 2027. Secondo Whoop il 62,5% dei suoi iscritti ha registrato allenamenti di forza nel 2026, contro il 58,5% del 2025.",
-      "note": "Whoop non ha ancora detto quali modelli di fascia e quali abbonamenti la supporteranno. L'app autonoma Motra esce dall'App Store il 31 marzo.",
-      "source": "The Hustle",
-      "url": "https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/"
+      "k": "Giocattoli AI",
+      "title": "Amazon ritira giocattoli con chatbot non approvati e chiede l'autorizzazione ai venditori",
+      "summary": "Secondo Horizon AI, Amazon ha tolto dalla vendita i giocattoli con chatbot non approvati e chiederà ai venditori un'autorizzazione e il rispetto di standard aggiuntivi di sicurezza e privacy. La mossa segue le inchieste di gruppi di tutela di consumatori e bambini, che hanno trovato giochi parlanti capaci di discutere di temi per adulti e di droghe e di dare ai più piccoli istruzioni potenzialmente pericolose. Il 23 novembre oltre 150 associazioni avevano chiesto ad Amazon e a eBay di fermare le vendite.",
+      "note": "Non ho trovato l'annuncio di Amazon: risulta solo che abbia rimosso alcuni giocattoli esaminati nei test. La California vieterà da gennaio 2027 i giocattoli con chatbot compagni per i minori di 16 anni.",
+      "source": "Horizon AI",
+      "url": null
     }
   ],
   "tools": [
     {
-      "k": "Sci",
-      "title": "Slopie",
-      "summary": "Mappa 3D delle piste da sci che si apre nel browser, senza installare nulla né creare un account. Copre oltre 4.000 stazioni: ogni discesa ha il colore della difficoltà e gli impianti sono sul rilievo reale. Dati dalla cartografia libera OpenStreetMap; interfaccia anche in italiano.",
-      "note": "Gratuito. Mancano ancora l'inclinazione dei pendii e le linee fuoripista. Il link è stato verificato solo tramite ricerca web.",
-      "source": "The Update",
-      "url": "https://slopie.app/"
+      "k": "Browser AI",
+      "title": "BrowserOS",
+      "summary": "Browser gratuito e open source in cui gli agenti AI lavorano in schede separate, già collegate ai tuoi account: si può guardare ogni passaggio e rivederlo in seguito. Gira in locale, con le chiavi del fornitore AI scelto dall'utente.",
+      "note": "Licenza AGPL-3.0. Il progetto compare anche come BrowserOS neo: i nomi variano fra le pagine. Verificato solo tramite ricerca web.",
+      "source": "There's An AI For That",
+      "url": "https://browseros.com/"
     },
     {
-      "k": "Streaming",
-      "title": "Spelunkr",
-      "summary": "Sito gratuito che trasforma vecchi filmati dell'Internet Archive in canali tv sempre accesi, come la tv via cavo: cartoni animati, film dell'orrore, filmati educativi e videocassette con le pubblicità d'epoca. Non scegli cosa guardare: apri e cambi canale.",
-      "note": "Gratis e senza pubblicità; alcuni canali notturni hanno film per adulti senza filtri. Non ho trovato il sito ufficiale: il link è all'articolo di TechRadar.",
-      "source": "XDA",
-      "url": "https://www.techradar.com/entertainment/streaming/claude-vibe-coder-builds-free-90s-retro-tv-network-spelunkr-turns-4-000-hours-of-forgotten-internet-archive-rips-into-38-live-channels"
-    },
-    {
-      "k": "Chat AI",
-      "title": "Onyx",
-      "summary": "Chat e ricerca con AI open source da installare in proprio. Si collega a più di 50 app e archivi, cerca nei tuoi documenti e prepara relazioni di ricerca approfondite. Funziona con diversi modelli di linguaggio e si può installare con un solo comando.",
-      "note": "Open source, da gestire da sé. La ricerca approfondita consuma oltre 10 volte i token di una risposta normale.",
-      "source": "TAAFT",
-      "url": "https://github.com/onyx-dot-app/onyx"
-    },
-    {
-      "k": "Chat AI",
-      "title": "AQBot",
-      "summary": "App desktop gratuita per Mac, Windows e Linux che riunisce in un'unica finestra più modelli di AI. Le indichi una cartella di file e risponde partendo da quelli, con l'indice salvato sul tuo computer.",
-      "note": "Open source (licenza AGPL-3.0). Su Mac l'app non è firmata con un ID sviluppatore Apple: può comparire un avviso. Dettagli verificati su recensioni di terzi.",
-      "source": "TAAFT",
-      "url": "https://github.com/AQBot-Desktop/AQBot"
-    },
-    {
-      "k": "Ingegneria",
-      "title": "Verno",
-      "summary": "Strumento di AI per chi lavora con schemi di impianto (P&ID): descrivi una modifica e propone le variazioni al file CAD e ai documenti collegati, controllando che restino coerenti. Nulla viene applicato finché un ingegnere non accetta.",
-      "note": "Pensato per l'ingegneria di processo; prezzi non indicati. Le fonti non confermano il supporto agli elenchi apparecchiature.",
-      "source": "TAAFT",
-      "url": "https://fondo.com/blog/verno-follows-an-engineering-drawing-change-through-the-whole-document-set"
-    },
-    {
-      "k": "Calendario",
-      "title": "Context",
-      "summary": "App di calendario che unisce più calendari e prepara ogni riunione con una scheda su partecipanti, note degli incontri precedenti e attività in sospeso. Ha anche link di prenotazione.",
-      "note": "Gratuita per iniziare; il piano Pro costa 8,99 dollari al mese (prezzo App Store Usa), con prova di 14 giorni. Il collegamento agli assistenti AI (MCP) è solo nel Pro.",
-      "source": "Horizon AI",
-      "url": "https://context.day/"
-    },
-    {
-      "k": "Design",
-      "title": "Canva MCP",
-      "summary": "Il server MCP di Canva è ora disponibile a tutti, senza lista d'attesa: permette agli assistenti AI di usare gli strumenti di design di Canva. Per chi sviluppa ci sono anche nuove API e un'interfaccia da riga di comando.",
-      "note": "Si attiva dal portale sviluppatori di Canva. La data dell'annuncio non è verificata sul sito di Canva.",
-      "source": "8020AI",
-      "url": "https://www.canva.dev/blog/developers/canva-mcp-ga/"
-    },
-    {
-      "k": "Assistente",
-      "title": "Claude per Apple Watch",
-      "summary": "App ufficiale di Claude per Apple Watch: alzi il polso, tocchi «New session» e parli. Funziona anche senza iPhone se l'orologio è su Wi-Fi o rete cellulare, riprende le chat recenti e chiede conferma sull'orologio prima di usare le app collegate.",
-      "note": "Gratis su tutti i piani, serve watchOS 26 o successivo. Per far leggere il calendario vanno selezionati tutti i calendari nelle impostazioni dell'app su iPhone.",
-      "source": "TAAFT · The Rundown AI",
-      "url": "https://support.claude.com/en/articles/18637277"
-    },
-    {
-      "k": "Social",
-      "title": "Mastodon 5.0",
-      "summary": "Nuova versione del social network decentralizzato, senza algoritmi né pubblicità. Le vecchie liste diventano «feed personalizzati», da creare e cambiare dalla barra laterale. Cambiano anche il carattere, le icone e l'editor dei post, che si può ridurre a icona mentre si scorre.",
-      "note": "Gratuito. Le novità erano state annunciate ad agosto e ogni istanza si aggiorna con i suoi tempi.",
-      "source": "The Update",
-      "url": "https://blog.joinmastodon.org/2026/08/5.0-laying-the-foundation/"
-    },
-    {
-      "k": "Modelli AI",
-      "title": "SubQ Savant",
-      "summary": "Modello di Subquadratic, startup di Miami, per chi sviluppa: legge fino a 4 milioni di token, cioè un intero repository di codice con la cronologia dell'agente, a 0,10 dollari per milione di token in ingresso. Si può usare dentro Claude Code e OpenCode.",
-      "note": "Prezzi e prestazioni sono dichiarati dall'azienda; altre fonti parlano di accesso su richiesta e di finestre di contesto diverse.",
+      "k": "Sviluppo",
+      "title": "agento11y",
+      "summary": "Strumento a riga di comando di Grafana, a codice aperto, che registra cosa fanno gli agenti di programmazione come Claude Code e Codex: chiamate agli strumenti, token e spesa stimata, salvati in file locali. Ha controlli opzionali sulle azioni rischiose.",
+      "note": "I controlli («guards») sono spenti di default e non ho trovato i dettagli su cosa verificano. Il link è la guida di Grafana. Verificato solo tramite ricerca web.",
       "source": "The Code",
-      "url": "https://subq.ai/blog"
+      "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/instrument-coding-agents/"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "Switch",
+      "summary": "Porta più agenti AI nella stessa chat di Slack, Teams o Discord come partecipanti con un nome: ognuno riprende da dove si è fermato l'altro e si può cambiare modello senza ricominciare. Si può installare sul proprio server.",
+      "note": "Di SandboxAQ. Si presenta come open source, ma la licenza (Apache 2.0 con Commons Clause) non rientra nella definizione ufficiale. Il link è un articolo, non la pagina del prodotto. Verificato solo tramite ricerca web.",
+      "source": "What's Up in AI · There's An AI For That",
+      "url": "https://sdtimes.com/agentic-ai/sandboxaq-open-sources-switch-bring-any-ai-agent-into-any-team-chat/"
+    },
+    {
+      "k": "Spese",
+      "title": "PennyWise AI",
+      "summary": "App Android che legge gli sms della banca e li trasforma in una cronologia di spese consultabile, senza account. Il calcolo avviene sul telefono; un assistente AI sul dispositivo è facoltativo. Il codice è aperto.",
+      "note": "Gratuita. La lettura base usa regole fisse, l'AI serve solo per la chat; per segnalare errori il testo dell'sms va a un servizio web. Non ho verificato se riconosce gli sms delle banche italiane. Verificato solo tramite ricerca web.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/sarim2000/pennywiseai-tracker"
+    },
+    {
+      "k": "Libri",
+      "title": "Readwise Books",
+      "summary": "App in beta degli autori di Readwise per comprare, leggere e tenere traccia dei libri: una via di mezzo fra Kindle e Goodreads, con statistiche di lettura dettagliate, import da Kindle e Goodreads e caricamento di EPUB senza protezione.",
+      "note": "In beta e su invito, salvo per chi è già abbonato a Readwise. Finora solo HarperCollins ha aderito per i libri in vendita. Prezzi non indicati. Il link è il sito di Readwise; il lancio è raccontato da TechCrunch. Verificato solo tramite ricerca web.",
+      "source": "The Hustle",
+      "url": "https://readwise.io/"
+    },
+    {
+      "k": "Modello AI",
+      "title": "VisionPsy2",
+      "summary": "Modello di Tether con pesi aperti che risponde a domande sulle foto direttamente sul telefono, anche senza connessione, con circa 1,2 GB di memoria. Può servire ai team che vogliono aggiungere funzioni sulle immagini senza mandare i dati nel cloud.",
+      "note": "Prestazioni dichiarate da Tether (batte rivali fino a 5,3 volte più grandi in 26 prove). Il link è la pagina della versione precedente, VisionPsy-Nano (licenza Apache 2.0): non ho trovato quella di VisionPsy2. Verificato solo tramite ricerca web.",
+      "source": "The Code",
+      "url": "https://huggingface.co/blog/qvac/visionpsy"
+    },
+    {
+      "k": "Musica",
+      "title": "Music Assistant",
+      "summary": "Programma open source per Home Assistant che gestisce in un unico posto la musica e gli altoparlanti di casa, anche Sonos e AirPlay, al posto delle app dei singoli produttori.",
+      "note": "XDA racconta di chi ha sostituito l'app Sonos. Dai forum risulta che i gruppi misti Sonos e AirPlay possono non essere sincronizzati. Il link è l'annuncio della versione 2.0. Verificato solo tramite ricerca web.",
+      "source": "XDA",
+      "url": "https://home-assistant.io/blog/2024/05/09/music-assistant-2"
+    },
+    {
+      "k": "Salute",
+      "title": "Spinachi AI",
+      "summary": "Servizio su WhatsApp: inoltri i referti delle analisi in PDF o foto e li ordina per persona o famiglia, mostra come cambiano i valori nel tempo e ricorda quando rifare gli esami. Non fa diagnosi.",
+      "note": "Gratuito per ora, senza app. I dati stanno in India e i messaggi passano da Meta; i promemoria sono stimati e conviene controllare i valori letti sul referto originale. Il link è la scheda su Product Hunt. Verificato solo tramite ricerca web.",
+      "source": "Horizon AI",
+      "url": "https://www.producthunt.com/products/spinachi-ai"
+    },
+    {
+      "k": "Codice sicuro",
+      "title": "Codacy Guardrails",
+      "summary": "Estensione per VS Code, Cursor e Windsurf che controlla il codice scritto dagli agenti AI con analizzatori open source e oltre 2.000 regole, e corregge i problemi prima che tu veda il risultato.",
+      "note": "Gratuita per i singoli sviluppatori secondo un post della comunità; la gestione centrale delle regole richiede un piano a pagamento. Funzioni dichiarate dall'azienda, non provate. Verificato solo tramite ricerca web.",
+      "source": "There's An AI For That",
+      "url": "https://www.codacy.com/guardrails"
+    },
+    {
+      "k": "Cinema",
+      "title": "RunPee",
+      "summary": "App che indica i momenti di un film in cui ci si può assentare per andare in bagno senza perdere scene importanti, con un breve riassunto di ciò che si è saltato e un timer che vibra al momento giusto.",
+      "note": "Esiste dal 2008. È gratuita e vive di donazioni, ma secondo un articolo gli orari dei film appena usciti possono essere a pagamento: da controllare nell'app. Verificato solo tramite ricerca web.",
+      "source": "The Hustle",
+      "url": "https://runpee.com/"
     }
   ],
   "extra": [
     {
-      "tag": "Tendenze",
-      "k": "Popolazione Usa",
-      "title": "Gli Usa potrebbero perdere abitanti nel 2026, per la prima volta dal 1790",
-      "summary": "Secondo uno studio di Brookings Institution e American Enterprise Institute, nel 2026 gli Stati Uniti potrebbero avere più persone in uscita che in entrata: il saldo migratorio stimato è di circa -615.000, mentre le nascite superano i decessi di circa 500.000. Nel caso centrale la popolazione scenderebbe di circa 115.000 persone. Il calo viene attribuito soprattutto ai minori arrivi, dopo le restrizioni sull'immigrazione. Il Censimento collocava il primo calo nel 2081.",
-      "note": "Sono stime con ampi margini di incertezza: con ancora meno immigrazione il calo salirebbe a circa 700.000 persone l'anno nel 2027 e nel 2028.",
-      "source": "The Update · The DONUT",
-      "url": "https://www.axios.com/2026/12/01/trump-immigration-population-brookings"
-    },
-    {
-      "tag": "Tendenze",
-      "k": "Acquisti online",
-      "title": "Cyber Week record negli Usa: 48,6 miliardi di dollari spesi online in cinque giorni",
-      "summary": "Secondo Adobe Analytics, fra il Giorno del Ringraziamento e il Cyber Monday gli americani hanno speso online 48,6 miliardi di dollari, quasi il 10% in più dell'anno scorso e sopra le previsioni di Adobe. Il Black Friday ha toccato 13,1 miliardi (+11,1%) e il Cyber Monday 15,6 miliardi (+9,5%), la prima volta che un singolo giorno supera i 15 miliardi. Tra i prodotti più richiesti c'è l'elettronica, e crescono gli acquisti fatti con l'aiuto dell'AI.",
-      "note": "Dati di Adobe sulle sole vendite online negli Usa: non riguardano l'Europa né i negozi fisici.",
-      "source": "The DONUT",
-      "url": "https://aa.com.tr/en/economy/us-cyber-monday-online-spending-hits-record-156b/4144524"
-    },
-    {
-      "tag": "Tendenze",
-      "k": "Videogiochi",
-      "title": "GTA VI incassa 3,79 miliardi in un giorno: è il nuovo «grande romanzo americano»?",
-      "summary": "Un saggio ripreso da The Substack Post sostiene che Grand Theft Auto VI sia il nuovo «grande romanzo americano», un'opera che racconta l'anima del Paese. Il paragone parte dai numeri: secondo Rockstar, nel primo giorno il gioco ha venduto per 3,79 miliardi di dollari al dettaglio, il lancio più ricco della storia dell'intrattenimento, con 32,5 milioni di copie vendute già prima dell'uscita. Per l'autore, videogiochi e romanzi si stanno avvicinando.",
-      "note": "Il dato di 3,79 miliardi è di Rockstar e riguarda le vendite al dettaglio, non gli incassi dell'azienda; stime esterne sono più basse. Il giudizio letterario è l'opinione del saggio.",
-      "source": "The Substack Post",
-      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/20/sales-of-grand-theft-auto-vi-skyrocket-as-the-series-makes-its-return-after-13-year-absence"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Stelle Michelin",
-      "title": "Le stelle Michelin nacquero da una guida regalata per far consumare più pneumatici",
-      "summary": "La guida Michelin fu inventata nel 1900 dai fratelli André ed Édouard Michelin, fabbricanti di pneumatici, per spingere gli automobilisti a viaggiare di più e a consumare più gomme. Ne stamparono 35.000 copie gratuite con ristoranti, alberghi e distributori di benzina. Secondo la newsletter, André iniziò a farla pagare quando trovò una pila di guide usata per sorreggere un banco da lavoro in un'officina. Le stelle arrivarono nel 1926 e quest'anno compiono cento anni.",
-      "note": "L'aneddoto del banco da lavoro è della newsletter; il sito Michelin dice che la guida diventò a pagamento nel 1922 e che nel 1926 i primi ispettori assegnarono una stella a 46 ristoranti.",
-      "source": "Mindstream",
-      "url": "https://guide.michelin.com/kr/en/article/features/history-michelin-guide"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Pubblicità sui muri",
-      "title": "Una diciassettenne vende pubblicità sulle pareti di casa e incassa migliaia di dollari",
-      "summary": "Shayla Wolfe, studentessa dell'ultimo anno di liceo in Florida, ha trasformato le pareti di casa in una piccola Times Square, mettendo online spazi pubblicitari. Secondo The Hustle ha offerto riquadri da 8x10 pollici a 25 dollari e in poche settimane ha incassato circa 18.000 dollari da inserzionisti come i New York Mets, Lyft e GoFundMe; userà i soldi per l'università. Marketing Brew parla di cinque pareti in vendita.",
-      "note": "Le fonti non coincidono sui prezzi: Marketing Brew indica spazi da 500 dollari (i Mets) e posti speciali fino a 2.000, e non cita Lyft.",
-      "source": "The Hustle",
-      "url": "https://www.marketingbrew.com/stories/creators-selling-ad-space-strategy"
+      "tag": "Attualità",
+      "k": "Sciopero generale",
+      "title": "Sciopero generale di 24 ore venerdì 4 dicembre: stop a treni, aerei, scuola e sanità",
+      "summary": "Venerdì 4 dicembre un'agitazione generale di 24 ore ha coinvolto tutti i settori pubblici e privati. I treni si sono fermati dalle 21 di giovedì alle 21 di venerdì, il trasporto aereo dalla mezzanotte, e hanno scioperato anche scuola e sanità. Lo hanno proclamato sigle del sindacalismo di base come CUB, SGB e SI Cobas, con richieste su carovita, salari, pensioni e precarietà; cortei a Milano e a Firenze.",
+      "note": "Le fonti non concordano su tutte le fasce di garanzia. Non ho trovato dati sull'adesione.",
+      "source": "Sky TG24 Insider",
+      "url": "https://quifinanza.it/info-utili/scioperi/sciopero-generale-4-dicembre-2026/1025761/"
     },
     {
       "tag": "Attualità",
-      "k": "Carestia",
-      "title": "Fame: l'Onu avverte del rischio di carestia in Sudan, Sud Sudan e Somalia",
-      "summary": "Le agenzie Onu per l'alimentazione (Fao e Programma alimentare mondiale) segnalano un rischio di carestia crescente in Sudan, Sud Sudan e Somalia, tra i punti più critici insieme al nord della Nigeria e allo Yemen. Per il Sudan il pericolo riguarda 13 aree del Darfur settentrionale e del Kordofan meridionale fino a gennaio 2027. Secondo The Update, in Sudan più di 19 milioni di persone sono in grave insicurezza alimentare e circa 14 milioni hanno lasciato casa.",
-      "note": "L'allarme Fao-Wfp è del 27 novembre; i dati su sfollati e insicurezza alimentare e il buco di 2,8 miliardi di dollari nei fondi umanitari vengono dalla newsletter e non ho potuto verificarli.",
+      "k": "Salute",
+      "title": "Tumore del pancreas: il daraxonrasib ha il via libera Ue, l'Aifa lavora all'accesso",
+      "summary": "La Commissione europea ha autorizzato il 16 novembre il daraxonrasib, terapia mirata contro il tumore del pancreas metastatico che ritarda la progressione nei pazienti già trattati con chemioterapia. In Italia l'Aifa ha inviato all'azienda una proposta formale per l'accesso precoce con la legge 648, che farebbe rimborsare il farmaco dal servizio sanitario; il Lazio lo offre già gratis in alcuni centri. Il Messaggero Veneto racconta l'attesa dei pazienti in Friuli Venezia Giulia.",
+      "note": "Il Messaggero Veneto parla di via libera anche dell'Aifa, ma nella nota dell'Aifa del 26 novembre si attendeva ancora la risposta dell'azienda: non ho trovato una decisione definitiva né una data.",
+      "source": "Messaggero Veneto",
+      "url": "https://www.aifa.gov.it/-/farmaco-per-il-tumore-del-pancreas-aifa-gia-al-lavoro"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Russia",
+      "title": "Russia: Gazprom Neft limita la benzina a 60 litri dopo gli attacchi alle raffinerie",
+      "summary": "Gazprom Neft, braccio petrolifero del colosso statale del gas, ha limitato la vendita di benzina nelle sue stazioni in tutta la Russia: 60 litri per cliente alle pompe con servizio, 40 a quelle automatiche, mentre il diesel resta libero. Le restrizioni arrivano dopo i ripetuti attacchi di droni ucraini alle raffinerie: secondo The Update la resa degli impianti è scesa di quasi un quarto in un mese e il Paese importa carburante via mare.",
+      "note": "I limiti sono cambiati più volte nel corso dell'anno. I 40 litri per le pompe automatiche vengono dalle ricerche web, non dalla newsletter; le importazioni via mare non le ho verificate.",
       "source": "The Update",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/27/un-warns-famine-risks-rising-as-hunger-hotspots-increase"
+      "url": "https://meduza.io/en/news/2026/12/01/gazprom-neft-the-oil-arm-of-russia-s-state-gas-giant-caps-gasoline-sales-at-its-gas-stations-nationwide-amid-renewed-fuel-shortages"
     },
     {
       "tag": "Attualità",
-      "k": "Incidente in A4",
-      "title": "A4, quattro morti a Cessalto: l'auto ha tamponato un camion fermo in coda",
-      "summary": "Quattro persone sono morte giovedì 3 dicembre, poco dopo le 14.30, sull'autostrada A4 tra Cessalto e San Stino di Livenza, in direzione Trieste. Viaggiavano su un'auto che ha tamponato violentemente un autoarticolato fermo in coda, formatasi per due incidenti precedenti senza feriti. Quella stessa mattina, sulla Transpolesana a Legnago, un maxi tamponamento ha coinvolto cinquanta mezzi e lasciato dodici feriti.",
-      "note": "La newsletter non indica ancora le cause né chi fossero le vittime. Non ho trovato altre fonti: il dato è del Messaggero Veneto.",
-      "source": "Messaggero Veneto",
+      "k": "Nuoto",
+      "title": "Mondiali in vasca corta: Sara Curtis oro nei 50 dorso, Quadarella argento nei 1.500",
+      "summary": "Ai Mondiali in vasca corta Sara Curtis ha vinto l'oro nei 50 dorso, battendo al tocco la primatista mondiale Claire Curzan con 25,05 secondi, a due centesimi dal record. Simona Quadarella ha conquistato l'argento nei 1.500 stile libero. Sempre venerdì Lisa Vittozzi ha vinto la sprint di biathlon a Hochfilzen ed è terza nella classifica generale di Coppa del mondo.",
+      "note": "Dati dalla newsletter di Sky Sport Insider: le ricerche non hanno ancora mostrato un secondo riscontro sui risultati di Pechino.",
+      "source": "Sky Sport Insider",
       "url": null
     },
     {
       "tag": "Attualità",
-      "k": "Scuole in Friuli",
-      "title": "Eduscopio 2026: online le classifiche delle superiori, con le migliori del Friuli",
-      "summary": "È online Eduscopio 2026, la piattaforma della Fondazione Agnelli che confronta le scuole superiori in base ai risultati dei diplomati: analizza circa 1,36 milioni di diplomati italiani degli anni scolastici dal 2020/21 al 2022/23. Il Messaggero Veneto pubblica la classifica del Friuli: tra le scuole citate ci sono lo Stellini di Udine, il Magrini-Marchetti di Gemona, il Solari di Tolmezzo, il Malignani di Cervignano, il Pujati, il Della Valentina e il Tagliamento di Spilimbergo.",
-      "note": "Eduscopio serve a confrontare scuole dello stesso tipo nella stessa zona, non a fare una classifica nazionale. Non ho trovato la pagina dell'edizione 2026: i dati sono quelli del Messaggero Veneto.",
-      "source": "Messaggero Veneto",
-      "url": null
+      "k": "Voragini",
+      "title": "Voragini in città: oltre 6.600 casi censiti dall'Ispra, concentrati a Roma e a Napoli",
+      "summary": "Il nuovo censimento dell'Ispra sulle voragini causate dall'uomo (sinkhole antropogenici) nei capoluoghi di provincia italiani conta oltre 6.600 eventi dal dopoguerra a oggi. Secondo Sky TG24 più della metà si concentra nei capoluoghi di Lazio e Campania, con Roma e Napoli le città più colpite. L'Ispra segnala che la maggior parte dei crolli viene registrata durante piogge intense.",
+      "note": "Non ho trovato i numeri 2026 per Roma e Napoli: la quota «più della metà» è di Sky TG24. Il totale è di 6.629 eventi nel rapporto Ispra 438/2026.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.isprambiente.gov.it/it/news/voragini"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Cinema",
+      "title": "Netflix multata a Firenze per una battuta sul David di Michelangelo in «6 Underground»",
+      "summary": "La corte d'appello di Firenze ha condannato Netflix e le società di produzione Eagle Pictures e Panorama Films a pagare insieme 420.000 euro al ministero della Cultura per le battute sui genitali del David nel film «6 Underground»: 320.000 per l'uso dell'immagine della statua e 100.000 per il danno non patrimoniale. Per i giudici le battute non rientrano nella satira. Basta togliere le scene con il David, il film non va bloccato.",
+      "note": "Netflix ha già annunciato un ulteriore ricorso. The Hustle parla di circa 455.000 dollari: l'importo è in euro. In primo grado la cifra era di circa 1,2 milioni.",
+      "source": "The Hustle",
+      "url": "https://it.euronews.com/2026/12/01/netflix-multata-a-firenze-per-battuta-sul-pene-del-david-di-michelangelo-oltre-400mila-eur"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Spazio",
+      "title": "La sonda Europa Clipper passa vicino alla Terra per prendere velocità verso Giove",
+      "summary": "Il 3 dicembre la sonda Nasa Europa Clipper ha sorvolato la Terra, secondo The DONUT, a circa 3.200 chilometri di quota per una «fionda gravitazionale»: l'incontro cambia la traiettoria, la accelera e fa risparmiare propellente nel viaggio verso la luna Europa di Giove. Il passaggio serve anche da prova: con tutti gli 11 strumenti scientifici accesi, la sonda tara il magnetometro nel campo magnetico terrestre. L'arrivo in orbita attorno a Giove è previsto l'11 aprile 2030.",
+      "note": "Le fonti trovate sono precedenti al sorvolo e lo descrivono come programmato per il 3 dicembre; non ho trovato resoconti a cose fatte. Il link è la scheda su Wikipedia.",
+      "source": "The DONUT",
+      "url": "https://en.wikipedia.org/wiki/Europa_Clipper"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Snack proteici",
+      "title": "Hershey compra Built, produttore di barrette proteiche, per 2,8 miliardi di dollari",
+      "summary": "Hershey ha firmato l'accordo per acquisire Built Brands, produttore di barrette e bocconcini proteici, per 2,8 miliardi di dollari in contanti e pagamenti condizionati. L'obiettivo dichiarato è diventare un leader delle barrette proteiche negli Stati Uniti, accanto ai marchi ONE e Fulfil che già possiede. È un segnale della corsa dei grandi gruppi alimentari verso i prodotti ricchi di proteine.",
+      "note": "La lettura come tendenza del settore è nostra: il comunicato parla di leadership nella categoria. Non ho letto l'importo della parte condizionata né i tempi di chiusura.",
+      "source": "The DONUT",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Acquisti e AI",
+      "title": "Black Friday: i clienti da chatbot comprano di più, gli agenti AI solo l'1,3% degli ordini",
+      "summary": "Secondo Adobe il Black Friday 2026 ha portato negli Usa 13,1 miliardi di dollari di acquisti online (+11,1%). I visitatori arrivati da chatbot e browser AI hanno comprato il 68% più spesso di chi veniva da social e ricerche a pagamento, con il 126% di ricavi in più per visita. Gli agenti che completano da soli l'acquisto restano marginali: circa l'1,3% degli ordini nella rete Forter. Il traffico da AI verso i negozi è raddoppiato.",
+      "note": "Adobe, Shopify, Forter e Salesforce contano cose diverse, quindi i dati non sono sommabili. 13,1 miliardi, +11,1% e 68% risultano anche da altre testate; 126% e 1,3% solo dalla newsletter. Il link è l'aggiornamento Adobe su Cyber Monday (traffico da AI +91%).",
+      "source": "AI for Ecommerce and Amazon Sellers",
+      "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
     }
   ]
 }
