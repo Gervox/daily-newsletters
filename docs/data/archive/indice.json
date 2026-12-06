@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-06",
+      "edition": "mattina",
+      "titles": [
+        "Casa Bianca: le big tech dell'AI devono scegliere un revisore esterno entro il 31 dicembre",
+        "Instagram: i contenuti AI realistici senza etichetta non saranno più consigliati",
+        "OpenAI: reclamo all'Onu per le emissioni dei data center, firmato ClientEarth e Leitmotiv"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "edition": "mattina",
       "titles": [
