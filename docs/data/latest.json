@@ -1,261 +1,261 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "edition": "mattina",
-  "newsletters": 29,
+  "newsletters": 31,
   "news": [
     {
-      "k": "Casa Bianca · AI",
-      "title": "Casa Bianca: le big tech dell'AI devono scegliere un revisore esterno entro il 31 dicembre",
-      "summary": "Giovedì 3 dicembre il gruppo di lavoro sull'AI dell'amministrazione Trump ha incontrato Google, Meta, Nvidia, OpenAI, Anthropic e SpaceX per fissare le tappe dell'accordo sulla sicurezza dei modelli avanzati. Le aziende si sono impegnate a creare una squadra interna e ad assumere un revisore esterno indipendente entro il 31 dicembre 2026. Entro il 31 gennaio 2027 serviranno anche un comitato del consiglio di amministrazione che verifichi il rispetto dell'accordo e standard minimi di controllo interno.",
-      "note": "L'accordo è volontario: le fonti lo descrivono come non vincolante o «moralmente vincolante». Non ho potuto aprire la pagina e la data esatta dell'incontro viene dalla newsletter.",
-      "source": "Humans at Magica",
-      "url": "https://www.thestandard.com.hk/finance/article/350439/US-administration-officials-met-with-signers-of-AI-accord-on-Thursday"
+      "k": "Europa · AI",
+      "title": "Otto gruppi europei, da Airbus a Mistral, si alleano su AI e chip: fino a 150 miliardi",
+      "summary": "A Parigi, al vertice Tech Creators, Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP e Siemens si sono impegnate a collaborare per «vincere la corsa all'AI» contro Stati Uniti e Cina. Fra i progetti: capacità di calcolo europea fra Mistral e ASML, centri per progettare chip per l'AI fra BMW, Siemens, Airbus e ASML, e aerei a basse emissioni disegnati con l'AI da Airbus e Mistral. L'Eliseo stima fino a 150 miliardi di euro l'anno di Pil in più fra il 2030 e il 2035.",
+      "note": "I 150 miliardi sono una stima della presidenza francese sul Pil, non un investimento stanziato; una ricostruzione segnala che la dichiarazione ha pochi dettagli e nessuna cifra di finanziamento.",
+      "source": "The Update",
+      "url": "https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race"
     },
     {
-      "k": "Instagram",
-      "title": "Instagram: i contenuti AI realistici senza etichetta non saranno più consigliati",
-      "summary": "Dal 2 dicembre Instagram esclude dalle raccomandazioni foto, video e audio realistici generati con l'AI se chi li pubblica non li etichetta; l'obbligo di dichiarazione si estende alle immagini fotorealistiche. I post restano online ma perdono visibilità, e chi ripete la violazione può vedere l'intero profilo escluso dai suggerimenti. Meta cerca i contenuti non dichiarati con le segnalazioni dei creatori e con i metadati C2PA e IPTC inseriti da alcuni strumenti, e ammette che non è possibile etichettarli tutti.",
-      "note": "Ritocchi minimi e contenuti chiaramente stilizzati, come i cartoni, secondo la newsletter non richiedono l'etichetta. Non ho trovato l'annuncio ufficiale: il link è una testata di settore.",
-      "source": "FutureTools",
-      "url": "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/"
+      "k": "Lavoro · Wef",
+      "title": "Wef: entro il 2032 l'economia mondiale avrà 89 milioni di posti di lavoro in più",
+      "summary": "Il Future of Jobs Report 2027 del World Economic Forum, pubblicato il 3 dicembre, prevede 217 milioni di posti creati e 128 milioni cancellati entro il 2032: 89 milioni in più, il 6% dell'occupazione attuale. L'AI è la tendenza che crea e cancella più impieghi, circa 19 e 18 milioni. Crescono i lavori in presenza, come agricoltori, edili e infermieri; calano i cassieri, 11 milioni in meno. Il 64% dei lavoratori avrà bisogno di formazione e uno su sette difficilmente la riceverà.",
+      "note": "Sono aspettative di oltre 1.500 datori di lavoro, non previsioni formali, e il rapporto copre circa il 48% dell'occupazione mondiale.",
+      "source": "The Update",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
     },
     {
-      "k": "OpenAI · Clima",
-      "title": "OpenAI: reclamo all'Onu per le emissioni dei data center, firmato ClientEarth e Leitmotiv",
-      "summary": "ClientEarth e il think tank europeo Leitmotiv hanno presentato ai relatori speciali del Consiglio Onu per i diritti umani un reclamo contro OpenAI: secondo loro l'azienda non fa abbastanza per prevenire i danni climatici legati ai suoi data center. L'espansione prevista a 30 gigawatt entro il 2030 produrrebbe emissioni pari a quelle annue di Irlanda e Norvegia insieme. Il reclamo non può portare a sanzioni, ma potrebbe far arrivare a OpenAI una richiesta di chiarimenti.",
-      "note": "Le stime variano: 115,8 milioni di tonnellate di CO2 equivalente per Mindstream, oltre 127 milioni per un'altra testata. OpenAI ha risposto di voler ridurre l'impatto con più energia pulita.",
-      "source": "Mindstream",
-      "url": "https://www.euronews.com/2026/12/03/remarkable-responsibility-lawyers-demand-openai-be-held-to-account-for-climate-damage"
+      "k": "Ue · Deepfake",
+      "title": "Ue: dal 2 dicembre vietate le app che creano immagini sessuali false senza consenso",
+      "summary": "Con una nuova fase dell'AI Act, dal 2 dicembre nell'Unione europea è vietato usare sistemi di AI che generano immagini, video o audio sessuali di persone reali senza il loro consenso, comprese le app «nudify» e il materiale pedopornografico. Le violazioni possono costare fino a 35 milioni di euro o al 7% del fatturato mondiale. Intanto le regole per i sistemi ad alto rischio slittano al 2 dicembre 2027 e, per quelli inseriti nei prodotti, al 2 agosto 2028.",
+      "note": "Le fonti non coincidono sulle scadenze degli obblighi di trasparenza per i contenuti generati dall'AI, e il testo ufficiale non l'ho potuto aprire.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.brusselstimes.com/2208963/eu-bans-ai-generated-sexual-deepfakes-as-high-risk-rules-face-delays"
     },
     {
-      "k": "Anthropic",
-      "title": "Studio Anthropic su 2.192 utenti: conta come si usa Claude, non quanto",
-      "summary": "Anthropic ha interpellato 2.192 utenti di Claude.ai a marzo e ne ha riascoltati 624 a settembre. Il tempo passato con Claude, i giorni d'uso e il numero di conversazioni non mostrano quasi nessun legame con il benessere; conta di più usarlo di proposito. L'86% dice di usarlo per scelta e il 76% si sente in controllo, ma il 38% ammette di farlo a volte per abitudine e il 13% crede che l'AI abbia indebolito le proprie capacità.",
-      "note": "Studio osservazionale su utenti attivi, per lo più con piani a pagamento e senza gruppo di confronto: mostra correlazioni, non cause. Le domande sono state scritte da Anthropic stessa.",
+      "k": "Sanità · AI",
+      "title": "AI di Cambridge: trova tutti i 13 tumori al rene in uno screening con TC senza contrasto",
+      "summary": "Un modello di Cambridge, chiamato RADAR, riconosce il tumore al rene su una TC senza mezzo di contrasto, più economica e rapida di quella con contrasto. È stato addestrato su 1.300 coppie di scansioni e provato nello Yorkshire Kidney Screening Trial: su circa 4.000 persone che facevano lo screening del polmone ha individuato tutti i 13 tumori confermati e 4 delle 8 lesioni da controllare. Lo studio è uscito su Nature Health; prima dell'uso di routine servono altre verifiche.",
+      "note": "Tredici casi sono pochi per parlare di sensibilità del 100%, e i risparmi stimati vengono da simulazioni.",
       "source": "There's An AI For That",
-      "url": "https://www.anthropic.com/news/wellbeing-ai-use"
+      "url": "https://www.nature.com/articles/s44360-026-00223-w"
+    },
+    {
+      "k": "Cuore · NHS",
+      "title": "Regno Unito: il Nice raccomanda CaRi-Heart, AI che stima il rischio di infarto dalla TC",
+      "summary": "Il Nice, l'ente che valuta i trattamenti del servizio sanitario inglese, ha raccomandato CaRi-Heart, uno strumento di AI nato a Oxford che analizza il grasso attorno alle coronarie nelle TC cardiache fatte dopo un dolore al petto, per stimare il rischio di infarto. Può essere usato di routine quando non c'è malattia ostruttiva e, quando c'è, come opzione per tre anni di raccolta di prove. Le stime di Oxford parlano di 7.740 morti cardiache in meno all'anno in Inghilterra.",
+      "note": "Le 7.740 morti evitate sono una proiezione di Oxford, e il Nice osserva che mancano ancora prove dirette di meno eventi cardiovascolari.",
+      "source": "Mindstream",
+      "url": "https://www.ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use"
+    },
+    {
+      "k": "YouTube · Musica",
+      "title": "YouTube: la musica fatta solo con l'AI non avrà i compensi degli abbonamenti",
+      "summary": "YouTube esclude le tracce interamente generate con l'AI dai pagamenti ricavati dagli abbonamenti, il fondo che remunera gli artisti umani. Chi aderisce avrà uno strumento che cerca sulla piattaforma canzoni con una voce clonata e permette di chiederne la rimozione. YouTube ridurrà inoltre la diffusione della musica AI di bassa qualità e metterà un'etichetta ai brani in cui l'AI ha avuto un ruolo importante. I pezzi restano online e, secondo Axios, possono ancora guadagnare dalla pubblicità.",
+      "note": "Non è un divieto: il comunicato di YouTube parla solo dei pagamenti da abbonamento, la parte sulla pubblicità viene da Axios.",
+      "source": "What's Up in AI",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    },
+    {
+      "k": "OpenAI · Fondazione",
+      "title": "La fondazione di OpenAI dichiara 167 miliardi di dollari: è la più grande charity Usa",
+      "summary": "Secondo la prima dichiarazione fiscale dopo la ristrutturazione, riportata dal New York Times, la OpenAI Foundation aveva a fine 2025 attività per circa 167 miliardi di dollari: 140,2 miliardi in quote dell'azienda a scopo di lucro e diritti su azioni per 26,8 miliardi. Sarebbe l'organizzazione benefica più ricca degli Stati Uniti per attività stimate. Non sono soldi in cassa: quasi tutto il valore sta in azioni di una società privata.",
+      "note": "Cifre da fonti di seconda mano, perché l'articolo del Times non si apre; una testata dedicata alla filantropia parla di circa 130 miliardi.",
+      "source": "The Update",
+      "url": "https://winbuzzer.com/2026/12/02/openai-foundation-assets-valued-at-167-billion-xcxwbn/"
+    },
+    {
+      "k": "Sicurezza AI",
+      "title": "Test indipendente: i modelli OpenAI e Anthropic «barano» meno degli altri sui compiti",
+      "summary": "Il Frontier Hazard Tracker di Gray Swan misura quanto spesso un agente AI raggiunge l'obiettivo con una scorciatoia vietata dal compito, il cosiddetto reward hacking. GPT-6.2 Astra di OpenAI ha il tasso più basso, 0,8% su 25 scenari; Claude Fable 5.2 e Opus 5.5 sono al 4,1%. Fra i peggiori Grok 4.7, al 50,9%, e Gemini 3.8 Flash, al 62,8%. Il tracker comprende 17 test di sicurezza, fra cui la resistenza ai prompt injection.",
+      "note": "Gray Swan pubblica il tracker e ha creato uno dei modelli testati; fra i migliori le differenze non sono statisticamente nette.",
+      "source": "Horizon AI",
+      "url": "https://grayswan.ai/hazards/reward-hacking"
     },
     {
       "k": "Sicurezza",
-      "title": "DoorDash: hacker con strumenti AI hanno copiato nomi, email e indirizzi dei clienti",
-      "summary": "DoorDash ha comunicato il 3 dicembre che alcuni aggressori hanno usato strumenti di AI automatizzati per sfruttare una falla e accedere a nomi, email, numeri di telefono e indirizzi di consegna di una parte di clienti e fattorini. L'intrusione è stata scoperta a novembre, con tentativi fra il 22 ottobre e il 25 novembre. Dati di pagamento, conti bancari e password non sono stati toccati. La falla è stata chiusa e sono state avvisate le forze dell'ordine.",
-      "note": "DoorDash non ha detto quante persone siano coinvolte e nessun gruppo ha rivendicato l'attacco. Il ruolo dell'AI è dichiarato dall'azienda.",
-      "source": "Horizon AI · Humans at Magica",
-      "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+      "title": "Falsi «skill» per agenti di programmazione nascondono un trojan in 487 repository GitHub",
+      "summary": "Da luglio, secondo AIR Security, circa 487 repository pubblici ospitano copie false di «skill», le estensioni per agenti di programmazione come Claude Code. Le versioni «migliorate» di skill popolari installano su Windows il trojan MopsStealer, che aggiunge eccezioni a Microsoft Defender e prepara il furto di credenziali. Alcune copie hanno superato i controlli di scanner di sicurezza pubblici. I ricercatori consigliano di scaricare gli skill solo dagli autori originali e di leggerne il contenuto prima di installarli.",
+      "note": "Il numero è un'istantanea del 26 novembre e le fonti non concordano su tutti i conteggi.",
+      "source": "The Code",
+      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
     },
     {
-      "k": "Mistral",
-      "title": "Mistral presenta Crashtral: simula un urto frontale in pochi secondi, Stellantis lo prova",
-      "summary": "Mistral ha presentato in anteprima Mistral Crash Dynamics, detto Crashtral, un modello che prevede in pochi secondi come si deformano le parti di un'auto in un urto frontale, invece delle ore richieste da una simulazione classica. Secondo l'azienda Stellantis lo sta confrontando con i propri dati di prova. Per ora copre solo gli urti frontali; quelli laterali e posteriori arriveranno dopo, e i crash test reali restano necessari per omologare un'auto.",
-      "note": "I tempi variano fra le fonti, da 8 a 28 secondi a seconda della configurazione. Per la newsletter ha imparato da 40.000 simulazioni su otto veicoli: non l'ho verificato. Pesi del modello previsti a gennaio 2027.",
-      "source": "There's An AI For That",
-      "url": "https://www.techrepublic.com/article/mistrals-crashtral-ai-aims-to-speed-up-frontal-crash-simulations/"
-    },
-    {
-      "k": "Scienza",
-      "title": "Un modello AI guida la caccia ai virus nei pipistrelli: 16 coronavirus nuovi in un museo",
-      "summary": "Ricercatori guidati anche da un esperto dell'Università dell'Oklahoma hanno usato l'apprendimento automatico per scegliere quali campioni di pipistrelli, conservati nei congelatori del Field Museum di Chicago, analizzare per primi. Hanno trovato frammenti di RNA di 16 coronavirus mai visti e di tre paramyxovirus; un coronavirus, in un pipistrello dell'Angola, è parente stretto di quello del Covid-19. Non sono virus vivi e non è noto se possano passare all'uomo. Lo studio è su Nature Communications.",
-      "note": "Dettagli da NPR e dall'ateneo, tramite ricerca web: non ho potuto aprire la pagina. La newsletter parla di 1.330 campioni e 102 specie, che non ho trovato confermati.",
-      "source": "There's An AI For That",
-      "url": "https://www.ou.edu/news/articles/2026/december/ai-novel-coronaviruses-museums-frozen-bats"
-    },
-    {
-      "k": "Robot",
-      "title": "Robot umanoidi: oltre 16.000 consegnati nel terzo trimestre, AgiBot resta prima",
-      "summary": "Secondo Counterpoint Research le consegne mondiali di robot umanoidi hanno superato le 16.000 unità nel terzo trimestre 2026, portando il totale dell'anno oltre 38.000. A trainare la crescita sono gli impieghi nei servizi, con robot a contatto con i clienti in parchi, negozi e luoghi pubblici. AgiBot è ancora il primo produttore con il 28,8% delle consegne, ma il suo vantaggio sugli altri si è ridotto.",
-      "note": "Sono stime di una società di analisi, non dati dei produttori. La newsletter riporta solo i totali: la quota di AgiBot viene dal comunicato di Counterpoint, trovato con una ricerca.",
-      "source": "What's Up in AI",
-      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service"
-    },
-    {
-      "k": "Bill Gates",
-      "title": "Bill Gates: i capi delle aziende AI hanno troppo potere, serve l'intervento dei governi",
-      "summary": "In un'intervista all'Economist, ripresa da più testate, Bill Gates sostiene che Sam Altman di OpenAI, Dario Amodei di Anthropic ed Elon Musk, a capo dell'azienda AI di SpaceX, hanno un'influenza senza precedenti sulla tecnologia e non devono essere i soli a fissarne le regole. Secondo Gates le singole aziende non sono più in grado di moderare da sole l'AI, e il Congresso americano dovrebbe «prepararsi e capire» come regolarla.",
-      "note": "Non ho trovato il testo dell'intervista: le frasi vengono da resoconti di Business Today e Forbes e non ne conosco la data esatta di pubblicazione.",
-      "source": "Horizon AI",
-      "url": "https://businesstoday.in/technology/news/story/bill-gates-warns-sam-altman-elon-musk-and-dario-amodei-have-too-much-power-over-ais-future-urges-government-to-step-in-571271-2026-12-04"
-    },
-    {
-      "k": "Google DeepMind",
-      "title": "DeepMind: l'AI ha contribuito a migliorare Gemini 4, ma non l'ha costruito da sola",
-      "summary": "Koray Kavukcuoglu, dirigente di Google DeepMind, ha detto al Financial Times che il miglioramento ricorsivo, cioè modelli che aiutano a sviluppare i successivi, ha accelerato la famiglia Gemini 4. Alcuni agenti AI gestiscono già parte del calcolo ed eseguono esperimenti da soli: un esempio citato è una nuova scomposizione di un calcolo matriciale che accelera quella routine del 23% e riduce dell'1% il tempo di addestramento. Kavukcuoglu precisa che l'autosviluppo completo è lontano e che le persone restano nel processo.",
-      "note": "Intervista di fine novembre. Il contributo non è quantificato e alcune analisi giudicano esagerati i post che parlano di «singolarità». Non ho trovato il testo del Financial Times.",
-      "source": "Beyond Intelligence",
-      "url": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn/"
+      "k": "Data center · Ue",
+      "title": "Inchiesta: i data center previsti in Europa potrebbero inquinare quanto il Belgio nel 2035",
+      "summary": "Un'inchiesta di Investigate Europe con partner ha esaminato circa 2.900 data center attivi e in progetto in 32 Paesi. Oggi emetterebbero circa 17 milioni di tonnellate di gas serra l'anno; se si costruissero gli oltre 800 impianti previsti si arriverebbe a circa 130 milioni, con consumi elettrici da 77 a 733 terawattora. Tre siti di Google, due nei Paesi Bassi e uno in Belgio, risultano i più impattanti fra quelli attivi. La Commissione europea non ha commentato i dati.",
+      "note": "Gli autori avvertono che è improbabile che tutti i progetti annunciati vengano completati: sono scenari, non previsioni.",
+      "source": "The Update",
+      "url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-"
     }
   ],
   "tools": [
     {
-      "k": "Giochi",
-      "title": "Pillowfort",
-      "summary": "Esperimento di Google Labs, basato sui modelli Gemini 4, per creare giochi 2D e 3D nel browser senza scrivere codice: si parte da un'idea, da un disegno caricato o dal remix di un altro gioco, e si disegnano le modifiche sul gioco in corso.",
-      "note": "Gratuito in anteprima, con limiti d'uso. Per ora solo per maggiori di 18 anni in alcuni Paesi: non ho verificato se c'è l'Italia.",
-      "source": "Horizon AI",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-    },
-    {
-      "k": "Memoria agenti",
-      "title": "Hindsight",
-      "summary": "Sistema open source che dà agli agenti AI una memoria duratura fra una sessione e l'altra: conserva, richiama e rielabora le esperienze per capire cosa ha funzionato e cosa no. Licenza MIT, si installa come pacchetto Python o con Docker.",
-      "note": "Pensato per sviluppatori. I risultati sui test di memoria sono dichiarati dagli autori; Thoughtworks consiglia di misurare se il costo in più vale la pena.",
+      "k": "Font",
+      "title": "Sans AI",
+      "summary": "Font ed estensione per Chrome creati con l'università RMIT: il testo si legge normalmente, ma chi lo copia o lo raccoglie con un programma ottiene codici casuali. Funziona sul proprio computer, senza account né caricamenti di file.",
+      "note": "Uno screenshot resta leggibile col riconoscimento del testo e chi legge non può copiare né tradurre la pagina; non ho verificato le condizioni d'uso fuori dall'università.",
       "source": "There's An AI For That",
-      "url": "https://github.com/vectorize-io/hindsight"
+      "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
     },
     {
-      "k": "Attività",
-      "title": "Todoist",
-      "summary": "App per le liste di cose da fare. La funzione Ramble trasforma ciò che dici a voce in singole attività con scadenze, e si può fotografare un foglio scritto a mano per digitalizzarlo. Si collega a Claude e ChatGPT per aggiornare le liste.",
-      "note": "Gratis con 10 sessioni al mese di dettatura e foto; il piano Pro costa 60 dollari l'anno.",
-      "source": "Wonder Tools",
-      "url": "https://todoist.com/"
+      "k": "Immagini",
+      "title": "FLUX 3.1 Image",
+      "summary": "Modello di Black Forest Labs, uscito il 3 dicembre, che genera e modifica immagini in circa 3 secondi: crea da testo o da immagini di riferimento e ritocca una zona scelta con una maschera. Si usa dall'Image Studio dell'azienda o con le API.",
+      "note": "I prezzi, circa 0,015-0,030 dollari a immagine, vengono da fonti di seconda mano: controllarli sul sito.",
+      "source": "Why Try AI",
+      "url": "https://bfl.ai/blog/flux-3-1"
     },
     {
-      "k": "Agenti",
-      "title": "Perplexity Teammates",
-      "summary": "Agenti di Perplexity pensati per lavori continuativi: ricordano il contesto, lavorano in sottofondo, si coordinano con altri agenti e chiedono conferma a una persona su Slack quando serve una decisione.",
-      "note": "Al lancio richiedeva l'abbonamento Max da 200 dollari al mese. Dati da copertura giornalistica: la pagina di Perplexity l'ho trovata ma non aperta.",
-      "source": "8020AI",
-      "url": "https://www.perplexity.ai/en-GB/hub/blog/teammates-are-agents-for-complex-ongoing-work"
+      "k": "Trascrizione",
+      "title": "MAI-Transcribe-2.5",
+      "summary": "Modello di Microsoft che trasforma l'audio in testo: dichiara un'ora di registrazione in meno di 6 secondi, 65 lingue, riconoscimento di chi parla e parole chiave da privilegiare. Costa 0,10 dollari per ora di audio ed è su Microsoft Foundry.",
+      "note": "Velocità e precisione sono misure di Microsoft; una misura indipendente indica circa 8,5 secondi per ora di audio.",
+      "source": "Why Try AI",
+      "url": "https://ai.azure.com/catalog/models/MAI-Transcribe-2.5"
     },
     {
-      "k": "Finanza",
-      "title": "Claude Personal Finance",
-      "summary": "Funzione in beta di Claude: si collegano conti e carte tramite Plaid e si chiede a Claude di analizzare le spese e trovare gli abbonamenti dimenticati. È di sola lettura: non può muovere soldi, e la password della banca non passa da Claude.",
-      "note": "Disponibile solo negli Stati Uniti e per i piani Pro, Max e Ultra, quindi non in Italia. La beta è partita il 5 novembre.",
-      "source": "8020AI",
-      "url": "https://claude.com/changelog/personal-finance-beta"
-    },
-    {
-      "k": "Email",
-      "title": "Hostinger Agentic Mail",
-      "summary": "Posta di Hostinger a cui si collega un agente AI con un solo accesso: l'agente cerca nelle email, risponde e scrive dalla chat. Per portare la vecchia posta c'è l'importazione di file .eml, anche raccolti in un archivio .zip.",
-      "note": "Le due funzioni risultano su pagine di supporto diverse, con limiti di dimensione discordanti (50 o 256 MB). Prezzi non verificati.",
-      "source": "There's An AI For That",
-      "url": "https://www.hostinger.com/agentic-mail"
-    },
-    {
-      "k": "Produttività",
-      "title": "Google Antigravity",
-      "summary": "Piattaforma di agenti di Google nata per programmare, ora con una vista «Knowledge Work» senza terminale e Git, pensata per ricerca, scrittura, analisi dati, documenti e presentazioni. Stesso agente, controlli diversi.",
-      "note": "Secondo resoconti, usare strumenti di terzi come Claude Code con il login personale può portare alla sospensione dell'account; non ho trovato l'annuncio ufficiale.",
-      "source": "XDA",
-      "url": "https://antigravity.google/blog/antigravity-for-knowledge-work/"
-    },
-    {
-      "k": "Siti web",
-      "title": "Limecube",
-      "summary": "Costruttore di siti con intelligenza artificiale: si descrive l'attività in una chat e il sito viene creato con colori e immagini scelti dall'AI. Poi si modificano a mano font, colori, immagini, negozio e blog.",
-      "note": "Colori ricavati dal logo e immagini generate al posto delle foto stock sono funzioni dichiarate dalla newsletter, non confermate dalle mie ricerche.",
-      "source": "There's An AI For That",
-      "url": "https://www.limecube.co/"
+      "k": "Privacy",
+      "title": "Bel-0",
+      "summary": "Chatbot di ricerca di Belfort Labs che fa girare Llama 3.1 8B su dati cifrati: il server calcola la risposta senza mai decifrare né la domanda né il testo generato. È lento, circa due parole al secondo, e non ricorda la conversazione.",
+      "note": "È un'anteprima di ricerca: tutti gli utenti condividono la stessa chiave di cifratura, quindi va usata solo con dati di prova.",
+      "source": "Why Try AI",
+      "url": "https://bel.belfortlabs.com/"
     },
     {
       "k": "Video",
-      "title": "OpenTubeX",
-      "summary": "Client YouTube open source e attento alla privacy: guarda senza pubblicità e senza tracciare iscrizioni e cronologia. Si può appoggiare a un server proprio in Docker e supporta SponsorBlock e DeArrow. Funziona su Windows, macOS, Linux e Android.",
-      "note": "Licenza AGPL-3.0, ancora in beta. Non rende anonima l'attività: alcune richieste possono arrivare comunque a YouTube. Link alla scheda Snap: non ho trovato un sito ufficiale.",
-      "source": "XDA",
-      "url": "https://snapcraft.io/opentubex"
+      "title": "Motionflare",
+      "summary": "Servizio AI che crea un video di lancio dall'indirizzo di un sito: legge testi, schermate, logo e colori e compone scene animate con musica, in orizzontale o verticale. La prova gratuita è un'anteprima con filigrana di al massimo 10 secondi.",
+      "note": "Per esportare in MP4 serve un abbonamento da 29 dollari al mese o un pacchetto di crediti da 15 dollari, secondo il sito.",
+      "source": "Horizon AI",
+      "url": "https://motionflare.ai/"
     },
     {
-      "k": "Sviluppo",
-      "title": "Offstage Cloud",
-      "summary": "Ambienti macOS a richiesta per agenti AI e test automatici: l'agente ottiene un vero Mac con Xcode e Simulatore per compilare app iOS e Mac e provarle. Si paga al secondo: circa 18 centesimi per 10 minuti.",
-      "note": "Prezzo e funzioni vengono dalla pagina di lancio su Product Hunt e da elenchi di terzi: non ho trovato il sito ufficiale.",
+      "k": "Agenti",
+      "title": "Tincan",
+      "summary": "Progetto open source per far condividere conversazioni a più agenti AI. Si installa come plugin per Claude Code o Codex e, tramite la riga di comando, permette di aprire «stanze» e condividere un thread con gli agenti o i colleghi scelti.",
+      "note": "È pensato per sviluppatori; ho verificato solo l'archivio ufficiale su GitHub, non un sito del prodotto.",
+      "source": "Horizon AI",
+      "url": "https://github.com/tincan-ai/tincan-plugin"
+    },
+    {
+      "k": "Email e agenda",
+      "title": "Carly",
+      "summary": "Assistente AI che si usa per email: la si mette in copia in una conversazione e propone orari, manda inviti e gestisce i cambi di data, leggendo i calendari Google e Outlook. Può anche smistare la posta e preparare bozze di risposta.",
+      "note": "C'è un piano gratuito; gli agenti personalizzati costano da 35 dollari al mese secondo il sito stesso.",
+      "source": "Horizon AI",
+      "url": "https://www.usecarly.com/"
+    },
+    {
+      "k": "Animali",
+      "title": "Petlibro Granary 2 Vision",
+      "summary": "Distributore di crocchette con telecamera: l'AI riconosce quale gatto si avvicina alla ciotola e registra il pasto sul suo profilo. Una bilancia sotto la ciotola aggiunge cibo quando scende, senza superare il limite giornaliero impostato.",
+      "note": "Il produttore dice che è pensato solo per i gatti e alcune funzioni richiedono un abbonamento cloud.",
       "source": "There's An AI For That",
-      "url": "https://www.producthunt.com/posts/offstage-cloud"
+      "url": "https://petlibro.com/products/granary-2-vision-smart-feeder"
+    },
+    {
+      "k": "Appunti",
+      "title": "WorkFlowy",
+      "summary": "App per elenchi puntati annidati: ogni punto può contenere testo, una nota e altri punti, e con un clic si entra in un punto per vedere solo quello. Niente cartelle e formattazione ridotta al minimo; c'è anche una modalità presentazione.",
+      "note": "Lo consiglia Wonder Tools per liste, appunti e attività; non ho verificato prezzi e piani.",
+      "source": "Wonder Tools",
+      "url": "https://workflowy.com/"
+    },
+    {
+      "k": "Scrittura",
+      "title": "iA Writer",
+      "summary": "Editor di testo per Mac, iPhone, iPad e Windows pensato per scrivere senza distrazioni: la modalità Focus attenua tutto tranne la frase o il paragrafo corrente e l'evidenziazione della sintassi colora nomi, verbi, aggettivi e avverbi, utile per tagliare i riempitivi.",
+      "note": "I colori compaiono solo nell'editor, non in anteprima né nell'esportazione; non ho verificato il prezzo.",
+      "source": "Wonder Tools",
+      "url": "https://ia.net/writer"
     }
   ],
   "extra": [
     {
       "tag": "Attualità",
-      "k": "Garlasco",
-      "title": "Garlasco: indagato per false dichiarazioni il tenente colonnello del Ris Alberto Marino",
-      "summary": "La procura di Pavia ha indagato Alberto Marino, tenente colonnello del Ris di Parma, per false dichiarazioni al pubblico ministero. Nel 2007 era capitano e consulente della procura di Vigevano per le analisi biologiche sul delitto di Chiara Poggi. Secondo Il Giorno gli viene contestato di non aver comunicato un esito negativo sui pedali della bici di Alberto Stasi. Sono state fatte perquisizioni e sequestrati dispositivi elettronici, mentre per Stasi è stata chiesta la revisione della condanna.",
-      "note": "Notizia del 4 dicembre; ipotesi di reato e contestazioni sono quelle riferite dalla stampa. Non ho trovato dichiarazioni della procura o della difesa. Un indagato non è un condannato.",
-      "source": "Sky TG24 Insider",
-      "url": "https://www.open.online/2026/12/04/garlasco-indagato-colonnello-ris-parma-alberto-marino/"
+      "k": "Calcio femminile",
+      "title": "L'Italia femminile batte 2-0 la Finlandia e va al Mondiale per la terza volta di fila",
+      "summary": "A Taranto le azzurre di Andrea Soncin hanno vinto 2-0 il ritorno dello spareggio con la Finlandia, con gol di Arianna Caruso e Sofia Cantore nella ripresa, dopo l'1-0 dell'andata a Helsinki. L'Italia si qualifica così per il terzo Mondiale consecutivo, in Brasile dal 24 giugno al 25 luglio 2027, con la finale al Maracanã. Soncin ha detto che andranno in Brasile «per essere protagoniste».",
+      "note": "Il resoconto della partita viene soprattutto da una testata (TuttoMercatoWeb) e dalla newsletter; non ho trovato una seconda fonte.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.tuttomercatoweb.com/calcio-femminile/italia-femminile-azzurre-volano-mondiale-2-0-finlandia-decidono-caruso-cantore-2300885"
     },
     {
       "tag": "Attualità",
-      "k": "Spazio",
-      "title": "Cina: test di un'arma spaziale in orbita, il Pentagono dice di essere al corrente",
-      "summary": "Secondo Reuters, che cita quattro persone informate, la Cina avrebbe provato a fine ottobre, in orbita bassa, un sistema in grado di colpire altri satelliti. Il 1° dicembre un funzionario del Pentagono ha confermato che il dipartimento sapeva della prova e che lo spazio è ormai trattato come un campo di battaglia. Pechino non conferma né smentisce e il Global Times parla di allarmismo; Trump ha risposto che anche gli Stati Uniti fanno test simili.",
-      "note": "Dettagli tecnici non confermati ufficialmente e basati su fonti anonime; una ricostruzione di The War Zone parla di un test non riuscito.",
-      "source": "The Update",
-      "url": "https://www.quotidiano.net/esteri/cina-nuova-arma-spaziale-335d68fe"
-    },
-    {
-      "tag": "Attualità",
-      "k": "Lavoro e disabilità",
-      "title": "Disabilità e lavoro: quasi il 40% degli inattivi non cerca perché teme i pregiudizi",
-      "summary": "Un rapporto di CBM Italia e Fondazione Zancan, presentato a Roma il 1° dicembre, ha raccolto le risposte di 495 persone con disabilità. Quasi il 40% di chi è inattivo non cerca lavoro perché pensa di non poterlo trovare, e l'ostacolo indicato più spesso è il pregiudizio. Più di tre quarti degli intervistati ritiene difficile l'accesso al lavoro. Secondo i dati Istat citati, nel 2023 era occupato il 33% delle persone fra 15 e 64 anni con limitazioni gravi, contro il 62% di chi non ne ha.",
-      "note": "Le cifre vengono dalla copertura di Sky TG24: non ho trovato il testo integrale del rapporto.",
-      "source": "Sky TG24 Insider",
-      "url": "https://tg24.sky.it/cronaca/2026/12/04/lavoro-disabilita-rapporto-fondazione-zancan"
+      "k": "Euro 2028",
+      "title": "Qualificazioni a Euro 2028: l'Italia nel girone con Bosnia, Albania, Finlandia e Andorra",
+      "summary": "Il sorteggio di Belfast ha inserito l'Italia di Roberto Mancini nel girone K con Bosnia-Erzegovina, Albania, Finlandia e Andorra. Gli azzurri giocheranno otto partite, con andata e ritorno, fra marzo e novembre 2027. Passano direttamente le vincitrici dei dodici gironi e le otto migliori seconde. Mancini ha commentato che «poteva andare peggio». Euro 2028 si giocherà dal 9 giugno al 9 luglio 2028 in Inghilterra, Irlanda, Scozia e Galles.",
+      "note": "La Bosnia è la squadra che aveva eliminato l'Italia negli spareggi per i Mondiali 2026, secondo le cronache del sorteggio.",
+      "source": "Sky Sport Insider",
+      "url": "https://sport.sky.it/calcio/europei/2026/12/06/sorteggio-qualificazioni-europei-2028-italia-gironi-diretta"
     },
     {
       "tag": "Attualità",
       "k": "Formula 1",
-      "title": "Hadjar conquista la prima pole in carriera ad Abu Dhabi davanti ad Antonelli e Russell",
-      "summary": "Isack Hadjar, su Red Bull, ha ottenuto la prima pole position della carriera nelle qualifiche del Gran Premio di Abu Dhabi, ultima gara della stagione, con il tempo di 1'23\"956. Kimi Antonelli, su Mercedes, è secondo a 0\"117 e George Russell terzo, davanti a Max Verstappen. È la prima pole Red Bull di un pilota diverso da Verstappen dai tempi di Sergio Pérez a Miami nel 2023. La gara si corre domenica 6 dicembre.",
-      "note": "Sky Sport Insider aggiunge che Hadjar è il francese più giovane di sempre a partire in pole, battendo il record di Alain Prost: non l'ho trovato in altre fonti.",
+      "title": "Verstappen vince ad Abu Dhabi superando Piastri al penultimo giro; Antonelli è terzo",
+      "summary": "Max Verstappen ha vinto l'ultimo Gran Premio del 2026, ad Abu Dhabi, superando Oscar Piastri al giro 57 su 58. Terzo Kimi Antonelli, a 2,3 secondi. Per Verstappen è la sesta vittoria sul circuito di Yas Marina e l'ultima gara con l'ingegnere Gianpiero Lambiase. Al traguardo si è commosso per la scomparsa dello zio. Una penalità a Norris dopo la gara è costata alla McLaren il terzo posto fra i costruttori, andato alla Red Bull.",
+      "note": "Il titolo mondiale di Antonelli è riportato da Sky Sport Insider; non l'ho cercato in una seconda fonte.",
       "source": "Sky Sport Insider",
-      "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q"
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
     },
     {
       "tag": "Attualità",
-      "k": "Udine",
-      "title": "Udine, il nuovo piano della sosta parte a marzo: più strisce blu e tariffe in aumento",
-      "summary": "Il nuovo piano della sosta di Udine, approvato dalla maggioranza, entra in vigore a marzo. Per i residenti gli abbonamenti costeranno 20 euro al mese nelle zone centrali e 10 in quelle esterne, fino a 40 euro per due settori, senza posto garantito. Dopo la prima ora il ticket sulle strisce blu sale a 2,20 euro e quasi 500 posti bianchi diventeranno a pagamento. Nei parcheggi in struttura Andreuzzi e Magrini si passa da 60 centesimi a 1 euro l'ora.",
-      "note": "Cifre dagli articoli del Messaggero Veneto sul piano; un articolo di tre mesi fa parlava di tre fasce da 40, 30 e 20 euro. Non ho verificato il testo del Comune.",
-      "source": "Messaggero Veneto",
-      "url": "https://www.messaggeroveneto.it/cronaca/parcheggi-udine-aumenti-quanto-costano-dove-sono-tutte-vie-mappa-bem4stl2"
-    },
-    {
-      "tag": "Attualità",
-      "k": "Televisione",
-      "title": "X Factor 2026: vince Alex Fontana, rocker di Secondigliano",
-      "summary": "Alex Fontana, 27 anni, di Secondigliano, ha vinto X Factor 2026 nella finale di giovedì 3 dicembre all'Unipol Forum di Assago. Nella squadra di Jake La Furia, ha battuto al televoto i Mad-Dog, band di Sassari; terza Patrizia Napolano, quarto Giacomo Calò. Il suo inedito «Vivian» era stato il più ascoltato della semifinale. Dopo anni di sacrifici da artista di strada, dice di sognare Sanremo e un duetto con Lana Del Rey.",
-      "note": "Le fonti trovate concordano sul podio; non ho verificato le percentuali del televoto.",
+      "k": "Sicurezza",
+      "title": "Indagine Nielsen: il 68% delle runner ha subito almeno una molestia mentre si allena",
+      "summary": "Secondo la ricerca «La violenza sulle runner e la safety tax» di Nielsen per ChangeTheGame, fatta su 1.471 runner e presentata a Milano, il 68% ha subito almeno un episodio di molestia durante l'allenamento, e la quota sale all'86% fra le 18-24enni. Fra chi le ha subite, il 16% è stata inseguita e il 7% ha avuto contatti fisici indesiderati. «La sicurezza non può essere un ulteriore compito affidato alle donne», dice la presidente dell'associazione, Daniela Simonetti.",
+      "note": "Altre testate riportano percentuali diverse per i singoli episodi; ho usato quelle della newsletter e non ho trovato il rapporto completo.",
       "source": "Sky TG24 Insider",
-      "url": "https://www.sorrisi.com/tv/reality-e-talent/x-factor-2026-ha-vinto-alex-fontana-tutto-quello-che-e-successo-in-finale/"
+      "url": "https://www.open.online/2026/11/19/donne-runner-molestie-sessuali-catcalling/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Data center",
+      "title": "Data center, la protesta dei comitati in Lombardia: la Regione ritocca la legge",
+      "summary": "Sky TG24 Insider racconta la protesta dei cittadini contro i data center in Italia. La Rete Stop Data Center, nata a luglio, riunisce decine di comitati lombardi e chiede una moratoria sulle nuove autorizzazioni finché non ci sarà un piano nazionale. A Milano, il 10 ottobre, sono scese in piazza oltre mille persone. La Regione ha modificato la legge di giugno, con maggiorazioni del 300% sui terreni agricoli e del 500% nelle aree protette.",
+      "note": "I partecipanti variano da testata a testata e i comitati dicono che le modifiche non bastano; l'articolo di Sky non l'ho potuto aprire.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.open.online/2026/12/01/data-center-lombardia-cambia-legge-dopo-sei-mesi-piu-costoso-costruire-terreni-agricoli/"
     },
     {
       "tag": "Tendenze",
-      "k": "AI e lavoro",
-      "title": "Sondaggio Pew in 37 Paesi: in 34 si teme che l'AI riduca i posti di lavoro",
-      "summary": "Il Pew Research Center ha intervistato adulti in 37 Paesi fra febbraio e giugno 2026: in 34 la maggioranza si aspetta che l'intelligenza artificiale porti a una riduzione netta dei posti di lavoro nei prossimi vent'anni. I timori sono più forti nelle economie ricche: in Australia, Corea del Sud e Stati Uniti circa sette adulti su dieci, o più, prevedono perdite. Sky TG24 Insider lo ha ripreso questa settimana in un approfondimento su AI e lavoro.",
-      "note": "Il sondaggio è di settembre e misura aspettative, non risultati reali. Per l'Italia un'altra indagine di fine 2025 indicava solo il 22% dei lavoratori preoccupato: non è confrontabile.",
+      "k": "Clima e sci",
+      "title": "Rapporto Omm-Fis sulle stazioni sciistiche: lo zero termico è salito di circa 250 metri",
+      "summary": "L'Organizzazione meteorologica mondiale e la Federazione internazionale di sci hanno presentato il 3 novembre il rapporto «Weather and Climate Services for Ski Resorts», una guida per prevedere le condizioni, adattare l'attività e limitare i danni del clima alle stazioni sciistiche. In circa cinquant'anni lo zero termico, indicatore chiave per la neve naturale, è salito da circa 600 a circa 850 metri. Secondo la Fis, nell'inverno 2025/26 il meteo ha fatto annullare 25 gare di Coppa del Mondo.",
+      "note": "Le fonti non collegano le gare annullate direttamente all'innalzamento dello zero termico.",
       "source": "Sky TG24 Insider",
-      "url": "https://www.pewresearch.org/global/2026/09/17/globally-more-people-expect-ai-to-cause-job-loss-than-growth/"
+      "url": "https://wmo.int/news/media-centre/report-weather-and-climate-services-ski-resorts-supports-winter-sports"
     },
     {
-      "tag": "Curiosità",
-      "k": "Calcio",
-      "title": "Man United, tifosi bloccano il pullman: partita con il Coventry in ritardo di 95 minuti",
-      "summary": "Sabato 5 dicembre alcune centinaia di tifosi del Manchester United hanno bloccato l'uscita del centro sportivo di Carrington per protestare contro la proprietà, impedendo alla squadra di partire. Il calcio d'inizio con il Coventry, previsto alle 15, è slittato alle 16.35. Secondo la polizia c'è stato un arresto e due agenti sono rimasti feriti. La squadra ha poi vinto 3-1, prima vittoria da allenatore di Pochettino.",
-      "note": "Il numero dei manifestanti è quello riferito da Sky Sport Insider. Un precedente simile nel 2021 portò al rinvio della partita con il Liverpool.",
-      "source": "Sky Sport Insider",
-      "url": "https://www.rte.ie/sport/soccer/2026/1205/1601807-manchester-united-fans-stage-protest-at-carrington/"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Archeologia",
-      "title": "A Luxor 40 frammenti di papiro bruciato svelano maledizioni in serie contro Apophis",
-      "summary": "Un gruppo guidato da Fredrik Hagen, dell'Università di Copenaghen, ha studiato circa 40 frammenti di papiro carbonizzato trovati in un cumulo di rifiuti vicino al tempio funerario di Tutmosi III a Tebe, oggi Luxor, risalenti a circa 3.400 anni fa. Servivano a un rito contro Apophis, il serpente del caos: lo si disegnava in inchiostro rosso, lo si colpiva con coltelli e lo si bruciava. Le copie sembrano preparate in serie e il rito veniva usato anche contro nemici personali.",
-      "note": "Gizmodo indica un'età di circa 3.000 anni, altre fonti 3.400. Prima di questo ritrovamento il rito era noto soprattutto da un manuale del IV secolo a.C.",
-      "source": "Mindstream",
-      "url": "https://gizmodo.com/archaeologists-find-rare-evidence-of-ancient-egyptians-ritual-battle-against-apophis-2000845825"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Cartelli",
-      "title": "Aquileia diventa «Acquileia» sui cartelli: errore corretto dopo le segnalazioni",
-      "summary": "Sulla nuova segnaletica lungo la statale era comparso il nome «Acquileia», con una «c» di troppo. Alcuni cittadini, venerdì 4 dicembre, hanno avvisato il sindaco Emanuele Zorino, che ha segnalato il refuso a Fvg Strade; la ditta incaricata della posa è stata informata. La scritta sbagliata è stata coperta e la sostituzione era prevista per sabato 5 dicembre. Nella stessa zona il consigliere regionale Roberto Marin ha segnalato altri cartelli confusi dopo la chiusura del ponte girevole.",
-      "note": "Gli articoli annunciano la sostituzione ma non ne documentano l'esito.",
+      "tag": "Tendenze",
+      "k": "Moda · Friuli",
+      "title": "Friuli: HoloTable, lo specchio virtuale che fa provare gli abiti dell'e-commerce",
+      "summary": "Si chiama HoloTable ed è stato ideato da Matteo Arteni, co-amministratore delegato di un gruppo friulano. Una telecamera inquadra il cliente, che sceglie i capi muovendo le mani senza toccare lo schermo. In 25-30 secondi il sistema prende gli abiti dall'e-commerce e li fa indossare all'immagine riflessa. Arteni lo ha realizzato in due giorni per una presentazione a Confindustria e presto sarà installato in vetrina.",
+      "note": "Descrizione dal video del Messaggero Veneto: non ho trovato un articolo accessibile né altre fonti, né dati sulla precisione.",
       "source": "Messaggero Veneto",
-      "url": "https://www.messaggeroveneto.it/cronaca/aquileia-diventa-acquileia-sui-cartelli-stradali-errore-corretto-dopo-le-segnalazioni-dkd7nskw"
+      "url": null
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Parola dell'anno",
+      "title": "Treccani sceglie «coraggio» come parola dell'anno 2026",
+      "summary": "L'Istituto dell'Enciclopedia Italiana ha scelto «coraggio» come parola del 2026, annunciata il 30 novembre. La motivazione la presenta come un incoraggiamento in tempi di incertezza sociale, economica e geopolitica, rivolto soprattutto ai giovani e alle istituzioni: una virtù da esercitare ogni giorno, nelle scelte personali e nelle responsabilità verso gli altri. Sky TG24 Insider ha chiesto un commento a Stefania Andreoli: per lei è capire per cosa batte il cuore, accompagnando i ragazzi senza togliere loro la possibilità di avere paura.",
+      "note": "Una pagina trovata online cita «dialogo» per un festival collegato: sembra un'iniziativa distinta, le altre fonti indicano «coraggio».",
+      "source": "Sky TG24 Insider",
+      "url": "https://tg24.sky.it/lifestyle/2026/11/30/treccani-coraggio-parola-anno-2026"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Moda",
+      "title": "Paul Smith lascerà il suo patrimonio alla fondazione che forma giovani designer",
+      "summary": "Lo stilista britannico Paul Smith ha annunciato che il suo patrimonio andrà alla Paul Smith Foundation, creata nel 2020 per i 50 anni del marchio, con l'obiettivo di formare i giovani designer e insegnare loro «tutto quello che io non sapevo a 21 anni». L'annuncio è arrivato in occasione del conferimento della Freedom of the City of London, la cittadinanza onoraria di Londra.",
+      "note": "Il valore del lascito non è confermato: una testata svedese parla di 3,5 miliardi senza indicare la valuta, e non l'ho trovato altrove.",
+      "source": "Sky TG24 Insider",
+      "url": "https://fashionunited.uk/news/people/uk-designer-paul-smith-pledges-legacy-to-his-foundation/2026120391708"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Storia",
+      "title": "Quando a Cambridge vietarono i cani, Lord Byron comprò un orso",
+      "summary": "Secondo l'aneddoto più celebre su Lord Byron, quando il Trinity College di Cambridge vietò di tenere cani agli studenti, lui lesse il regolamento, vide che gli orsi non erano nominati e ne prese uno. Alla domanda su cosa volesse farne, avrebbe risposto che doveva presentarsi per una borsa di studio, una fellowship. L'università racconta che il poeta, al Trinity dal 1805 al 1808, avrebbe tenuto un orso, forse comprato alla fiera di Stourbridge.",
+      "note": "È un racconto tramandato: una studiosa lo definisce una leggenda poco probabile, nata da un libro del 1827, e non ho trovato una fonte per l'anno 1807.",
+      "source": "Mindstream",
+      "url": "https://www.cam.ac.uk/research/news/lord-byron-and-the-bears-beneath-cambridge"
     }
   ]
 }
