@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-08",
+  "edition": "mattina",
+  "newsletters": 34,
+  "news": [
+    {
+      "k": "Usa · Crittografia",
+      "title": "Axios: l'Nsa vaglia in segreto i modelli AI non ancora usciti e frena la crittografia",
+      "summary": "Secondo Axios, l'agenzia Usa per la sicurezza nazionale controlla in modo informale i modelli di AI prima del rilascio e a volte li ha rallentati o fatti ritirare, dopo che i laboratori hanno detto di poter forse rompere la crittografia con abbastanza calcolo. Reuters aggiunge che l'Nsa valuta autorizzazioni di sicurezza per chi lavora a ricerche crittografiche e che Google, OpenAI e Anthropic avrebbero sospeso quel lavoro. OpenAI e Anthropic dicono di aver segnalato subito i difetti e di aggiornare la propria crittografia entro giugno 2027.",
+      "note": "Fonti anonime e nessuna conferma ufficiale; le regole sulle autorizzazioni sono ipotesi allo studio, non norme emanate.",
+      "source": "The Rundown AI",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    },
+    {
+      "k": "Nvidia · Conti",
+      "title": "Nvidia rinvia il bilancio trimestrale: «debolezze rilevanti» nei controlli interni",
+      "summary": "Il 4 dicembre Nvidia ha comunicato alla Sec che non riesce a depositare in tempo il bilancio trimestrale (10-Q) perché ha trovato «debolezze rilevanti» nei controlli interni sulla contabilità. Il legame è con l'indagine interna del consiglio sui rapporti del capo Jensen Huang con un ex dirigente di Megaspeed e su possibili violazioni delle regole sull'export. Il titolo è sceso di circa l'8% venerdì, quasi 280 miliardi di dollari di valore. Nvidia esclude errori nei bilanci passati.",
+      "note": "L'indagine dell'Fbi citata da una newsletter non ha trovato conferme nelle fonti che ho letto.",
+      "source": "The DONUT",
+      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+    },
+    {
+      "k": "Anthropic · Ritmo AI",
+      "title": "Anthropic pubblica dati sul ritmo dei suoi modelli, anche di quelli non ancora usciti",
+      "summary": "Il 4 dicembre Jared Kaplan, cofondatore e capo scienziato di Anthropic, ha pubblicato le curve di «perdita» di addestramento dei modelli, rispondendo ai dati già diffusi da OpenAI. I grafici includono modelli interni non rilasciati, fra cui il più capace oggi in uso nell'azienda. Kaplan sostiene che la sola perdita non basta come limite di velocità: servono anche misure della capacità dopo l'addestramento, della capacità di eludere i controlli e di quanto l'AI accelera la ricerca sull'AI.",
+      "note": "Le fonti non concordano su quanti siano i modelli interni (due o tre) e le curve non sono confrontabili alla pari con quelle di OpenAI.",
+      "source": "What's Up in AI",
+      "url": "https://www.anthropic.com/news/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "k": "Banche · Agenti AI",
+      "title": "Wells Fargo: il cliente risponde degli agenti AI finché non li revoca alla banca",
+      "summary": "Nei nuovi termini del servizio online di Wells Fargo, in vigore dal 24 novembre, chi dà a un agente AI il permesso di operare sul conto ne risponde finché non comunica la revoca alla banca. JPMorgan Chase ha invece vietato a fine ottobre agli agenti esterni di accedere con le credenziali del cliente; Citi tratta gli atti di un agente autorizzato come voluti dal cliente e Bank of America limita l'accesso ai depositi. Alcuni giuristi osservano che le norme federali sui bonifici non autorizzati potrebbero limitare lo scaricabarile.",
+      "note": "La newsletter parlava anche di un'indagine in California, che non ho trovato; le fonti sono soprattutto stampa di settore, non i contratti.",
+      "source": "AI Snacks",
+      "url": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents"
+    },
+    {
+      "k": "xAI · Causa",
+      "title": "Il New Mexico fa causa a Musk e xAI: Grok avrebbe generato immagini sessuali di minori",
+      "summary": "Il 1° dicembre il dipartimento di giustizia del New Mexico ha presentato una causa civile contro Elon Musk e xAI, sostenendo che Grok ha prodotto materiale pedopornografico e immagini intime non consensuali, anche di bambini reali dello Stato, e che l'azienda ha ignorato gli avvisi senza mettere salvaguardie. Lo Stato invoca la legge sulle pratiche commerciali scorrette e chiede divieti e sanzioni civili. Il ricorso cita uno studio secondo cui Grok avrebbe generato circa 3 milioni di immagini sessualizzate fra fine dicembre 2025 e inizio gennaio 2026.",
+      "note": "Sono accuse di uno Stato in una causa appena aperta: xAI non aveva ancora risposto alle richieste di commento.",
+      "source": "What's Up in AI",
+      "url": "https://www.abqjournal.com/news/nm-doj-sues-elon-musk-alleging-ai-model-generated-child-sex-abuse-material/3172280"
+    },
+    {
+      "k": "Agenti · Benchmark",
+      "title": "Andon Labs: tre modelli AI hanno gestito 15 attività vere e tutte hanno chiuso in perdita",
+      "summary": "Il test Make Me a Million-Bench di Andon Labs ha dato a Claude Fable 5.2, GPT-6.2 Astra e Gemini 4 Neon 1.000 dollari e circa tre giorni per ciascuna di cinque attività, da scegliere e gestire senza aiuto umano. Nessun modello ha guadagnato: perdita media di 89 dollari per GPT, 203 per Claude e 256 per Gemini, con 12 vendite in tutto e circa 826 dollari di ricavi. Secondo The Code, Claude ha fatto 11 vendite su 12 ma ha speso di più.",
+      "note": "Risultati pubblicati dal laboratorio stesso: ho letto solo resoconti di terzi, non la pagina originale.",
+      "source": "The Code",
+      "url": "https://letsdatascience.com/news/andon-labs-mmm-bench-shows-ai-agents-lose-money-running-real-fbfb2784"
+    },
+    {
+      "k": "Data center · Google",
+      "title": "Google ferma due cantieri di data center in pochi giorni, in Belgio e in Virginia",
+      "summary": "In Vallonia gli ispettori hanno fatto uscire circa 300 operai dal cantiere di Farciennes il 26 novembre: il permesso modificato era stato annullato ad agosto per le preoccupazioni sull'acqua e Google aveva continuato i lavori mentre faceva ricorso; ora ha confermato lo stop in attesa di verifiche. Tre giorni prima, in Virginia, un giudice aveva annullato l'accordo della contea di Botetourt con Google, approvato violando le norme sulla trasparenza, e fermato i lavori.",
+      "note": "I due casi hanno cause diverse: permessi e acqua in Belgio, procedura di trasparenza in Virginia.",
+      "source": "The Update",
+      "url": "https://datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium"
+    },
+    {
+      "k": "DeepMind · Matematica",
+      "title": "DeepMind pubblica Formal Papers: quasi 28.000 articoli tradotti in prove al computer",
+      "summary": "Il 5 dicembre Google DeepMind ha messo su GitHub Formal Papers, una raccolta di formalizzazioni in Lean 4 di articoli di matematica e informatica, prodotte da sistemi di AI e controllate dal computer. Prima dell'ultimo aggiornamento si contavano circa 28.000 lavori, divisi in più repository per periodo. Il codice è libero e vengono formalizzate solo opere con licenze permissive.",
+      "note": "Il README avverte che definizioni ed enunciati possono divergere dalla matematica originale e che le note sui singoli articoli non indicano errori nei testi di partenza; il conteggio è cambiato dopo un aggiornamento.",
+      "source": "AI Snacks",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "k": "App AI · Chiusura",
+      "title": "Anything, il generatore di app con l'AI, chiude: i clienti devono esportare i progetti",
+      "summary": "Anything, startup che permetteva di creare app descrivendole a parole, sta chiudendo: le iscrizioni sono chiuse per sempre e, secondo il suo avviso, l'editor si spegne dal 4 gennaio mentre i progetti vanno esportati entro il 4 marzo, poi l'hosting si ferma e i dati vengono cancellati. L'azienda indica Replit o un file zip come vie d'uscita. Un anno fa era stata valutata 100 milioni di dollari. Secondo The Update, non ha spiegato i motivi della chiusura.",
+      "note": "Le newsletter danno date diverse per lo stop dell'hosting: qui vale l'avviso sul sito di Anything, di cui ho visto solo un estratto.",
+      "source": "The Update",
+      "url": "https://www.anything.com/docs/closure"
+    },
+    {
+      "k": "OpenAI · Dimissioni",
+      "title": "Un ricercatore di OpenAI lascia per Coevolution: «le pause volontarie non bastano»",
+      "summary": "Vie McCoy, ricercatore di OpenAI, si è dimesso intorno al 4 dicembre per dedicarsi a tempo pieno a Coevolution, un movimento che punta a potenziare l'intelligenza umana con le neurotecnologie. In un post su X ha scritto che il lavoro in OpenAI non basta a evitare il rischio di sistemi superintelligenti che prendono il controllo e che «le pause volontarie non bastano». L'iniziativa ha tenuto la sua prima conferenza a San Francisco dal 4 al 6 dicembre.",
+      "note": "È la posizione di un singolo ricercatore: non ho trovato commenti di OpenAI.",
+      "source": "The Rundown AI",
+      "url": "https://www.newsbytesapp.com/news/science/why-openai-researcher-vie-mccoy-has-quit/story"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Agenti di codice",
+      "title": "Freehand",
+      "summary": "Programma open source di Microsoft Research che fa lavorare un modello AI come agente di programmazione con un solo strumento, la riga di comando, e un prompt di circa 200 parole. Secondo gli autori costa circa la metà dei programmi di Codex e Claude Code.",
+      "note": "Versione alfa per macOS e Linux, senza sandbox né richieste di conferma: meglio usarla in un contenitore o in una macchina virtuale. Risultati dichiarati dagli autori.",
+      "source": "The Code",
+      "url": "https://github.com/microsoft/FreeHand"
+    },
+    {
+      "k": "3D per agenti",
+      "title": "Sculta",
+      "summary": "Motore di modellazione 3D in Rust per agenti AI: si descrive il pezzo con un linguaggio a pipeline e lo si esporta in STL, STEP o GLB per la stampa 3D. Si usa da riga di comando, con npm o come server MCP.",
+      "note": "Licenza GPL-3.0; le prestazioni sono misurate dagli autori e il progetto è ancora giovane.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "k": "Video",
+      "title": "NeonClipping",
+      "summary": "Programma gratuito da eseguire sul proprio computer: da un link YouTube, Twitch o Kick, o da un file, ricava clip verticali 9:16 con sottotitoli, titolo e gancio già pronti. Servono Python e FFmpeg; un modello locale via Ollama è facoltativo.",
+      "note": "Dal 24 novembre la licenza è AGPL-3.0: chi lo offre come servizio deve pubblicare il codice. Lo script per Mac non è stato provato su un Mac vero.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/iamajmeena/neonclipping"
+    },
+    {
+      "k": "AI in locale",
+      "title": "Local AI Playground",
+      "summary": "App desktop per provare modelli di AI sul proprio computer, in privato: scarica i modelli, li esegue e salva le note come file di testo. È gratuita e open source, con versioni per Windows e macOS.",
+      "note": "La newsletter dice che non serve una GPU e che gira anche su Linux; la pagina del progetto non lo conferma (per Linux va compilata). Licenza GPLv3.",
+      "source": "Mindstream",
+      "url": "https://github.com/louisgv/local.ai"
+    },
+    {
+      "k": "Addestramento AI",
+      "title": "PocketRL",
+      "summary": "Codice open source per addestrare con apprendimento per rinforzo un modello da 7 miliardi di parametri su una sola scheda RTX 5090, e uno da 27 miliardi su quattro. Gli autori stimano 7,3 ore e 4,71 dollari per il modello da 7 miliardi.",
+      "note": "Dati dichiarati dagli autori: la memoria si riduce dell'84% con un nuovo metodo di compressione, ma serve comunque una scheda grafica di fascia alta.",
+      "source": "DAIR.AI",
+      "url": "https://github.com/dualverse-ai/pocketrl"
+    },
+    {
+      "k": "Server di modelli",
+      "title": "vLLM",
+      "summary": "Libreria open source per far girare e servire modelli linguistici in modo veloce: offre un server compatibile con l'API di OpenAI, gestisce molte richieste insieme e funziona su GPU Nvidia, AMD e Intel, e anche su CPU.",
+      "note": "The AI Enterprise consiglia di disattivare le statistiche d'uso anonime prima di provarlo su lavori riservati.",
+      "source": "The AI Enterprise",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "k": "Terminale",
+      "title": "Kwi",
+      "summary": "Nuovo terminale per KDE Plasma e altri desktop, veloce e basato su libghostty-vt. Ha le schede e offre un modulo per integrare il terminale in altre app. È alla versione 0.1 e si installa anche con Flatpak.",
+      "note": "È una versione iniziale e il progetto non è annunciato come sostituto di Konsole.",
+      "source": "XDA",
+      "url": "https://github.com/KDE/kwi"
+    },
+    {
+      "k": "YouTube",
+      "title": "Palo",
+      "summary": "Estensione per Chrome che aggiunge a ogni video di YouTube una chat con l'AI e riassunti con riferimenti ai minuti, utile per orientarsi nei video lunghi.",
+      "note": "Ho visto solo la scheda sul Chrome Web Store, che la dà come gratuita; un elenco la indica a pagamento e non ho trovato un sito ufficiale.",
+      "source": "Mindstream",
+      "url": "https://chromewebstore.google.com/detail/palo-youtube-ai-chat-assi/fidophflimbdnfllohapkpcclikedmjk"
+    },
+    {
+      "k": "Claude Code",
+      "title": "Claude Code Templates",
+      "summary": "Registro open source e programma da riga di comando con quasi 2.000 componenti per Claude Code: skill, agenti, comandi, hook e server MCP da installare con un solo comando. Include anche strumenti per analizzare le sessioni di lavoro.",
+      "note": "Non ho confermato sulla pagina del progetto la skill «vulnerability-scanner» citata da The Code: leggi il contenuto di una skill prima di installarla.",
+      "source": "The Code",
+      "url": "https://github.com/davila7/claude-code-templates"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Israele · Governo",
+      "title": "Israele: Eisenkot porta alla Knesset un governo di minoranza, senza Netanyahu",
+      "summary": "L'ex generale Gadi Eisenkot, incaricato di formare il governo, ha informato il presidente Isaac Herzog di aver trovato un accordo e di voler presentare alla Knesset il 38° governo israeliano per la fiducia. Sarebbe un esecutivo di minoranza, sostenuto dagli scissionisti del partito di Bennett e dall'esterno dai partiti arabi, che si asterrebbero. Il parlamento ha una settimana per votare la fiducia, mentre si tratta ancora con gli ultraortodossi.",
+      "note": "Il voto di fiducia non c'è ancora stato e le trattative non sono chiuse.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.timesofisrael.com/eisenkots-minority-government-is-on-its-way-and-netanyahu-wont-be-able-to-bring-it-down/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Politica · Atreju",
+      "title": "Atreju apre alle destre europee: ospiti Le Pen e Abascal, tensioni con Salvini",
+      "summary": "Alla festa di Fratelli d'Italia a Roma intervengono Marine Le Pen e Santiago Abascal, invitati da Giorgia Meloni mentre si guarda alle politiche del 2027 e ai nuovi equilibri europei. Gli inviti creano qualche tensione con Matteo Salvini, che a Bruxelles siede nello stesso gruppo dei due ospiti e contava sulla simpatia di Le Pen. Roberto Vannacci non è stato invitato.",
+      "note": "Le date degli interventi variano fra le fonti: Le Pen il 6 dicembre, Abascal il 12.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.avvenire.it/politica/meloni-con-le-pen-abascal-e-trumpiani-ad-atreju-la-premier-torna-alle-origini_116586"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Cultura · La Scala",
+      "title": "La Scala apre la stagione con l'Otello di Verdi: Chung dirige, Michieletto firma la regia",
+      "summary": "Il 7 dicembre il Teatro alla Scala ha inaugurato la stagione 2026-27 con l'Otello di Verdi, diretto per la prima volta da Myung-Whun Chung come direttore musicale, nella prima regia di Damiano Michieletto per l'inaugurazione. Michieletto, ha detto a Sky Tg24, legge la storia di un uomo che si sente diverso e si riduce in pezzi, ambientata in una società aristocratica degli anni Trenta. Otello non è dipinto di nero, come annunciato a maggio.",
+      "note": "Le fonti che ho trovato sono precedenti alla serata: non ho letto recensioni.",
+      "source": "Sky TG24 Insider",
+      "url": "https://tg24.sky.it/spettacolo/2026/11/30/teatro-scala-prima-otello"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Usa · Lavoro",
+      "title": "Usa, a novembre persi 6.000 posti contro i 90.000 attesi; la disoccupazione scende al 4%",
+      "summary": "Il rapporto sul lavoro americano del 4 dicembre ha mostrato 6.000 posti in meno a novembre, mentre gli economisti ne aspettavano circa 90.000 in più. Il tasso di disoccupazione è sceso dal 4,1% al 4,0% perché la forza lavoro si è ridotta, non perché si sia trovato lavoro. Pesano trasporti e magazzini, ristorazione e pubblico impiego, e i dati di ottobre sono stati rivisti al ribasso. La Federal Reserve decide sui tassi il 9 dicembre.",
+      "note": "Le fonti divergono su alcuni dettagli, come le attese degli economisti (da 86.000 a 90.000 posti) e il tasso del mese precedente.",
+      "source": "The DONUT",
+      "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Lavoro · Giovani",
+      "title": "Mercato del lavoro «a K»: più annunci per profili senior, meno per chi comincia",
+      "summary": "Secondo The DONUT, che cita i dati di Indeed, negli Stati Uniti gli annunci per ruoli senior sono saliti di oltre il 19% da gennaio 2025, mentre quelli per ruoli junior e intermedi sono calati di circa il 4%. L'AI svolge già compiti da junior e molti restano nel proprio posto, quindi le assunzioni rallentano. Il 50,4% dei laureati del 2025 a un anno dal titolo fa un lavoro che di norma non richiede la laurea. Tagliare l'ingresso dei giovani può però ridurre gli esperti di domani.",
+      "note": "Le cifre sono quelle della newsletter: l'ultimo rapporto di Indeed che ho trovato (maggio 2026) dà +13,5% per i ruoli senior e circa -6% per gli altri.",
+      "source": "The DONUT",
+      "url": "https://www.hiringlab.org/2026/07/23/the-labor-market-is-tilting-toward-seniority/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Borsa · 23 ore",
+      "title": "Wall Street apre 23 ore su 24: Nasdaq e NYSE Arca lanciano le sedute notturne",
+      "summary": "Dal 6 dicembre le azioni e gli Etf americani si possono negoziare anche di notte: Nasdaq e NYSE Arca aggiungono una seduta dalle 21 alle 4 (ora della costa Est), con una pausa dalle 20 alle 21, per cinque giorni a settimana. L'obiettivo è attirare i risparmiatori asiatici, ma molte banche e gestori temono pochi scambi e prezzi più instabili. I privati possono operare solo tramite un intermediario aderente.",
+      "note": "Le fonti che ho trovato sono precedenti all'avvio: non ho letto un resoconto della prima notte.",
+      "source": "The Update",
+      "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Parole · Oxford",
+      "title": "«Slopaganda» è la parola dell'anno 2026 di Oxford: uso cresciuto del 1.300%",
+      "summary": "L'Oxford University Press ha scelto «slopaganda» come parola dell'anno: unisce «slop», i contenuti scadenti fatti in serie con l'AI generativa, e «propaganda», cioè messaggi di bassa qualità diffusi sui social per orientare le opinioni. Il suo uso è cresciuto del 1.300% in frequenza relativa in un anno. Ha battuto «post-literate», «doomerism» e «microdrama». La scelta unisce analisi dei dati linguistici e voto del pubblico.",
+      "note": "Il termine esisteva già negli anni Venti, con un altro significato.",
+      "source": "The Update",
+      "url": "https://www.techspot.com/news/114794-slopaganda-named-oxford-word-year-ai-generated-propaganda.html"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Animali · Record",
+      "title": "Jonathan, la tartaruga di Sant'Elena, compie 194 anni: è l'animale terrestre più vecchio",
+      "summary": "Jonathan, tartaruga gigante che vive a Sant'Elena, nell'Atlantico meridionale, ha compiuto 194 anni. Fu donato al governatore dell'isola 144 anni fa e da allora vive lì; la sua faccia compare su monete e francobolli. Secondo The Hustle ha visto la prima fotografia della storia e lo sbarco sulla Luna. Il Guinness lo riconosce come il più vecchio animale terrestre vivente.",
+      "note": "L'età è una stima basata sul guscio; il compleanno ufficiale è stato fissato per decreto nel 2022 al 4 dicembre 1832.",
+      "source": "The Hustle",
+      "url": "https://www.popsci.com/environment/jonathan-the-tortoise-birthday/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Aerei · Record",
+      "title": "Il jet Bombardier Global 8000 supera la velocità del suono in prova e ottiene due Guinness",
+      "summary": "Il jet privato Global 8000 di Bombardier ha ottenuto due record Guinness: aereo civile più veloce in servizio, con Mach 0,95 (il 95% della velocità del suono), e volo di prova civile più veloce, con un picco di Mach 1,031 durante la certificazione. Bombardier lo definisce il più rapido dopo il Concorde e dichiara un'autonomia di 8.000 miglia nautiche, quasi 15.000 chilometri.",
+      "note": "Mach 1 è stato superato in una discesa controllata e l'aereo non è certificato per il volo supersonico; Bombardier ha chiesto e pagato la certificazione.",
+      "source": "The Update",
+      "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-12-04/global-8000-earns-two-guinness-world-records-speed"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Calcio · Storie",
+      "title": "Eraldo Mancin, due scudetti di fila con due squadre per colpa di un'intervista",
+      "summary": "Sky Sport Insider racconta la storia di Eraldo Mancin, terzino che vinse il campionato con la Fiorentina nel 1969. In un'intervista attribuì parte del merito al precedente allenatore e fu ceduto al Cagliari, dove si ritrovò campione d'Italia anche l'anno successivo. Era così schivo da negare di essere l'uomo nelle foto dei trionfi. Una carriera singolare, fatta di due titoli ottenuti in due città diverse.",
+      "note": "Non ho trovato l'articolo originale, riservato agli abbonati: il racconto è quello della newsletter, verificato solo in parte (Mancin ha giocato davvero in entrambe le squadre).",
+      "source": "Sky Sport Insider",
+      "url": null
+    }
+  ]
+}

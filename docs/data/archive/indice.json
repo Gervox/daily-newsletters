@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "edition": "mattina",
+      "titles": [
+        "Axios: l'Nsa vaglia in segreto i modelli AI non ancora usciti e frena la crittografia",
+        "Nvidia rinvia il bilancio trimestrale: «debolezze rilevanti» nei controlli interni",
+        "Anthropic pubblica dati sul ritmo dei suoi modelli, anche di quelli non ancora usciti"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "edition": "mattina",
       "titles": [
