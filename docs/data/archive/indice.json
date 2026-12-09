@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "edition": "mattina",
+      "titles": [
+        "OpenAI, Microsoft, Nvidia e Notion si alleano per far dialogare gli agenti AI",
+        "Nvidia promise alla Cina di tenere fuori dagli Usa tecnologia Mellanox, dice un deputato",
+        "California: proposta di legge per mettere revisori statali dentro i laboratori AI"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "edition": "mattina",
       "titles": [

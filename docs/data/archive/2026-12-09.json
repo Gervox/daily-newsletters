@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-09",
+  "edition": "mattina",
+  "newsletters": 34,
+  "news": [
+    {
+      "k": "Agenti · Standard",
+      "title": "OpenAI, Microsoft, Nvidia e Notion si alleano per far dialogare gli agenti AI",
+      "summary": "Il 7 dicembre OpenAI, Microsoft, Nvidia e Notion hanno pubblicato una lettera aperta e avviato un gruppo di lavoro sull'«Interoperable Context»: standard comuni per riusare istruzioni, competenze, plugin e file da un agente AI all'altro, senza doverli rifare ogni volta. Il gruppo si appoggia a MCP, AGENTS.md, Agent Skills e Agent Plugins e invita altre aziende a unirsi. Le cronologie delle conversazioni e le memorie personali restano fuori.",
+      "note": "Per ora è un impegno a lavorare su standard: non ci sono ancora specifiche né tempi. Anthropic, che ha creato MCP, non è fra i firmatari.",
+      "source": "The Rundown AI",
+      "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+    },
+    {
+      "k": "Nvidia · Cina",
+      "title": "Nvidia promise alla Cina di tenere fuori dagli Usa tecnologia Mellanox, dice un deputato",
+      "summary": "Il presidente della commissione della Camera sulla Cina, John Moolenaar, ha detto che il capo dei legali di Nvidia gli ha riferito, a porte chiuse, di un impegno preso con Pechino per ottenere l'ok del 2020 all'acquisto dell'israeliana Mellanox (circa 6,9 miliardi di dollari): non spostare negli Stati Uniti tecnologie chiave. Il regolatore cinese aveva posto sette condizioni, due riservate. Jensen Huang ha confermato che un accordo esiste, definendolo «non pubblico» e non «segreto».",
+      "note": "Non è noto quali tecnologie copra l'impegno né se sia ancora valido. Nvidia dice di aver rispettato le regole sull'export; le fonti riprendono il servizio della Cbs.",
+      "source": "The Rundown AI",
+      "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker"
+    },
+    {
+      "k": "California · Controlli",
+      "title": "California: proposta di legge per mettere revisori statali dentro i laboratori AI",
+      "summary": "La deputata statale Rebecca Bauer-Kahan ha presentato il 7 dicembre un disegno di legge che manderebbe revisori nominati dallo Stato a lavorare dentro le grandi aziende di AI, come OpenAI e Anthropic, per controllarne con regolarità le pratiche di sicurezza. I funzionari avrebbero anche un potere d'emergenza per sospendere sviluppo, rilascio o distribuzione di modelli che presentano rischi. La proposta si aggiunge alla legge SB 53, in vigore dal 1° gennaio 2026.",
+      "note": "È solo una proposta, non una legge. Il nome «ASSURE Act» compare in poche fonti e il testo del progetto non era fra quelli consultati.",
+      "source": "AI Snacks",
+      "url": "https://cryptobriefing.com/california-bill-state-oversight-anthropic-openai"
+    },
+    {
+      "k": "Tesla · SpaceX",
+      "title": "Tesla e SpaceX interrompono le trattative per la fusione: manca l'accordo sul valore",
+      "summary": "Il 7 dicembre Tesla e SpaceX hanno comunicato alla Sec che i comitati speciali dei due consigli non hanno trovato un'intesa sui termini della fusione, in primo luogo sulla valutazione. Le azioni Tesla sono scese di circa il 10% in giornata, mentre SpaceX è rimasta quasi ferma. Le due società continuano a collaborare: SpaceX compra batterie Megapack da Tesla e i due gruppi lavorano insieme a Terafab, un progetto per produrre chip per i loro sistemi di AI.",
+      "note": "Il calo di Tesla varia dall'8 al 12% a seconda della fonte e dell'orario. Nei giorni scorsi la fusione era solo un'indiscrezione.",
+      "source": "The DONUT",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+    },
+    {
+      "k": "Sicurezza · Devin",
+      "title": "Cognition lancia agenti AI che attaccano i tuoi sistemi e scrivono la correzione",
+      "summary": "Cognition ha lanciato Devin Red Teaming: un gruppo di agenti AI che a intervalli regolari attacca i sistemi in produzione di un'azienda, mappa dove è esposta, cerca falle sfruttabili e le dimostra con un video. Poi Devin risale al codice responsabile e apre una richiesta di modifica con la correzione pronta. Ogni bersaglio va verificato con un record DNS e un gruppo di ricercatori di sicurezza affianca gli agenti.",
+      "note": "«Zero falsi positivi» è un dato dichiarato da Cognition su un solo cliente. La prima scansione gratuita fino a gennaio non è confermata da tutte le fonti.",
+      "source": "The Code",
+      "url": "https://axios.com/2026/12/07/cognition-ai-hacking-business"
+    },
+    {
+      "k": "Meta · Europa",
+      "title": "Meta lancia in Europa Muse, il suo agente AI personale: gratis per quasi tutti gli usi",
+      "summary": "Dal 7 dicembre Muse, l'agente AI personale di Meta, è disponibile per gli utenti maggiorenni dell'Unione europea su iPhone, Android e web, e si può usare anche da WhatsApp. È gratuito per la maggior parte degli usi, con abbonamenti facoltativi per più utilizzo. Era arrivato negli Stati Uniti a settembre e nel Regno Unito il 24 novembre. Meta dice di lavorare con partner locali per i collegamenti ad altre app, ma non ne ha indicati.",
+      "note": "Prezzi e limiti dell'abbonamento non sono indicati. La Commissione europea ha precisato che Muse non è ancora designato servizio di piattaforma di base ai sensi del Digital Markets Act.",
+      "source": "AI Snacks",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
+    {
+      "k": "Codice · Classifica",
+      "title": "Copilot Fusion di GitHub guida la classifica degli agenti di codice a un terzo del costo",
+      "summary": "Secondo la versione 2.1 dell'indice Artificial Analysis sugli agenti di programmazione, Copilot Fusion Max di GitHub è in testa con circa 60 punti a 4,13 dollari per compito, contro i 12,61 di Claude Opus 5.5 usato in Claude Code. Fusion smista le richieste fra modelli di Anthropic e OpenAI. GitHub riferisce anche il 71,2% nel test Terminal-Bench 4.1, davanti a Claude Code di 5,4 punti percentuali.",
+      "note": "Nella versione 2.0 dell'indice, a ottobre, Fusion era dietro Claude Code (60 contro 62). I risultati della 2.1 vengono soprattutto da GitHub e da cronache di seconda mano.",
+      "source": "8020AI",
+      "url": "https://unite.ai/githubs-copilot-fusion-max-leads-coding-agent-index-at-lower-cost"
+    },
+    {
+      "k": "Voce · Modelli aperti",
+      "title": "Cohere rilascia Transcribe 2, il modello aperto di trascrizione che guida la classifica",
+      "summary": "Cohere ha pubblicato Transcribe 2, un modello di riconoscimento vocale da 2 miliardi di parametri con pesi scaricabili, e una versione Nano da 450 milioni pensata per laptop e telefono. Aggiunge i tempi per ogni parola e il riconoscimento automatico della lingua. Per Cohere è il primo tra i modelli aperti nella classifica Open ASR di Hugging Face e batte anche ElevenLabs Scribe v3, che è a pagamento.",
+      "note": "Il primato è dichiarato da Cohere. Le percentuali di errore riportate dalle fonti (4,4% e 5%) cambiano a seconda dei dati usati.",
+      "source": "The Code",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "k": "Giustizia · AI",
+      "title": "Studio: scrittura assistita dall'AI nel 3,22% delle sentenze delle corti supreme Usa",
+      "summary": "Lo studio «The Invisible Clerk» ha cercato tracce di testi scritti con l'aiuto dell'AI nelle sentenze americane del 2026. Stima il 3,22% nelle corti supreme dei singoli Stati, il 2,02% nei tribunali federali di primo grado, l'1,95% nelle corti d'appello federali e l'1,22% in quelle statali d'appello. L'unico livello senza tracce è la Corte suprema degli Stati Uniti. Le parti segnalate vanno dal 10% al 99% del testo di ciascuna sentenza.",
+      "note": "Si basa su un rilevatore di testi AI, che non prova come sia stata usata l'AI. Un altro lavoro avverte che i rilevatori funzionano male sui testi legali.",
+      "source": "Mindstream",
+      "url": "https://matsprogram.org/research/the-invisible-clerk-are-ai-tools-quietly-shaping-court-opinions"
+    },
+    {
+      "k": "Mercati · Bolla AI",
+      "title": "Bis: la discesa dei titoli AI è «sana», ora gli investitori guardano ai flussi di cassa",
+      "summary": "Hélène Rey, responsabile del dipartimento economico della Banca dei regolamenti internazionali (Bis), ha definito «sano» il recente calo dei titoli legati all'AI, che ha bruciato migliaia di miliardi di dollari: i mercati ora guardano ai flussi di cassa e alle caratteristiche di ogni società invece di seguire l'entusiasmo. La Bis nota però che i premi sui credit default swap sono saliti per alcuni colossi del cloud e dei chip con meno liquidità e più debito.",
+      "note": "Dichiarazioni riportate da agenzie di stampa (Reuters). La Bis avverte dei rischi del boom di investimenti in AI già da giugno.",
+      "source": "AI Snacks",
+      "url": "https://www.devdiscourse.com/article/international/4017726-ai-market-selloff-healthy-development-central-bank-body-bis-says"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Diagrammi",
+      "title": "Napkin AI",
+      "summary": "Incolli un testo e Napkin AI lo trasforma in diagrammi, flussi, mappe mentali e infografiche, senza dover scrivere istruzioni. Poi puoi cambiare font, icone e colori e importare documenti. Il sito propone di iniziare gratis.",
+      "note": "Limiti e prezzi dei piani non verificati sul sito.",
+      "source": "What's Up in AI",
+      "url": "https://napkin.ai/"
+    },
+    {
+      "k": "Modelli in locale",
+      "title": "llmfit",
+      "summary": "Programma da terminale che legge memoria, processore e scheda grafica del tuo computer e indica quali modelli AI aperti girano bene, con punteggi per qualità, velocità e uso della memoria. Si installa con cargo o brew.",
+      "note": "Se il programma non riconosce la scheda grafica, si può indicare la memoria a mano.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "k": "Claude Code",
+      "title": "claude-mem",
+      "summary": "Plugin per Claude Code che registra ciò che l'agente fa, ne ricava riassunti e li rimette in gioco all'avvio della sessione successiva, così non devi rispiegare tutto da capo. I dati restano in un database locale.",
+      "note": "Va installato con i comandi del plugin di Claude Code: il solo pacchetto npm non attiva i collegamenti.",
+      "source": "8020AI",
+      "url": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "k": "Agenti di codice",
+      "title": "Plannotator",
+      "summary": "Strumento open source che intercetta il piano proposto da un agente di codice prima che scriva una riga: si apre nel browser, lo annoti e rimandi i commenti all'agente. Funziona con Claude Code, Codex, Gemini CLI e altri.",
+      "note": "Per alcuni agenti l'intercettazione del piano non è ancora disponibile.",
+      "source": "8020AI",
+      "url": "https://github.com/backnotprop/plannotator"
+    },
+    {
+      "k": "Flussi",
+      "title": "Mermaid Live Editor",
+      "summary": "Sito dove incolli codice Mermaid e vedi subito il diagramma, poi scarichi PNG o SVG dal menu Actions. Con una chat AI che trascrive la foto di una lavagna in codice Mermaid ottieni un flusso condivisibile e facile da aggiornare.",
+      "note": "Se il codice ha errori di sintassi l'anteprima li mostra e l'esportazione non li corregge.",
+      "source": "The Rundown AI",
+      "url": "https://mermaid.live/"
+    },
+    {
+      "k": "Design",
+      "title": "OpenPencil",
+      "summary": "Editor di design open source con AI integrata: apre e salva i file .fig di Figma, gira in locale e la chat usa la tua chiave API. Si usa su Mac, Windows e Linux, nel browser o da riga di comando.",
+      "note": "Il progetto stesso dice di essere in sviluppo e non pronto per l'uso in produzione. Esiste un altro progetto con lo stesso nome.",
+      "source": "What's Up in AI",
+      "url": "https://github.com/open-pencil/open-pencil"
+    },
+    {
+      "k": "Video",
+      "title": "HappyWan",
+      "summary": "Modello video di Alibaba disponibile su fal: crea clip fino a 45 secondi con audio sincronizzato in un solo passaggio, da testo, immagini o clip di riferimento. Costa da 5 a 20 centesimi al secondo, secondo la risoluzione.",
+      "note": "Che sia il primo modello a fare 45 secondi in un passaggio lo afferma fal; Alibaba non l'ha ancora annunciato in proprio.",
+      "source": "The Rundown AI",
+      "url": "https://fal.ai/happy-wan"
+    },
+    {
+      "k": "Traduzione",
+      "title": "Google Translate",
+      "summary": "Con la funzione di traduzione dal vivo, l'app Google Translate fa sentire in cuffia la traduzione di chi ti parla accanto, in oltre 70 lingue, con auricolari qualsiasi. Era già arrivata su iPhone e in Italia a marzo 2026.",
+      "note": "La newsletter parla di attesa scesa sotto i 2 secondi e di arrivo in tutto il mondo: non l'ho trovato in altre fonti.",
+      "source": "The Update",
+      "url": "https://blog.google/products-and-platforms/products/translate/live-translate-with-headphones/"
+    },
+    {
+      "k": "Cucina",
+      "title": "Miga",
+      "summary": "App per iPhone che trasforma un video di TikTok, Reel o YouTube in una ricetta scritta, con ingredienti, dosi e passaggi, e prepara la lista della spesa. Se nel video mancano le quantità, le stima e segna la ricetta come approssimativa.",
+      "note": "Sito ufficiale non trovato: il link è la pagina di lancio su Product Hunt. Solo iPhone, con prova gratuita; Android è previsto più avanti.",
+      "source": "The Update",
+      "url": "https://www.producthunt.com/products/miga"
+    },
+    {
+      "k": "Giochi",
+      "title": "Claude Code Game Studios",
+      "summary": "Modello gratuito, con licenza MIT, che trasforma Claude Code in uno studio di videogiochi: 49 agenti su più livelli, dai direttori creativi e tecnici ai programmatori, e oltre 70 flussi di lavoro già pronti.",
+      "note": "Il numero di skill cambia da fonte a fonte, fra 72 e 75.",
+      "source": "8020AI",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Clima · Record",
+      "title": "Novembre 2026 è il mese più anomalo mai misurato: circa 2 gradi sopra l'era preindustriale",
+      "summary": "Secondo i dati preliminari del servizio europeo Copernicus, novembre 2026 ha superato di circa 2,05 °C la media preindustriale: è il primo mese oltre i 2 gradi da quando esistono questi dati, dal 1940, e batte il record precedente, 1,78 °C del dicembre 2023. Pesano il riscaldamento causato dall'uomo e un El Niño forte, che di solito aggiunge circa due decimi di grado e stavolta potrebbe aggiungerne il doppio.",
+      "note": "Dati preliminari: altri archivi potrebbero collocare novembre sotto i 2 gradi. Un solo mese sopra soglia non significa che l'obiettivo di 1,5 °C di Parigi sia superato.",
+      "source": "The DONUT",
+      "url": "https://www.wabe.org/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Acqua · Rapporto",
+      "title": "Acqua: 909 milioni di persone, una su sette, faticano ad averne abbastanza",
+      "summary": "Un rapporto presentato alla conferenza Onu sull'acqua di Abu Dhabi stima che circa 909 milioni di persone, il 14,7% di chi ha 15 anni o più, facciano fatica a ottenere acqua sicura a sufficienza per bere, cucinare e lavarsi. La stima si basa sui sondaggi Gallup in 76 Paesi, che coprono circa l'80% della popolazione. L'Africa subsahariana è la più colpita, con circa il 38%; l'Asia-Pacifico ha il numero più alto, 338 milioni.",
+      "note": "I dati sono dichiarati dagli intervistati; per i Paesi non coperti si usano modelli statistici e i minori di 15 anni non sono misurati direttamente.",
+      "source": "The Update",
+      "url": "https://unu.edu/sites/default/files/2026-12/WISE-Global-Burden-of-Water-Insecurity-Full-Report.pdf"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Media · Tv8",
+      "title": "Mentana lascia il Tg La7 e passa a Sky: dirigerà il nuovo telegiornale di Tv8",
+      "summary": "Enrico Mentana lascia il Tg La7 dopo sedici anni e passa a Sky, dove dirigerà la nuova testata giornalistica di Tv8, il canale in chiaro del gruppo. Ci sarà una fascia informativa quotidiana dalle 20 alle 21.20: il telegiornale delle 20, poi approfondimenti, inchieste e interviste esclusive, in onda in contemporanea su Tv8 e su Sky. La redazione conterà sul lavoro di Sky TG24 e di Sky Sport.",
+      "note": "La data di partenza non è chiara: una fonte parla del 2027, un'altra di data da definire.",
+      "source": "Sky TG24 Insider",
+      "url": "https://tg24.sky.it/cronaca/2026/12/07/enrico-mentana-tv8"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Calcio · Mondiale U17",
+      "title": "Mondiale Under 17: l'Italia batte il Brasile ai rigori e in semifinale trova la Francia",
+      "summary": "Gli azzurrini del ct Daniele Franceschini hanno superato il Brasile ai calci di rigore nei quarti del Mondiale Under 17 in Qatar, dopo lo 0-0 dei tempi regolamentari: il portiere Federico Croci ne ha parati tre. In semifinale c'è la Francia, giovedì secondo Sky Sport Insider. La squadra è arrivata fin qui senza sconfitte e il ct sottolinea quanto serva imparare a vincere anche quando non si gioca al meglio.",
+      "note": "Il giorno della semifinale viene dalla newsletter: non l'ho trovato in altre fonti.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.lanazione.it/sport/italia-under-17-croci-brasile-lm5gn144"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Calcio · Udinese",
+      "title": "«Da salvare non c'è niente»: Zanetti dopo il ko dell'Udinese con la Juventus",
+      "summary": "L'allenatore dell'Udinese Zanetti non cerca attenuanti dopo la sconfitta con la Juventus nella 14ª giornata di Serie A: «Oggi da salvare sinceramente non c'è niente». Parla di un passo indietro nella mentalità e di errori della squadra dietro i gol subiti, e lancia un avvertimento ai giocatori, che la giornata prima avevano battuto la Fiorentina. Il Messaggero Veneto cita anche il dato per cui nessuno in Serie A tira peggio dei friulani.",
+      "note": "Risultato e classifica non sono riportati qui perché le fonti consultate non coincidono sui dettagli del tabellino.",
+      "source": "Messaggero Veneto",
+      "url": "https://www.pazzidifanta.com/news/udinese-zanetti-intervista-juventus-14a-giornata-serie-a-2026-27-461222"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Media · Cinema",
+      "title": "Il New York Times compra Letterboxd per 330 milioni di dollari in contanti",
+      "summary": "Il New York Times Company ha annunciato l'acquisto di Letterboxd, la piattaforma sociale per recensire e segnare i film, per 330 milioni di dollari in contanti: è la sua più grande operazione dai 550 milioni pagati nel 2022 per The Athletic. Letterboxd è in utile, resterà gratuita con piani a pagamento e continuerà a lavorare come unità autonoma da Auckland. Il Times pensa di aggiungere in futuro il piano a pagamento al pacchetto All Access.",
+      "note": "L'acquisto deve ancora essere completato: la chiusura è prevista nel primo trimestre del 2027.",
+      "source": "The Hustle",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Armi · Record",
+      "title": "I maggiori produttori di armi incassano un record di 766 miliardi di dollari (Sipri)",
+      "summary": "Secondo il rapporto annuale dello Sipri, nel 2025 i cento maggiori produttori di armi hanno incassato un record di 766 miliardi di dollari, il 7,7% in più dell'anno prima. Entrano in classifica due aziende americane di AI, Anduril (80ª) e Palantir (93ª). Le imprese Usa pesano ora il 46% del totale, il minimo storico, mentre le 27 europee crescono del 13% e arrivano a 182 miliardi.",
+      "note": "Le cifre vengono da cronache sul rapporto: una fonte indica per le aziende Usa un totale diverso, quindi conviene controllare il comunicato Sipri.",
+      "source": "The Update",
+      "url": "https://thedefensepost.com/2026/12/07/arms-makers-record-revenues/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Lavoro · Uffici",
+      "title": "Gli uffici tornano mezzi pieni, ma si cercano soprattutto stanze singole per concentrarsi",
+      "summary": "Secondo XY Sense, che misura l'uso degli spazi con sensori, a settembre 2026 gli uffici nel mondo erano occupati al 50%: il livello più alto dall'inizio del 2020. Le stanze più usate sono le sale riunioni chiuse (62%), le cabine per telefonare (52%) e le stanze singole di concentrazione (49%), mentre gli spazi aperti restano al 34%. Un motivo è che i team vengono in giorni diversi e le riunioni si fanno comunque in video.",
+      "note": "Dati di una sola società. Le percentuali per tipo di spazio sono riportate da Fast Company e attribuite allo stesso studio; «mezzi pieni» vuol dire uso medio al 50%.",
+      "source": "The Update",
+      "url": "https://fastcompany.com/91653390/offices-are-finally-half-full-again-workers"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Spazio · Immagini",
+      "title": "La Nasa mostra le prime immagini del telescopio Roman: 300 milioni di stelle in un mosaico",
+      "summary": "Il 7 dicembre la Nasa ha diffuso le prime immagini scientifiche del telescopio spaziale Nancy Grace Roman, lanciato a fine agosto. Il mosaico del centro della Via Lattea, composto da 28 inquadrature, contiene circa 300 milioni di stelle in una regione di 4.600 anni luce, con oltre 10 miliardi di pixel. Le immagini sono sette in tutto, fra cui la nebulosa della Carena e un ammasso di galassie.",
+      "note": "I conteggi dei pixel vengono dalle cronache della presentazione: per le misure esatte c'è il comunicato Nasa.",
+      "source": "The Update",
+      "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Natale · San Francesco",
+      "title": "Gli alberi di Natale di San Pietro e di Gubbio accesi insieme, nell'anno di san Francesco",
+      "summary": "Lunedì 7 dicembre, nella cerimonia in Vaticano presieduta da suor Raffaella Petrini, è stato acceso l'albero di piazza San Pietro, arrivato dal Pollino in Basilicata, ed è stato svelato il presepe donato dall'Abruzzo. In collegamento, a Gubbio si è acceso nello stesso momento l'albero di Natale più grande del mondo, sul monte Ingino: un omaggio a san Francesco nell'ottavo centenario della morte.",
+      "note": "Secondo il Messaggero Veneto è la prima volta che i due alberi si accendono in contemporanea.",
+      "source": "Messaggero Veneto",
+      "url": "https://www.avvenire.it/chiesa/inaugurati-albero-e-presepe-a-san-pietro-papa-tradizioni-preziose_116858"
+    }
+  ]
+}
