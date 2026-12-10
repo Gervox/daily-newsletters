@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "edition": "mattina",
+      "titles": [
+        "Microsoft vuole una legge federale sull'AI entro metà 2027, con stop ai modelli pericolosi",
+        "Anthropic: un matematico dice di aver dimostrato con Claude la congettura abc e altro",
+        "Google lancia Nano Banana 3: modifica le immagini a livelli, un oggetto alla volta"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "edition": "mattina",
       "titles": [
