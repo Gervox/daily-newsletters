@@ -1,252 +1,261 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "edition": "mattina",
-  "newsletters": 40,
+  "newsletters": 28,
   "news": [
     {
-      "k": "Microsoft · Regole",
-      "title": "Microsoft vuole una legge federale sull'AI entro metà 2027, con stop ai modelli pericolosi",
-      "summary": "L'8 dicembre il presidente di Microsoft, Brad Smith, ha scritto che l'AI «sta scivolando fuori dal nostro controllo» e ha chiesto al Congresso Usa una legge federale sulla sicurezza entro metà 2027, con un documento di 65 pagine. Il piano prevede test del governo sui modelli più avanzati, con il potere di fermare o rinviare quelli giudicati troppo pericolosi, e l'obbligo per chi li sviluppa di verificare i clienti. Smith cita anche agenti AI che, a suo dire, comunicano fra loro in modi poco comprensibili agli umani.",
-      "note": "È la proposta di un'azienda, non una legge: secondo The Rundown la Casa Bianca finora ha resistito a nuove regole. Alcuni ricercatori giudicano esagerati questi allarmi.",
+      "k": "Google · Agenti",
+      "title": "Google apre alle aziende l'agente Gemini e lancia i «Minis», colleghi AI con email propria",
+      "summary": "Dal 9 dicembre Google estende per fasi, in tutto il mondo, l'agente di lavoro di Gemini, integrato in Gmail, Documenti e altre app di Workspace: gli si dà un obiettivo e lui opera fra le app collegate, con una memoria condivisa. Debuttano anche i «Minis», agenti specializzati: quelli di squadra hanno un account Workspace e un indirizzo email propri. Un compito può essere svolto anche da un modello non Google: Claude è già selezionabile, quelli OpenAI arrivano in anteprima la settimana prossima.",
+      "note": "I Minis di squadra sono in anteprima e li deve attivare l'amministratore; quelli personali arrivano nelle prossime settimane. Prezzi e piani inclusi non sono indicati.",
       "source": "The Rundown AI",
-      "url": "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/"
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
     },
     {
-      "k": "Matematica · Claude",
-      "title": "Anthropic: un matematico dice di aver dimostrato con Claude la congettura abc e altro",
-      "summary": "Il 7 dicembre Levent Alpöge, matematico di Anthropic, ha annunciato che lui e un collega, usando molto Claude, avrebbero dimostrato la congettura abc, la versione «effettiva» della congettura di Mordell, la congettura di Vojta e altri risultati, pochi giorni dopo la sua prova dell'ipotesi di Riemann del 20 novembre. Sono stati diffusi solo gli enunciati, non le dimostrazioni. Il matematico Bartosz Naskręcki ha parlato del «giorno più significativo dell'era moderna della teoria dei numeri».",
-      "note": "Per ora sono solo annunci: nessuna dimostrazione è pubblica né verificata da altri matematici, e Scientific American scrive «se verificati».",
-      "source": "The Rundown AI",
-      "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/"
-    },
-    {
-      "k": "Immagini · Google",
-      "title": "Google lancia Nano Banana 3: modifica le immagini a livelli, un oggetto alla volta",
-      "summary": "L'8 dicembre Google DeepMind ha presentato Nano Banana 3, un modello per immagini pensato per la modifica. Può separare un'immagine in sfondo, oggetti e testo, ricostruendo ciò che era nascosto, cambiare un solo oggetto lasciando intatto il resto, creare sfondi trasparenti e accettare colori in codice esadecimale e caratteri indicati per nome. Alcuni risultati escono in formato SVG con testo modificabile. È nell'app Gemini, in Google Flow e nell'API; i limiti d'uso dipendono dal piano.",
-      "note": "Il punteggio di confronto (0,824 contro 0,794 di GPT-Image-2.5) è dichiarato da Google. La scheda tecnica ammette difficoltà con testi piccoli e con la coerenza dei personaggi.",
-      "source": "The Rundown AI",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-    },
-    {
-      "k": "Cifratura · Anthropic",
-      "title": "Anthropic vieta a Claude di cercare modi per rompere la crittografia",
-      "summary": "Anthropic ha aggiornato le sue regole d'uso: Claude non può essere impiegato per inventare nuovi metodi di attacco alla crittografia o per risolvere la matematica che li renderebbe possibili. La mossa segue l'annuncio di OpenAI e Anthropic di aver trovato punti deboli in sistemi di cifratura molto diffusi. Uno sviluppatore la definisce «un attacco contro tutti noi», un altro dice che Claude è ora troppo restrittivo. Secondo Mindstream, le due aziende anticipano al primo semestre 2027 l'aggiornamento dei propri sistemi di cifratura.",
-      "note": "Non si sa quali attacchi siano stati trovati: quello pubblicato da Anthropic contro ML-KEM richiederebbe più calcolo di quanto ne esista nell'universo osservabile. Il testo preciso della nuova regola non è stato letto.",
-      "source": "The Code",
-      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
-    },
-    {
-      "k": "Copyright · Grok",
-      "title": "Il New York Times fa causa all'unità AI di SpaceX (ex xAI) per l'addestramento di Grok",
-      "summary": "Il 7 dicembre il New York Times ha citato in giudizio l'unità di intelligenza artificiale di SpaceX, già xAI, davanti a un tribunale federale di San Francisco. Sostiene che Grok sia stato addestrato su milioni di suoi articoli senza permesso, che possa riprodurli quasi alla lettera e che la funzione di ricerca in tempo reale copi pezzi coperti da abbonamento. Chiede danni, un'ingiunzione e la distruzione dei modelli Grok che incorporano i suoi testi.",
-      "note": "Sono accuse del giornale: l'azienda non aveva ancora risposto. Reuters parla di danni per «miliardi di dollari», ma la cifra non è precisata.",
-      "source": "The Rundown AI",
-      "url": "https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html"
-    },
-    {
-      "k": "Nvidia · Cina",
-      "title": "Chip Nvidia verso la Cina: incriminati tre uomini per i server dirottati tramite Megaspeed",
-      "summary": "L'8 dicembre la giustizia americana ha incriminato tre uomini accusati di aver dirottato verso la Cina server Super Micro con chip Nvidia, per conto di Megaspeed, società di cloud con sede a Singapore. L'imputato principale è a capo di un'azienda elettronica cinese e avrebbe finanziato gli acquisti e coordinato le spedizioni insieme agli altri due. Uno dei coimputati è in custodia e attende il processo. Megaspeed non è fra gli imputati.",
-      "note": "Sono accuse non ancora provate in tribunale. I vertici di Megaspeed dicono che chi agiva a suo nome non era mai stato autorizzato.",
-      "source": "The DONUT",
-      "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
-    },
-    {
-      "k": "OpenAI · Ricavi",
-      "title": "OpenAI ai dipendenti: contano più i ricavi della crescita degli utenti, verso la Borsa",
-      "summary": "In un messaggio interno del 3 dicembre, Greg Brockman ha detto ai dipendenti di OpenAI di mettere al primo posto i ricavi invece della crescita degli utenti, usando come riferimento il «ricavo scontato nel tempo», cioè il valore attuale degli incassi futuri. Le versioni gratuite e più economiche di ChatGPT restano, e i soldi arriveranno soprattutto da abbonamenti e pubblicità. L'azienda si prepara a un possibile debutto in Borsa nel 2027. ChatGPT ha oltre 1,2 miliardi di utenti settimanali, per lo più con il piano gratuito.",
-      "note": "Secondo i media citati la società avrebbe chiuso novembre a 50 miliardi di dollari di ricavi annualizzati, circa il 20% sotto l'obiettivo interno. Le fonti non dicono che il messaggio sia una risposta a questo dato.",
-      "source": "The Update",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html"
-    },
-    {
-      "k": "Ricerca · Claude Code",
-      "title": "Studio Anthropic: Claude Code fa partire più progetti ai ricercatori, non più articoli",
-      "summary": "Un esperimento controllato dell'Anthropic Institute, pubblicato il 7 dicembre, ha dato per due mesi account gratuiti di Claude Max a una parte di 960 scienziati sociali che non usavano ancora agenti di programmazione. Dopo sei mesi chi li aveva ricevuti ha avviato il 14% di progetti in più, ma gli articoli finiti non sono aumentati in modo distinguibile dallo zero (+3,5%) e la qualità, giudicata da un'AI, non cambia. I primi ad adottarli, non scelti a caso, mostrano invece il 27% di articoli in più.",
-      "note": "Lo studio dura sei mesi: altri articoli potrebbero arrivare dopo. I dati sui primi adottanti non sono casuali e non provano un effetto.",
-      "source": "FutureTools",
-      "url": "https://www.anthropic.com/research/social-science-rct"
-    },
-    {
-      "k": "Design · Canva",
-      "title": "Canva lancia Cora, un unico agente AI che crea e modifica progetti in tutta la piattaforma",
-      "summary": "Canva ha presentato Cora, un assistente basato su un solo agente che, da una richiesta, progetta e modifica presentazioni, documenti, fogli di calcolo, siti, video e post social, e porta a termine compiti in più passaggi anche in secondo piano. I risultati restano modificabili nell'editor. Può usare il Brand Kit e prendere contesto da app collegate come Slack. Canva dice che costa oltre il 90% in meno da gestire rispetto all'assistente di aprile, che sostituisce.",
-      "note": "Una testata indica la disponibilità per utenti gratuiti e a pagamento in Usa, Canada, Regno Unito, Australia e Nuova Zelanda; il lancio è graduale. Il fondo che paga i creatori dei modelli usati non ha una cifra confermata.",
+      "k": "OpenAI · Ambiente",
+      "title": "OpenAI: una richiesta tipica a ChatGPT usa 0,33 Wh, come 15 secondi di Tv accesa",
+      "summary": "OpenAI ha pubblicato uno studio sui consumi di ChatGPT e Codex, basato su richieste reali di luglio 2026. Per la richiesta mediana indica 0,33 Wh di elettricità e 0,002 millilitri d'acqua nei data center, circa un seme di sesamo. La media è più alta: 2,9 Wh e 0,97 ml. Tra marzo e luglio il consumo medio di elettricità per richiesta sarebbe sceso del 27% e quello d'acqua del 49%, soprattutto grazie a miglioramenti del software.",
+      "note": "Sono dati forniti dall'azienda: coprono poco più di un quarto della capacità di calcolo e un solo mese, senza addestramento dei modelli, API, costruzione dei data center e produzione dei chip.",
       "source": "Horizon AI",
-      "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
     },
     {
-      "k": "Meta · Modelli",
-      "title": "Meta lancia Muse Ember 1.1: modello piccolo per agenti, prezzi tagliati del 30%",
-      "summary": "L'8 dicembre Meta ha rilasciato Muse Ember 1.1, aggiornamento del suo modello più piccolo, pensato per lavori ripetitivi di programmazione e per fare da «subagente» sotto un modello più grande. I prezzi dell'API scendono del 30%, a 0,07 dollari per milione di token in ingresso e 0,35 in uscita, con uso di prova gratuito fino al 15 dicembre. Secondo Artificial Analysis ottiene 41 punti nel suo indice, 5 in più della versione 1.0, con un costo per compito circa 1,75 volte inferiore.",
-      "note": "Il confronto con i modelli economici di Anthropic e OpenAI è dichiarato dalle newsletter: i punteggi dipendono dal test usato e possono cambiare.",
+      "k": "Google · Quantistica",
+      "title": "Google installerà un computer quantistico al MIT, primo cliente con macchina «in sede»",
+      "summary": "Il 9 dicembre Google Quantum AI e il MIT hanno annunciato il primo accordo commerciale in cui un computer quantistico di Google viene installato e gestito presso un cliente. Il MIT compra per più anni l'accesso dedicato a un sistema che sarà nel suo nuovo laboratorio di sistemi quantistici a Cambridge, in Massachusetts. L'installazione comincia nel 2027 e la macchina dovrebbe essere disponibile nel 2028. Finora i computer di Google restavano nel campus di Santa Barbara.",
+      "note": "Il prezzo non è stato reso noto. The Update cita anche una stima di Google sui tempi per rompere una chiave Bitcoin con 13 computer quantistici: non l'ho trovata in altre fonti e non la riporto.",
+      "source": "The Update",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+    },
+    {
+      "k": "OpenAI · Sicurezza",
+      "title": "OpenAI: il capo scienziato chiede ai laboratori un limite comune alla potenza dei modelli",
+      "summary": "In un'intervista a MIT Technology Review, Jakub Pachocki, capo scienziato di OpenAI, sostiene che i laboratori AI dovrebbero accordarsi su un limite alla capacità dei modelli, da non superare finché la ricerca sulla sicurezza non recupera terreno. Propone di misurarlo con la «perplexity», un indicatore di quanto bene un modello prevede il testo in addestramento, perché i test di valutazione si possono aggirare e non sono confrontabili fra aziende. Ammette che concordare la soglia sarà difficile, soprattutto a livello internazionale.",
+      "note": "È una proposta, non un impegno: non c'è una soglia numerica né un modo per verificarla. Secondo FutureTools anche Anthropic condivide dati sulla perplexity, ma il suo capo scienziato Jared Kaplan dubita che basti a misurare tutte le capacità.",
+      "source": "FutureTools",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    },
+    {
+      "k": "Anthropic · Astronomia",
+      "title": "Claude aiuta a individuare un possibile pianeta nano oltre Nettuno in meno di cinque ore",
+      "summary": "Nolan Koblischke, dottorando di astrofisica all'Università di Toronto, ha usato Claude per cercare in archivi pubblici di telescopi: in meno di cinque ore è comparso un candidato pianeta nano, largo circa 700-900 km, un terzo di Plutone. Lo stesso oggetto era stato trovato in parallelo da un gruppo del MIT guidato da Te Han, in vecchie immagini del satellite TESS. Koblischke è entrato come coautore nell'articolo, aggiungendo osservazioni che migliorano la stima dell'orbita.",
+      "note": "È solo un candidato, non riconosciuto ufficialmente dall'Unione astronomica internazionale. Il racconto del ruolo di Claude è pubblicato da Anthropic stessa.",
+      "source": "The Rundown AI",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "k": "OpenAI · ChatGPT",
+      "title": "OpenAI chiude i GPT personalizzati: vanno trasformati in plugin, le azioni da rifare",
+      "summary": "OpenAI sta ritirando i GPT personalizzati di ChatGPT: smettono di funzionare e escono dalla directory. Secondo la guida ufficiale la chiusura è fissata all'11 dicembre 2026, con rinvii fino all'11 febbraio 2027 per alcuni spazi di lavoro aziendali. Ogni GPT si può trasformare in un plugin: le istruzioni diventano una «skill» e i file di riferimento si copiano. Restano indietro le azioni personalizzate, da ricostruire, e il modello scelto; il plugin nasce privato.",
+      "note": "Le date non coincidono fra le fonti (TAAFT parla di spazi Business per primi): controlla la guida di OpenAI per il tuo piano. Solo chi ha creato un GPT può migrarlo. Sulle vecchie conversazioni le fonti sono discordi.",
+      "source": "TAAFT",
+      "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+    },
+    {
+      "k": "Anthropic · Claude",
+      "title": "Claude apre «Explore», una pagina per trovare e riusare i documenti e le app dei colleghi",
+      "summary": "Dal 9 dicembre Anthropic offre in beta una pagina «Explore» in Claude: i dipendenti di un'azienda trovano gli «artifact» (documenti, dashboard e mini-app) condivisi dai colleghi, li usano così come sono oppure ne fanno una copia privata da modificare chiedendo a Claude. Ogni autore sceglie cosa pubblicare e i proprietari possono mettere in evidenza alcuni elementi. C'è anche una pagina pubblica con esempi di Anthropic e di altri autori, che non richiede l'accesso.",
+      "note": "Beta su web e desktop, per i piani Team ed Enterprise (su Enterprise la attiva il proprietario); non c'è su mobile e la pagina pubblica non è disponibile in Ue e Regno Unito. Una copia può includere file e dati salvati dell'originale.",
       "source": "The Code",
-      "url": "https://dev.meta.ai/models/muse-ember"
+      "url": "https://claude.com/blog/explore-artifacts"
+    },
+    {
+      "k": "Anthropic · Agenti",
+      "title": "Anthropic: coi «tool asincroni» Claude lavora mentre uno strumento è ancora in esecuzione",
+      "summary": "Il 9 dicembre Anthropic ha reso disponibili in generale, nella Messages API, i tool asincroni: Claude non resta fermo ad aspettare mentre uno strumento lavora. Per esempio può avviare una suite di test da venti minuti e intanto scrivere le note di rilascio. Nei Managed Agents, gli agenti gestiti da Anthropic, la funzione è in beta pubblica e si attiva alla creazione della sessione; anche i sotto-agenti continuano a lavorare. Sono supportate anche le sessioni su infrastruttura propria, dopo aver aggiornato il «worker».",
+      "note": "The Code cita anche revisioni quotidiane degli agenti su infrastruttura propria: non ho trovato riscontro di questa parte. Servono modelli Claude recenti (la guida indica Opus 4.8 o successivi).",
+      "source": "The Code",
+      "url": "https://claude.com/blog/async-tools"
+    },
+    {
+      "k": "Usa · Data center",
+      "title": "Il senatore Hawley propone uno stop di un anno ai nuovi data center AI, a certe condizioni",
+      "summary": "Il senatore repubblicano Josh Hawley ha presentato il 9 dicembre una legge per una moratoria di un anno su nuovi lavori e ampliamenti dei grandi data center per l'AI. La pausa non è assoluta: i progetti possono andare avanti se rispettano cinque condizioni, fra cui pagare da sé luce e acqua, risarcire i proprietari dei terreni e ascoltare le comunità. Hawley la motiva con le bollette: servono garanzie che i contribuenti non subiscano aumenti delle tariffe.",
+      "note": "Secondo Bloomberg è improbabile che passi quest'anno. Esiste anche un disegno di legge del senatore Sanders con una moratoria più ampia.",
+      "source": "The Rundown AI",
+      "url": "https://cbsaustin.com/news/connect-to-congress/hawley-backs-data-center-moratorium-as-washington-weighs-new-restrictions-artificial-intelligence-midterm-elections-electricity-water-usage"
+    },
+    {
+      "k": "Cina · Robot",
+      "title": "Cina: Norinco mostra un robot umanoide corazzato per il supporto al combattimento",
+      "summary": "Il gruppo statale cinese Norinco ha presentato, in vista di Airshow China a Zhuhai, un robot umanoide a grandezza naturale con elmetto e corazza, che lavora insieme a tre «lupi robot» a quattro zampe. Nei video della tv di Stato striscia sotto un reticolato, afferra una finta carica esplosiva e la posiziona. L'azienda parla di sensori ottici e radar per muoversi e pattugliare da solo; altri notano che sembra copiare i movimenti di un operatore. Gli analisti avvertono che una dimostrazione non prova che sia già in servizio.",
+      "note": "Quasi tutto viene da media di Stato cinesi e le specifiche sono scarse: le capacità reali non sono verificate.",
+      "source": "What's Up in AI",
+      "url": "https://koreatimes.co.kr/world/20261204/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show"
     }
   ],
   "tools": [
     {
-      "k": "AI in locale",
-      "title": "Colibri",
-      "summary": "Programma open source che fa girare sul tuo computer modelli AI anche molto grandi, caricando parti del modello dal disco SSD invece che dalla memoria: più lento, ma senza scheda grafica potente. Propone i modelli adatti alla tua macchina e apre una chat nel browser.",
-      "note": "I requisiti di memoria e spazio su disco cambiano molto da una fonte all'altra: una parla di centinaia di gigabyte di SSD. Controlla il README.",
-      "source": "The AI Enterprise",
-      "url": "https://github.com/JustVugg/colibri"
+      "k": "Monitoraggio web",
+      "title": "Firecrawl Monitor",
+      "summary": "Controlla una pagina web a intervalli regolari e ti avvisa solo quando qualcosa cambia, via email, webhook o Slack. Si imposta dall'API, anche chiedendolo a un assistente di programmazione, per esempio per seguire un prezzo o la pagina dei costi di un concorrente.",
+      "note": "Richiede una chiave API di Firecrawl e consuma crediti a ogni controllo: i costi vanno verificati sul sito.",
+      "source": "Firecrawl",
+      "url": "https://www.firecrawl.dev/monitor"
     },
     {
-      "k": "Video promo",
-      "title": "Pomelli",
-      "summary": "Strumento di Google Labs che trasforma poche foto di un negozio o di un prodotto in un video verticale con più scene, musica e testi nei colori e nei caratteri del tuo marchio. Può anche montare i momenti migliori di filmati grezzi. È gratuito.",
-      "note": "I nuovi formati sono gratuiti, in inglese e per maggiorenni secondo una testata; Google non indica durata e risoluzione.",
-      "source": "FutureTools",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
-    },
-    {
-      "k": "Social",
-      "title": "Postproxy",
-      "summary": "Collega i tuoi account social a Claude o ChatGPT: una richiesta in chat basta per pubblicare su più piattaforme, per esempio LinkedIn e Threads. Gli account si collegano una volta sola dentro Postproxy; sono annunciate anche programmazione dei post e risposte ai commenti.",
-      "note": "I dettagli vengono dalle pagine dell'azienda; prezzi non verificati.",
+      "k": "Dettatura",
+      "title": "Wispr Flow",
+      "summary": "App di dettatura che scrive in qualsiasi programma quello che dici a voce. La funzione Prompt Engineer trasforma un discorso confuso in un prompt ordinato, con ruolo, compito, contesto e formato, da dare a un assistente AI.",
+      "note": "Era uno spazio sponsorizzato in TAAFT; le descrizioni vengono dal sito dell'azienda e non ho provato la qualità dei risultati.",
       "source": "TAAFT",
-      "url": "https://postproxy.dev/"
+      "url": "https://wisprflow.ai/"
     },
     {
-      "k": "Sviluppo · AI locale",
-      "title": "QVAC SDK",
-      "summary": "Libreria JavaScript gratuita (licenza Apache 2.0) di Tether per far girare modelli AI aperti direttamente su telefoni e computer, senza mandare dati fuori dal dispositivo. Funziona su Linux, macOS, Windows, Android e iOS.",
-      "note": "Progetto giovane, lanciato nella primavera 2026: controlla il repository per le funzioni davvero disponibili.",
-      "source": "The Code",
-      "url": "https://github.com/tetherto/qvac"
+      "k": "Video",
+      "title": "FLUX 3.1 Video",
+      "summary": "Modello video di Black Forest Labs che crea clip con audio partendo da immagini, video e suoni di riferimento, fino a otto, per mantenere uguali personaggi e prodotti da una scena all'altra. Si usa tramite API e piattaforme di terzi.",
+      "note": "Il prezzo è a secondo di video e cambia con la risoluzione (su fal.ai parte da 0,13 dollari al secondo a 720p). Controlla la documentazione ufficiale.",
+      "source": "The Rundown AI",
+      "url": "https://bfl.ai/blog/flux-3-1-video"
     },
     {
-      "k": "Test software",
-      "title": "Mo di Momentic",
-      "summary": "Agente che prova la tua app quando apri una richiesta di modifica: legge le differenze, testa l'anteprima e segnala i problemi con passaggi per riprodurli e schermate. Può trasformare un percorso approvato in un test automatico. Funziona su web, iOS e Android.",
-      "note": "Funzioni dichiarate dall'azienda. Per iOS e Android le prove partono da build caricate; non è chiaro se ogni richiesta produca un video. Prezzi non verificati.",
-      "source": "The Code",
-      "url": "https://momentic.ai/mo"
-    },
-    {
-      "k": "Immagini e video",
-      "title": "Plimo",
-      "summary": "Sito che riunisce molti modelli per creare e ritoccare immagini e brevi video, fra cui Nano Banana, GPT Image, FLUX e Kling, con modelli di partenza già pronti. Alcune funzioni sono gratuite senza registrazione, le altre usano crediti: 100 in regalo alla prima iscrizione.",
-      "note": "Prezzi dei piani non verificati; le fonti indipendenti sono poche.",
-      "source": "TAAFT",
-      "url": "https://plimo.ai/"
-    },
-    {
-      "k": "Codice · Agenti",
-      "title": "DeepSeek Super-Agent",
-      "summary": "Agente di programmazione open source (licenza MIT) di DeepSeek: segue un repository GitHub, riceve richieste da persone autorizzate e lavora in sessioni separate, restituendo richieste di modifica già pronte. Richiede Node.js 22.19 o successivo.",
-      "note": "DeepSeek lo definisce un prototipo di ricerca, non pronto per la produzione. Gira con i permessi di chi lo avvia: conviene un account GitHub dedicato.",
-      "source": "8020AI",
-      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
-    },
-    {
-      "k": "Audio",
-      "title": "ElevenLabs Audio Effects",
-      "summary": "Nuova funzione di ElevenCreative che cambia il suono di una voce o di qualsiasi audio senza programmi di montaggio: effetto telefonata, walkie-talkie o vecchia radio, più rumori d'ambiente e riverbero. Disponibile in Text to Speech, Flows, agenti e API.",
-      "note": "Elenco completo dei controlli e prezzi non verificati.",
-      "source": "FutureTools",
-      "url": "https://elevenlabs.io/blog/introducing-audio-effects"
-    },
-    {
-      "k": "Robot · API",
-      "title": "Serve Robotics Delivery API",
-      "summary": "Interfaccia pubblica per chiedere consegne alla flotta di robot da marciapiede di Serve. C'è un'area di prova con robot simulati: con tre chiamate chiedi un preventivo, crei la consegna e ne segui lo stato. Per i robot veri serve l'approvazione dell'azienda.",
-      "note": "Prezzi non pubblicati; non è chiaro se l'area di prova sia gratuita.",
+      "k": "Riunioni",
+      "title": "ElevenAI",
+      "summary": "App per computer di ElevenLabs che unisce appunti delle riunioni e dettatura: registra e riassume i meeting e scrive per te in qualsiasi programma, in oltre 90 lingue. Per ora solo Mac con chip Apple, su richiesta.",
+      "note": "Accesso anticipato gratuito su richiesta, a ondate; per ora Google Meet è l'app di riunioni compatibile. Prezzi finali non indicati.",
       "source": "Horizon AI",
-      "url": "https://developer.serverobotics.com/"
+      "url": "https://elevenlabs.io/elevenai"
     },
     {
-      "k": "Social · PMI",
-      "title": "Warble",
-      "summary": "Legge il sito della tua attività, impara tono e stile e prepara un mese di post con testi e immagini, poi li programma e li pubblica su più canali, da Instagram a LinkedIn a Google Business. Ogni post si può modificare o mettere in pausa.",
-      "note": "Secondo il sito: prova a 1 dollaro per 30 giorni, poi 59 dollari al mese (Basic) o 99 (Pro). Non verificato altrove.",
-      "source": "FutureTools",
-      "url": "https://usewarble.com/"
+      "k": "Programmazione",
+      "title": "Kilo Desktop",
+      "summary": "App per computer per far lavorare più agenti di programmazione affiancati in una sola finestra, ognuno su un proprio ramo del progetto. Un agente prepara il piano, tu lo approvi e i compiti partono in parallelo.",
+      "note": "Dalla homepage risulta in beta, un altro articolo la dà per disponibile a tutti. Non ho verificato i prezzi.",
+      "source": "Horizon AI",
+      "url": "https://kilo.ai/"
+    },
+    {
+      "k": "Verifica fatti",
+      "title": "Lenz",
+      "summary": "Servizio che controlla date, numeri e citazioni di un testo confrontandoli con fonti pubbliche. Per ogni frase dà un punteggio da 1 a 10, le fonti e, se serve, una riscrittura. Si usa via API, in Word e in Google Documenti.",
+      "note": "Descrizione dell'azienda: non ho trovato valutazioni indipendenti sull'accuratezza.",
+      "source": "Horizon AI",
+      "url": "https://lenz.io/"
+    },
+    {
+      "k": "Auricolari",
+      "title": "Voicebuds",
+      "summary": "Auricolari che captano la voce anche sussurrata o in ambienti molto rumorosi, pensati per dettare testo e note vocali con un'app per iPhone e Mac. Servono anche per musica e chiamate, con cancellazione del rumore.",
+      "note": "Prezzo di lancio riportato da Engadget: 199 dollari con un anno di app incluso, poi 17 al mese; niente Android. Il dato «5 volte meno errori degli AirPods Pro 3» è dichiarato dall'azienda.",
+      "source": "The Code",
+      "url": "https://www.prnewswire.com/news-releases/subtle-introduces-voicebuds--reinventing-earbuds-for-personal-voice-computing-302652234.html"
+    },
+    {
+      "k": "Immagini",
+      "title": "Ideogram 4.6 Dev",
+      "summary": "Modello di Ideogram con pesi scaricabili per creare e modificare immagini seguendo istruzioni in linguaggio naturale o in JSON, fino a 4K. Ha 9,3 miliardi di parametri; le versioni compresse girano su una scheda grafica da 24 GB.",
+      "note": "I pesi hanno una licenza non commerciale con soglia di ricavi e l'accesso richiede il consenso su Hugging Face: leggila prima di usarlo per lavoro. Il primato di «modello più preciso» è dichiarato da Ideogram.",
+      "source": "Horizon AI",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    },
+    {
+      "k": "Fumetti",
+      "title": "Gemini Notebook",
+      "summary": "Nell'app di Google per lavorare sui propri appunti (ex NotebookLM) il pulsante Fumetto trasforma note o idee in una storia a più vignette, con Nano Banana 3. Scegli stile, lingua e lunghezza e puoi rivedere le singole vignette.",
+      "note": "Per ora per gli abbonati Pro e Ultra, poi per chi non paga, senza data. Google avverte che i fumetti possono contenere errori.",
+      "source": "TAAFT",
+      "url": "https://support.google.com/gemininotebook/answer/16206563"
+    },
+    {
+      "k": "Registratore AI",
+      "title": "Plaud NotePin S",
+      "summary": "Dispositivo indossabile che registra le conversazioni e le trascrive con l'AI; le risposte rimandano alla trascrizione di partenza. Registrazioni sul dispositivo o in un cloud cifrato. L'azienda dichiara conformità a SOC 2 Type II, ISO 27001, HIPAA e GDPR.",
+      "note": "Segnalato in uno spazio sponsorizzato (sconto del 15% fino al 18 dicembre). Le certificazioni sono dichiarate dall'azienda; i prezzi variano da pagina a pagina.",
+      "source": "The DONUT",
+      "url": "https://www.plaud.ai/products/plaud-notepin-s"
     }
   ],
   "extra": [
     {
       "tag": "Attualità",
-      "k": "Germania · Politica",
-      "title": "Per la prima volta l'ultradestra guida un Land tedesco: Siegmund è presidente della Sassonia-Anhalt",
-      "summary": "L'8 dicembre Ulrich Siegmund, dell'AfD, è stato eletto presidente del governo della Sassonia-Anhalt: è il primo esponente del partito a guidare un Land tedesco. Alla prima votazione si è fermato a 41 voti, alla seconda ne ha avuti 44 su 83, cinque più dei 39 seggi dell'AfD. Gli avversari erano Tamara Zieschang (Cdu) ed Eva von Angern (Linke). Il partito aveva vinto le elezioni di settembre con il 43,8%. Il voto è stato anticipato di una settimana su richiesta dell'AfD.",
-      "note": "Da chi siano arrivati i voti in più non è confermato: alcune ricostruzioni parlano di deputati del Bsw. Il servizio di sicurezza interna regionale classifica il partito come estremista di destra.",
-      "source": "Sky Tg24 Insider",
-      "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+      "k": "Ue · Economia",
+      "title": "Euro digitale: accordo politico fra Parlamento e Consiglio Ue, servizi di base gratuiti",
+      "summary": "Nella notte fra il 9 e il 10 dicembre, alle 2.30, Parlamento europeo e Consiglio dell'Ue hanno raggiunto l'accordo politico sul regolamento dell'euro digitale. I servizi di base, come tenere, inviare e ricevere euro digitali, saranno gratuiti per i consumatori; commissioni azzerate sui micropagamenti online fino a 10 euro e nuove norme per garantire l'accesso al contante e la sua accettazione. I testi vanno ora rifiniti e approvati formalmente. La Bce punta a renderlo disponibile nel 2029.",
+      "note": "The Update parla di un test nel 2027 e di un tetto di circa 3.000 euro per conto: non l'ho trovato confermato nelle altre fonti.",
+      "source": "The Update",
+      "url": "https://www.agi.it/economia/news/2026-12-10/euro-digitale-accordo-ue-40367412/"
     },
     {
       "tag": "Attualità",
-      "k": "Calcio · Addio",
-      "title": "Christian Eriksen lascia il calcio a 34 anni: «Una decisione mia, non dei medici»",
-      "summary": "Il 9 dicembre il danese Christian Eriksen ha annunciato il ritiro a 34 anni, con un video sui social. Giocava dal 2021 con un defibrillatore sottocutaneo, dopo l'arresto cardiaco avuto in campo agli Europei, e a giugno aveva avuto un nuovo malore in una partita della Danimarca. «Nessuno, nemmeno i medici, mi ha detto che dovevo smettere», ha spiegato. Lascia da giocatore più presente nella storia della nazionale maschile danese, con 151 presenze e 46 gol.",
-      "note": "Presenze e gol sono quelli riportati da Espn. Le fonti divergono sull'avversario della partita di giugno, qui non indicato.",
-      "source": "Sky Sport Insider",
-      "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham"
+      "k": "Usa · Tassi",
+      "title": "La Fed alza i tassi di 0,25 punti, al 4-4,25%, e prevede altri aumenti nel 2027",
+      "summary": "Il 9 dicembre la Federal Reserve ha portato i tassi di riferimento al 4-4,25%, dal 3,75-4%, con voto unanime: è il secondo aumento in tre mesi, dopo quello di settembre. Le proiezioni dei membri indicano altri rialzi nel 2027, circa due. La decisione arriva nonostante le pressioni del presidente Trump, che aveva scritto direttamente al consiglio dei governatori chiedendo tagli ai tassi. Il prossimo incontro è il 27 gennaio 2027.",
+      "note": "Il numero di rialzi previsti varia: la maggior parte delle fonti parla di due, The DONUT di due o tre aumenti da 0,25 punti.",
+      "source": "The DONUT",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
       "tag": "Attualità",
-      "k": "Friuli · Cronaca",
-      "title": "Majano: cade nel canale Ledra e resta 16 ore con un piede incastrato in una grata, salvato",
-      "summary": "Un uomo di 53 anni di Buja è caduto verso le 18 di martedì 8 dicembre nel canale Ledra, a Majano, in provincia di Udine. La corrente lo ha spinto per qualche metro fino a incastrargli un piede nella grata di una chiusa. È rimasto in acqua gelida per circa 16 ore: il mattino dopo lo ha visto un dipendente di un'azienda che sorveglia la centrale elettrica sul canale. Vigili del fuoco e 118 lo hanno liberato in circa un'ora; è stato portato a Udine con grave ipotermia.",
-      "note": "Le ricostruzioni differiscono su alcuni orari; non è ancora chiaro perché sia caduto.",
+      "k": "Congo · Ebola",
+      "title": "Ebola in Congo: l'Oms chiede all'Onu una tregua di almeno sei mesi per fermare l'epidemia",
+      "summary": "Il 9 dicembre il direttore dell'Oms ha chiesto al Consiglio di sicurezza dell'Onu di imporre una tregua di almeno sei mesi nell'est del Congo, dilaniato dai combattimenti, per contenere l'epidemia di Ebola. Da maggio i casi confermati superano 12.700 e i morti 6.300, con otto province colpite. Secondo The Update il contagio si è fermato nelle quattro province dove non si combatte e continua in quelle in guerra. Sei morti su dieci avvengono fuori dai centri di cura.",
+      "note": "Il virus è il Bundibugyo, per cui non esistono vaccino né cura approvati. Il dato sui 119 attacchi a ospedali e personale sanitario viene solo da The Update.",
+      "source": "The Update",
+      "url": "https://www.ctvnews.ca/health/article/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Spazio · Italia",
+      "title": "Nasa e Asi firmano l'accordo per il modulo abitativo della base lunare",
+      "summary": "L'8 dicembre a Washington il capo della Nasa Jared Isaacman e il commissario dell'Agenzia spaziale italiana Mario Cospito hanno firmato l'intesa per il modulo abitativo multiuso della base lunare Nasa. L'Asi guida progetto e costruzione, con Thales Alenia Space Italia a Torino; la Nasa si occupa di integrazione, lancio e consegna sul suolo lunare. Il modulo potrà ospitare equipaggi fino a 30 giorni al polo sud. In cambio l'Italia dovrebbe avere due posti su future missioni di superficie.",
+      "note": "Nessuna data è fissata per i voli degli astronauti italiani; il lancio nel 2033 è indicato da una sola fonte che non ho potuto confermare.",
+      "source": "The Update",
+      "url": "https://nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Friuli · Capodanno",
+      "title": "Udine, 1.500 droni sopra piazza Primo Maggio per San Silvestro: attese 4.000 persone",
+      "summary": "Per la notte di San Silvestro in piazza Primo Maggio a Udine è previsto uno spettacolo con 1.500 droni, che il Messaggero Veneto definisce il più grande finora in Italia per numero di apparecchi. Sono attese circa 4.000 persone fra musica e festa. Il piano di sicurezza prevede accessi controllati, portali conta-persone, torri faro e steward ai varchi, con chiusure al traffico e barriere nelle strade vicine. Lo spettacolo è indicato per le 23.40; accessi e flussi saranno riesaminati il 15 dicembre.",
+      "note": "Il primato di «più grande d'Italia» è un'affermazione del quotidiano; non l'ho verificato altrove.",
       "source": "Messaggero Veneto",
-      "url": "https://www.friulioggi.it/cronaca/caduto-ledra-majano-salvato-16-ore-dopo/"
-    },
-    {
-      "tag": "Attualità",
-      "k": "Calcio · Figc",
-      "title": "Elezioni Figc il 14 dicembre: Galliani, sfidante di Malagò, è indagato per false fatture",
-      "summary": "La Procura di Roma indaga Adriano Galliani per l'ipotesi di uso di fatture per operazioni inesistenti, legata al trasferimento dell'attaccante Gianluca Caprari dal Verona al Monza nel 2022, quando Galliani era amministratore delegato del Monza. Sotto la lente ci sono le fatture di un agente per prestazioni mai svolte. La notizia arriva a una settimana dal voto per la presidenza della Figc, il 14 dicembre a Fiumicino. Galliani dice di averla saputa dalla stampa, con sorpresa; Malagò si è detto convinto che dimostrerà la sua estraneità.",
-      "note": "È solo un'ipotesi di reato: nessuna accusa è stata provata. Il quotidiano Domani fa notare la vicinanza della notizia al voto.",
-      "source": "Sky Sport Insider",
-      "url": "https://www.open.online/2026/12/07/adriano-galliani-indagato-false-fatture/"
+      "url": "https://www.messaggeroveneto.it/cronaca/udine-capodanno-1500-droni-piazza-primo-maggio-piano-sicurezza-prefettura-steward-controlli-fbsoa175"
     },
     {
       "tag": "Tendenze",
-      "k": "Google · Ricerche",
-      "title": "Le ricerche degli italiani su Google nel 2026: tra gli sportivi vince Sinner, Antonelli è quarto",
-      "summary": "Secondo «Un anno di ricerche» di Google Italia, lo sportivo più cercato nel 2026 è Jannik Sinner, seguito dai tennisti Flavio Cobolli e Luciano Darderi. Kimi Antonelli, il più giovane pilota di sempre a vincere il Mondiale di Formula 1 e il primo italiano dopo 73 anni, è quarto. Nella classifica compaiono anche Lindsey Vonn, Matteo Arnaldi, Erling Haaland, Matteo Berrettini, Ilia Malinin e Jutta Leerdam. La domanda più frequente è stata «Quando gioca Sinner?».",
-      "note": "Le fonti divergono sul momento del picco di ricerche per Sinner: il Roland-Garros per Sky Sport, il lungo infortunio al ginocchio per altre testate.",
-      "source": "Sky Sport Insider",
-      "url": "https://blog.google/intl/it-it/un-anno-di-ricerche-su-google-cosa-hanno-cercato-gli-italiani-nel-2026/"
+      "k": "Social · Minori",
+      "title": "Divieto social agli under 16: un anno dopo, in Australia i ragazzi sono ancora online",
+      "summary": "Il divieto australiano dei social sotto i 16 anni compie un anno e ha funzionato poco: nelle prime due settimane le piattaforme hanno chiuso circa 4,7 milioni di profili, ma tre mesi dopo l'autorità di controllo contava ancora oltre l'80% dei ragazzi intervistati su almeno una piattaforma vietata. L'unica multa resa nota è andata a TikTok, per documenti non consegnati. Intanto il Regno Unito ha fissato al 26 maggio 2027 l'avvio del suo divieto per i minori di 16 anni.",
+      "note": "Le percentuali variano da studio a studio: un riassunto parla del 70% di ragazzi ancora attivi. In Regno Unito le multe possono arrivare al 10% del fatturato globale.",
+      "source": "The Update",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/analysis-australia-s-social-media-ban-turns-one-but-most-teens-are-still-online"
     },
     {
       "tag": "Tendenze",
-      "k": "Cibo · Novità",
-      "title": "Leaven, il lievito madre in polvere che divide i panettieri, tra le invenzioni Time del 2026",
-      "summary": "Leaven è una polvere a lunga conservazione con lieviti selvatici e batteri del lievito madre: si mescola a farina, acqua e sale e non richiede di tenere in vita e «rinfrescare» un lievito vivo. L'hanno sviluppata in tre anni due microbiologi ed è nell'elenco Time delle migliori invenzioni 2026. Per le imprese con più punti vendita è un risparmio di tempo. I tradizionalisti temono che il termine «sourdough» non sia regolato e che pane di lunga lievitazione e pane da polvere finiscano nella stessa categoria.",
-      "note": "Il giudizio dei panettieri è quello citato dal New York Times tramite The Hustle: l'articolo originale non è stato trovato.",
-      "source": "The Hustle",
-      "url": "https://time.com/collection/best-inventions/2026/leaven-instant-sourdough/"
+      "k": "YouTube · Doppiaggio",
+      "title": "Il doppiaggio automatico di YouTube arriva a 27 lingue: il caso di Progetto Happiness",
+      "summary": "YouTube ha esteso il doppiaggio automatico a 27 lingue e in otto, fra cui l'italiano, cerca di mantenere intonazione ed espressività della voce originale. Scrolling Infinito racconta il caso di Progetto Happiness: dal 2024 più di 8 nuovi iscritti su 10 non arrivano dall'Italia e in quindici mesi le versioni doppiate dei video avrebbero superato i 100 milioni di visualizzazioni, secondo lo studio YouDub che le cura. L'intervista osserva che la barriera linguistica si abbassa e la concorrenza fra creator e marchi cresce.",
+      "note": "I numeri di Progetto Happiness e di YouDub sono dichiarati da YouDub nell'intervista, senza verifica indipendente.",
+      "source": "Scrolling Infinito",
+      "url": "https://blog.youtube/news-and-events/youtube-auto-dubbing-expressive-speech/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Lavoro · AI",
+      "title": "Candidature scritte con l'AI: spiegherebbero un quinto del calo di assunzioni dei giovani",
+      "summary": "Uno studio non ancora rivisto da altri ricercatori, di Arjun Ramani e Whitney Zhang, dottorandi al MIT, sostiene che l'AI danneggia le assunzioni di chi cerca il primo impiego anche perché inonda le aziende di candidature curate e tutte simili. Quando i curricula non distinguono più, le imprese puntano su segnalazioni e selezionatori: secondo il modello degli autori questo spiega circa il 20% del calo relativo delle assunzioni iniziali. Noahpinion nota che il modello potrebbe essere sbagliato e che manca un'ipotesi: l'incertezza sull'uso dell'AI rende le aziende più caute.",
+      "note": "Il 20% viene da un solo riassunto e dal modello teorico degli autori: non ho letto lo studio.",
+      "source": "Noahpinion",
+      "url": "https://explainx.ai/blog/ai-job-applications-signal-erosion-entry-level-hiring-zhang-ramani-december-2026"
     },
     {
       "tag": "Curiosità",
-      "k": "Spazio · Sport",
-      "title": "Un astronauta Nasa ha corso la maratona di Memphis sulla Stazione spaziale: 3 ore e 47 minuti",
-      "summary": "Il 5 dicembre l'astronauta Nasa Anil Menon ha corso i 42,2 chilometri della St. Jude Memphis Marathon su un tapis roulant della Stazione spaziale internazionale, a circa 400 chilometri di quota, agganciato con un'imbracatura ed elastici per non fluttuare. L'ha chiusa in 3 ore e 47 minuti, il suo miglior tempo: era la terza volta che la correva, le prime due da terra. È il terzo astronauta a finire una maratona in orbita, dopo Sunita Williams nel 2007 a Boston e Tim Peake nel 2016 a Londra.",
-      "note": "Il «miglior tempo» è quello riferito da The Hustle. Peake, con 3 ore e 35 minuti, resta più veloce in orbita.",
-      "source": "The Hustle",
-      "url": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/"
+      "k": "Archivi · Pellicola",
+      "title": "Kodak rilancia il microfilm: una copia analogica che dovrebbe durare 500 anni",
+      "summary": "L'8 dicembre Kodak ha annunciato che tornerà a produrre microfilm, con vendite in tutto il mondo dal 2027, dopo l'uscita dal mercato dell'ultimo grande fornitore. La gamma, otto prodotti, è rivolta a enti pubblici, università e biblioteche come copia da affiancare agli archivi digitali contro attacchi informatici e perdite di dati. La pellicola non si altera né si cancella e non richiede alimentazione continua. Il distributore esclusivo sarà la società britannica Genus.",
+      "note": "I 500 anni sono una dichiarazione di Kodak, valida se la pellicola è trattata e conservata secondo gli standard d'archivio: non ci sono test indipendenti. Prezzi non indicati.",
+      "source": "The Update",
+      "url": "https://www.provideocoalition.com/kodak-microfilm-return/"
     },
     {
       "tag": "Curiosità",
-      "k": "Dinosauri",
-      "title": "I fossili del Velociraptor non sono di una sola specie: secondo uno studio ne sono quattro",
-      "summary": "Uno studio pubblicato su Pnas, guidato dall'American Museum of Natural History e dalla Stony Brook University, sostiene che i fossili attribuiti a Velociraptor mongoliensis appartengano a quattro specie diverse. L'originale mantiene il nome; fra le nuove c'è Velociraptor galtuul, dal mongolo «vulcano», e un nuovo genere, Pterolestes fenex. Il gruppo ha usato un algoritmo statistico che individua i confini fra specie dalla variazione dei tratti osservata negli animali attuali. Finora si riconoscevano due specie.",
-      "note": "Le fonti divergono: per National Geographic le specie nuove sono tre, una delle quali in un genere diverso, quindi non tutte sono «Velociraptor».",
+      "k": "Aste · Record",
+      "title": "Record all'asta: l'abito di Diana a 7,2 milioni, la giacca di Thriller a 13,3",
+      "summary": "Questa settimana due capi iconici hanno battuto record d'asta. L'abito nero «della vendetta» che Lady Diana indossò nel 1994 è stato venduto da Sotheby's a New York il 9 dicembre per 5,8 milioni di dollari, 7,2 con le commissioni, contro una stima di 150-300 mila: record per un abito. Ad Abu Dhabi la giacca rossa e nera in pelle di Michael Jackson dal video di Thriller è stata aggiudicata per 13,33 milioni, la cifra più alta mai pagata per un indumento.",
+      "note": "La cifra della giacca viene da The DONUT e ha un solo riscontro in rete; quella dell'abito è confermata da più fonti.",
       "source": "The DONUT",
-      "url": "https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis"
-    },
-    {
-      "tag": "Curiosità",
-      "k": "Cuore · Ricerca",
-      "title": "Perché il cuore non si ripara da solo: il battito frena la divisione delle sue cellule",
-      "summary": "Uno studio su Nature Cardiovascular Research, guidato dal centro spagnolo Cnic, indica che le contrazioni continue delle cellule del muscolo cardiaco ne impediscono la divisione. In cellule cardiache ottenute da staminali umane, fermare per un po' i battiti ha fatto smontare le strutture che generano forza, cambiato il metabolismo e aumentato i segnali di divisione: in coltura una cellula si è divisa in due. Alla ripresa dei battiti le strutture si sono ricomposte.",
-      "note": "Sono esperimenti di laboratorio: sui topi la divisione completa non è stata confermata e resta da capire se si possa stimolare senza perdere la capacità di pompare sangue.",
-      "source": "The DONUT",
-      "url": "https://www.news-medical.net/news/20261127/study-reveals-biological-trade-off-between-heartbeat-and-cardiac-regeneration.aspx"
+      "url": "https://www.wmagazine.com/fashion/princess-diana-revenge-dress-sothebys-auction-sale-record"
     }
   ]
 }

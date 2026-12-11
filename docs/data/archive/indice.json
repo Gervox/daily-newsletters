@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "edition": "mattina",
+      "titles": [
+        "Google apre alle aziende l'agente Gemini e lancia i «Minis», colleghi AI con email propria",
+        "OpenAI: una richiesta tipica a ChatGPT usa 0,33 Wh, come 15 secondi di Tv accesa",
+        "Google installerà un computer quantistico al MIT, primo cliente con macchina «in sede»"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "edition": "mattina",
       "titles": [
