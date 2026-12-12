@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "edition": "mattina",
+      "titles": [
+        "TIME sceglie Dario Amodei, capo di Anthropic, come Persona dell'anno 2026",
+        "Claude Duet esce dall'anteprima: via la lista d'attesa in oltre 150 Paesi",
+        "Attacchi con l'AI colpiscono i sussidi di disoccupazione in almeno 17 Stati Usa"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "edition": "mattina",
       "titles": [
