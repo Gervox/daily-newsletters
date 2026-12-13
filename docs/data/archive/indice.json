@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-13",
+      "edition": "mattina",
+      "titles": [
+        "OpenAI lancia GPT-6.3 Astra: capisce audio e video e può lavorare fino a 24 ore",
+        "Meta mostra un'AI che ricostruisce un film dall'attività cerebrale di chi lo guarda",
+        "Google mette in vendita gli occhiali con Gemini: da 395 dollari, senza schermo"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "edition": "mattina",
       "titles": [

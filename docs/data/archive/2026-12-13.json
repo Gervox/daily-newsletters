@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-13",
+  "edition": "mattina",
+  "newsletters": 34,
+  "news": [
+    {
+      "k": "OpenAI · Modelli",
+      "title": "OpenAI lancia GPT-6.3 Astra: capisce audio e video e può lavorare fino a 24 ore",
+      "summary": "L'11 dicembre OpenAI ha rilasciato GPT-6.3 Astra, il suo nuovo modello di punta, in ChatGPT e Codex per i piani a pagamento e nell'API. Ascolta e guarda audio e video direttamente, senza passare da una trascrizione, e ha una «modalità persistente» che lavora da sola per ore, secondo alcune testate fino a 24. Nelle prove di OpenAI batte Claude Fable 5.2 in 7 test su 9. I prezzi dell'API non cambiano.",
+      "note": "I confronti con Claude vengono dalla tabella di OpenAI: nell'indice di Artificial Analysis resta avanti Claude Fable 5.2, di un solo punto (64,8 contro 64,0).",
+      "source": "There's An AI For That",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "k": "Meta · Ricerca",
+      "title": "Meta mostra un'AI che ricostruisce un film dall'attività cerebrale di chi lo guarda",
+      "summary": "Il laboratorio di Meta guidato da Alexandr Wang ha presentato Brain Perception Decoder: una persona guarda un film dentro un tomografo a risonanza magnetica e il modello ricostruisce, da 30 secondi di segnali del cervello, un video, la colonna sonora e i dialoghi. Non legge i pensieri: lavora solo su ciò che la persona sta guardando, con il suo consenso, e ogni volontario richiede una versione dedicata del modello.",
+      "note": "Il modello è stato addestrato su quattro volontari e per ora manca una revisione scientifica indipendente: le fonti sono i post dei ricercatori di Meta e le cronache che li riprendono.",
+      "source": "Beyond Intelligence",
+      "url": "https://officechai.com/ai/metas-brain-perception-decoder-reconstructs-movies-people-watched-from-their-fmri-scans-video-sound-and-dialogue-together/"
+    },
+    {
+      "k": "Google · Occhiali",
+      "title": "Google mette in vendita gli occhiali con Gemini: da 395 dollari, senza schermo",
+      "summary": "Dal 10 dicembre si possono comprare online e nei negozi Warby Parker e Gentle Monster gli occhiali con Gemini sviluppati con Google. Non hanno schermo: hanno fotocamera, microfono e un altoparlante vicino all'orecchio con cui Gemini risponde su ciò che si sta guardando. Un led si accende quando si scatta una foto o si registra un video. I prezzi partono da 395 dollari per Warby Parker e da 449 per Gentle Monster.",
+      "note": "La vendita riguarda per ora Stati Uniti e Corea del Sud, con account Google di quei Paesi e maggiorenni: non risulta una vendita in Italia. Il prezzo base comprende lenti senza gradazione.",
+      "source": "There's An AI For That",
+      "url": "https://digitaltrends.com/wearables/googles-ai-smart-glasses-are-now-on-sale-and-they-can-do-a-lot-more-than-take-photos"
+    },
+    {
+      "k": "Studi · Scuola",
+      "title": "Andrew Ng: i chatbot AI fanno imparare meno, serve un'AI pensata per insegnare",
+      "summary": "Nella lettera settimanale su The Batch, Andrew Ng, tra i nomi più noti dell'AI, sostiene che i chatbot attuali sono progettati per fare il lavoro al posto nostro e quindi fanno imparare meno. Cita uno studio dell'Università della Pennsylvania: gli studenti che usavano GPT-4 risolvevano il 48% di esercizi in più, ma all'esame senza chatbot hanno ottenuto risultati inferiori del 17%. Ng dice che lavora a un'AI fatta per aiutare a imparare.",
+      "note": "Ng guida LearnVector, una startup sull'apprendimento con l'AI, quindi ha un interesse nella tesi. Lo studio citato riguarda circa 1.000 liceali in Turchia nell'anno scolastico 2023-24.",
+      "source": "The Batch",
+      "url": "https://www.deeplearning.ai/the-batch/issue-383/"
+    },
+    {
+      "k": "Usa · Regole",
+      "title": "Usa: legge proposta per registrare chi scarica certi modelli AI su Hugging Face e GitHub",
+      "summary": "Il 9 dicembre i deputati americani Josh Gottheimer (democratico) e John Moolenaar (repubblicano) hanno presentato il TRACE Act. Le piattaforme come Hugging Face e GitHub dovrebbero verificare l'identità e registrare chi carica o scarica certi modelli AI, agenti e strumenti di hacking, in particolare quelli sviluppati da avversari stranieri come la Cina. Il testo è stato assegnato alla commissione Energia e Commercio della Camera.",
+      "note": "È solo una proposta, senza udienze né voti. Le fonti divergono sul perimetro dei modelli coinvolti e sulle multe previste, e non ho trovato il testo di legge.",
+      "source": "What's Up in AI",
+      "url": "https://idtechwire.com/trace-act-would-require-ai-model-platforms-to-collect-ids-from-uploaders-and-register-downloaders/"
+    },
+    {
+      "k": "Auto · AI",
+      "title": "Rivian svela D2, robotaxi per Uber dal 2028; Claude arriverà nell'assistente di bordo",
+      "summary": "Il 9 dicembre Rivian ha mostrato D2, un robotaxi basato sul suo SUV R2 che entrerà nella rete Uber nel 2028, con San Francisco e Miami come prime città. Alla stessa presentazione ha annunciato che l'assistente vocale delle sue auto userà Claude, mostrato sul palco mentre legge un canale Slack e prepara un messaggio, e le voci di OpenAI dal 2027. Sulle auto attuali parte anche Point to Point, guida verso un indirizzo con il conducente che sorveglia.",
+      "note": "Per Claude non c'è una data né dettagli su modello, costi e auto interessate: è un'anteprima, non una funzione già attiva.",
+      "source": "FutureTools",
+      "url": "https://stories.rivian.com/rivian-autonomy-ai-day"
+    },
+    {
+      "k": "Startup · Video AI",
+      "title": "Perfect, startup di 61 giorni, raccoglie 70 milioni per un feed di video creati dall'AI",
+      "summary": "Perfect, startup di San Francisco, ha annunciato l'8 dicembre un finanziamento iniziale da 70 milioni di dollari guidato da Index Ventures, con Sequoia e il fondo di OpenAI. Il prodotto è un feed di video generati sul momento per ogni spettatore, che cambiano a ogni tocco, scorrimento e pausa. Il primo uso è lo shopping: un venditore virtuale mostra il prodotto e risponde alle domande.",
+      "note": "Il progetto ha ricevuto molte critiche su X, difeso da alcuni investitori. L'elenco completo degli investitori e la valutazione non risultano dichiarati.",
+      "source": "Beyond Intelligence",
+      "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/"
+    },
+    {
+      "k": "OpenAI · Auto",
+      "title": "Agenti OpenAI riprogettano la Mazda CX-5: in simulazione l'attrito dell'aria cala del 9,3%",
+      "summary": "OpenAI ha pubblicato i primi risultati del lavoro con Mazda. Sedici agenti AI, divisi in quattro squadre da quattro, hanno esplorato oltre mille forme della Mazda CX-5 in poche ore: la migliore ha ridotto del 9,3% la resistenza all'aria in una simulazione. Hanno ridisegnato anche la struttura che si deforma negli urti, che in simulazione assorbe quasi il doppio dell'energia pesando meno.",
+      "note": "Tutto è in simulazione: nessuna prova in galleria del vento né prototipo. Una prima modifica al muso peggiorava il risultato complessivo, e OpenAI avverte che gli agenti possono sfruttare gli errori del modello di previsione.",
+      "source": "There's An AI For That",
+      "url": "https://thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation"
+    },
+    {
+      "k": "Startup · Ricerca",
+      "title": "Exa, il motore di ricerca per agenti AI, raccoglie 500 milioni a 7 miliardi di valutazione",
+      "summary": "Il 9 dicembre Exa ha annunciato un round Serie D da 500 milioni di dollari guidato da Menlo Ventures, con una valutazione di 7 miliardi: circa il triplo dei 2,2 miliardi di sette mesi fa. Exa costruisce un motore di ricerca pensato per essere usato dagli agenti AI invece che dalle persone. Secondo Menlo ha superato i 100 milioni di dollari di ricavi annui ricorrenti; i fondi serviranno a estendere il servizio anche ai dati privati delle aziende.",
+      "note": "I ricavi sono un dato dichiarato dall'investitore. Non è chiaro se i 7 miliardi comprendano i nuovi fondi.",
+      "source": "8020AI",
+      "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/"
+    },
+    {
+      "k": "Alibaba · Ricerca",
+      "title": "Alibaba presenta Qwen-SVG: immagini, animazioni e audio in un solo file SVG",
+      "summary": "Il 10 dicembre il team Qwen di Alibaba ha pubblicato Qwen-SVG, un progetto in cui l'AI scrive immagini, animazioni, testo e audio come un unico file di codice SVG, che si apre in un browser e si modifica pezzo per pezzo. Nell'esempio mostrato, oltre 73.000 campioni audio diventano circa 107 righe di codice dentro il file. L'obiettivo è unire in un solo formato testo, immagini, video e suono.",
+      "note": "È una ricerca, non un prodotto: la versione pubblicata comprende rapporto tecnico ed esempi, ma non il modello da scaricare né un'API.",
+      "source": "What's Up in AI",
+      "url": "https://www.alibabacloud.com/blog/qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation_603875"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Video",
+      "title": "Kino",
+      "summary": "Programma per montare video con colleghi e agenti AI sulla stessa timeline: archivia i filmati originali, li modifica e li fa rivedere con un link nel browser, senza account per chi commenta. Funziona con Claude Code e Codex e ha un piano gratuito.",
+      "note": "Il piano Pro costerebbe circa 25 dollari al mese per editor, secondo una recensione. Non ho potuto aprire il sito: le informazioni vengono da recensioni e dal lancio su Hacker News.",
+      "source": "There's An AI For That",
+      "url": "https://kino.ai/"
+    },
+    {
+      "k": "Video",
+      "title": "Captions",
+      "summary": "Studio video con AI che gestisce sottotitoli, correzione dello sguardo per guardare in camera, doppiaggio, traduzione, voce e avatar. Parte da un filmato grezzo e lo porta a un video pronto da pubblicare in pochi minuti.",
+      "note": "Prezzi non indicati nelle fonti consultate. Ha incorporato Mirage Studio: chi lo usava accede dall'account Captions.",
+      "source": "Mindstream",
+      "url": "https://www.captions.ai/"
+    },
+    {
+      "k": "Automazione",
+      "title": "Power Automate per desktop",
+      "summary": "App di Microsoft per automatizzare senza programmare le faccende ripetitive su Windows: copiare dati tra programmi, rinominare file, compilare moduli. Su Windows 11 è già installata e si apre cercando «Power Automate» dal menu Start.",
+      "note": "XDA la presenta come gratuita; le funzioni avanzate e i flussi senza utente collegato richiedono piani a pagamento di Microsoft.",
+      "source": "XDA",
+      "url": "https://learn.microsoft.com/power-automate/desktop-flows/overview"
+    },
+    {
+      "k": "Posta",
+      "title": "Sunflower",
+      "summary": "App per iPhone e iPad per leggere Gmail e Google Workspace: la pagina iniziale mostra solo le mail che richiedono azione e l'assistente Sunny riassume i messaggi lunghi e prepara le risposte partendo da poche domande a scelta multipla.",
+      "note": "Gratis con una casella, il piano Pro costa circa 10 dollari al mese; serve iOS 26. Le fonti non concordano su dove vengano elaborati i messaggi. Link all'articolo di TechCrunch: sito ufficiale non trovato.",
+      "source": "The Hustle",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    },
+    {
+      "k": "Documenti",
+      "title": "Filently",
+      "summary": "Componente aggiuntivo per Google Drive che legge ogni nuovo documento, lo rinomina con la regola scelta (per esempio data e tipo) e lo sposta nella cartella giusta. Si può partire in modalità di revisione, approvando ogni proposta, e ogni modifica si annulla.",
+      "note": "Società svizzera, dichiara di trattare i documenti in Svizzera e nell'Ue. Le descrizioni sono quelle del venditore: non ho trovato recensioni indipendenti.",
+      "source": "There's An AI For That",
+      "url": "https://workspace.google.com/marketplace/app/filently/101494202473"
+    },
+    {
+      "k": "3D",
+      "title": "Spline",
+      "summary": "Editor 3D che funziona nel browser, con lavoro in tempo reale di più persone e pubblicazione sul web. La versione 2.5 aggiunge il path tracing: nella scheda Render la scena è disegnata con luce fisica e si esporta in immagine 4K o in video.",
+      "note": "Le novità della 2.5 sono dichiarate dal team di Spline nella sua newsletter: non ho trovato altre fonti. Esiste un piano gratuito, mentre AI e funzioni extra sono a pagamento.",
+      "source": "Spline",
+      "url": "https://spline.design/"
+    },
+    {
+      "k": "Video · Codice",
+      "title": "Lemo-Opuscar",
+      "summary": "Estensione gratuita per Claude Code che realizza cortometraggi scritti interamente in codice, senza modelli video: si sceglie uno stile tra quelli disponibili e si descrive la storia. Il progetto è su GitHub e si installa con un comando dal marketplace di Claude Code.",
+      "note": "La newsletter parla di 99 stili; il file di presentazione ufficiale ne conta 43, più i 98 della demo «Opuscar 98».",
+      "source": "There's An AI For That",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar"
+    },
+    {
+      "k": "Browser",
+      "title": "Skill di Gemini in Chrome",
+      "summary": "Le «skill» sono istruzioni salvate, per esempio scrivere nel proprio stile, che Gemini in Chrome ora applica da solo quando servono. Si creano parlando con Gemini, si possono allegare guide di stile e si importano o esportano in formato SKILL.md.",
+      "note": "Novità annunciata il 10 dicembre, in arrivo su desktop dove Gemini in Chrome è disponibile; l'uso automatico si può disattivare skill per skill.",
+      "source": "Horizon AI",
+      "url": "https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/"
+    },
+    {
+      "k": "Riunioni",
+      "title": "Ask Gemini in Google Meet",
+      "summary": "Pannello privato dentro Google Meet: durante la chiamata si può chiedere a Gemini un riassunto, le decisioni prese o le azioni assegnate, senza che gli altri vedano domande e risposte. Utile a chi entra in ritardo o perde un passaggio.",
+      "note": "Disponibile con alcuni piani di Google Workspace. Non può riassumere ciò che è stato detto prima del proprio ingresso, salvo che gli appunti automatici fossero già attivi.",
+      "source": "Mindstream",
+      "url": "https://workspaceupdates.googleblog.com/2025/09/ask-gemini-in-google-meet.html"
+    },
+    {
+      "k": "Giochi",
+      "title": "Roblox Build",
+      "summary": "Strumento di Roblox per creare giochi descrivendoli a parole, pensato per il telefono: degli agenti AI pianificano il gioco e preparano mondo 3D, suoni, animazioni e regole, e il risultato si pubblica. Si inizia gratis.",
+      "note": "L'apertura agli Stati Uniti a inizio dicembre risulta da una sola fonte (Dexerto), che riporta molte critiche degli utenti per l'uso dell'AI generativa. Modificarlo in Studio lo trasforma in un gioco normale.",
+      "source": "FutureTools",
+      "url": "https://create.roblox.com/docs/en-us/ai/build"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Ucraina · Tregua",
+      "title": "Ucraina, tregua per le feste: stop 31 dicembre-2 gennaio e 6-8 gennaio, annuncia Trump",
+      "summary": "L'11 dicembre Donald Trump ha detto che Vladimir Putin ha accettato, in una telefonata, una tregua per le feste: dal 31 dicembre al 2 gennaio e poi dal 6 all'8 gennaio. Il Cremlino ha confermato il colloquio e il consigliere Yuri Ushakov ha precisato che la proposta è partita da Mosca. È previsto anche uno scambio di 3.404 prigionieri, 1.702 per parte.",
+      "note": "Sono annunci raccolti da fonti vicine alle parti: non ho trovato conferme indipendenti sull'applicazione delle tregue, né la posizione di Kiev.",
+      "source": "Sky TG24 Insider",
+      "url": "https://it.euronews.com/2026/12/11/guerra-in-ucraina-trump-la-russia-ha-accettato-tregua-per-festivita-e-scambio-di-3404-prig"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Serie A · Udinese",
+      "title": "Udinese-Frosinone 2-3: dal 2-0 ospite alla rimonta, poi il gol al 93'",
+      "summary": "Venerdì 11 dicembre il Frosinone è andato avanti 2-0 entro il 10', con Ghedjemis e Schmid. L'Udinese ha accorciato con Abankwah prima dell'intervallo e ha pareggiato con Zaniolo nel secondo tempo, ma al 93' Monterisi, di testa su calcio d'angolo, ha deciso la partita per gli ospiti. Il Frosinone sale a 27 punti e al sesto posto; l'Udinese resta a 9 punti, al 19º posto, in zona retrocessione.",
+      "note": "Cronaca ricostruita da tabellini e resoconti sportivi: non ho aperto l'articolo del Messaggero Veneto citato dalla newsletter.",
+      "source": "Messaggero Veneto",
+      "url": "https://www.fantacalcio.it/serie-a/calendario/15/2026-27/udi-fro/18104"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Pattinaggio",
+      "title": "Finale del Grand Prix: Malinin vince ancora, l'italiano Grassl è secondo",
+      "summary": "A Chongqing, in Cina, lo statunitense Ilia Malinin ha vinto per il quarto anno di fila la finale del Grand Prix di pattinaggio artistico, come Yuzuru Hanyu. Secondo l'italiano Daniel Grassl, terzo il francese Kevin Aymoz. Per Grassl, che nel 2024 e nel 2025 era arrivato quarto, è il miglior risultato nella finale. Lo rivedremo agli Assoluti di Milano dal 21 dicembre.",
+      "note": "La newsletter lo definisce il primo italiano sul podio della finale: non ho trovato questa affermazione in altre fonti.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.yourvalley.net/stories/american-skater-ilia-malinin-wins-4th-straight-grand-prix-final-title-to-equal-yuzuru-hanyu,748733"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Giovani · AI",
+      "title": "Il 57% dei ragazzi chiede aiuto all'AI quando ha un dubbio; i genitori sono al 58,6%",
+      "summary": "Secondo l'Osservatorio scientifico sull'educazione digitale, che nell'anno scolastico 2025/26 ha interpellato circa 20.000 studenti fra 11 e 18 anni, davanti a un dubbio il 90,1% cerca su internet, il 58,6% chiede ai genitori e il 57% si rivolge all'intelligenza artificiale, più degli amici (50,3%). L'AI serve soprattutto per cercare informazioni (70,9%) e per i compiti (55,5%).",
+      "note": "Dati da articoli di stampa: non ho trovato il rapporto completo né il testo esatto delle domande.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.panorama.it/tempo-libero/tecnologia/per-i-ragazzi-la-i-vale-quanto-mamma-e-papa"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Usa · Emergenze",
+      "title": "Usa, ambulanze più lente: una chiamata critica su 39 aspetta oltre 30 minuti",
+      "summary": "Un'analisi del Washington Post su 173 milioni di chiamate al 911 fra 2018 e 2025 mostra che nei casi più urgenti, come infarti e arresti cardiaci, i soccorsi hanno impiegato almeno 30 minuti in 1 caso su 39 nel 2025, contro 1 su 57 nel 2018. Nelle zone rurali si arriva a circa 1 caso su 10. Pesa anche la chiusura di stazioni di ambulanze private, avvenuta in circa una contea su sei.",
+      "note": "Il Post precisa che l'analisi non collega nessun singolo decesso a un ritardo. Non ho trovato l'articolo originale: il link è a un riassunto.",
+      "source": "The DONUT",
+      "url": "https://www.medicinenet.com/more_911_callers_are_waiting_for_help_longer/news.htm"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Giochi · Musica",
+      "title": "Il concerto di Drake in Fortnite attira oltre 19 milioni di giocatori: record",
+      "summary": "Il 5 dicembre Drake ha tenuto «Out of Time», un concerto dentro Fortnite che ha chiuso il Capitolo 7. Epic Games dice che oltre 19 milioni di giocatori l'hanno seguito, il più grande evento dal vivo nella storia del gioco. Un contatore indipendente ha registrato 19,4 milioni di giocatori connessi nello stesso momento. Il record precedente per un concerto nel gioco era di 14,3 milioni, nel 2024.",
+      "note": "I numeri contano giocatori collegati, non biglietti. Le fonti divergono sul record precedente.",
+      "source": "The DONUT",
+      "url": "https://musicbusinessworldwide.com/drakes-fortnite-concert-drew-more-than-19-million-concurrent-players-says-epic-games-the-games-previous-concert-record-was-14-3-million"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Storia · Costume",
+      "title": "Nessun reggiseno fu bruciato nella protesta di Miss America del 1968",
+      "summary": "Il mito del «rogo dei reggiseni» nasce dalla protesta femminista contro Miss America, ad Atlantic City nel 1968. Le manifestanti gettarono reggiseni, bustini, lacca e ciglia finte in un «bidone della libertà», ma non li bruciarono: il lungomare era di legno e la polizia non permise il fuoco. Incoronarono invece una pecora vera, per dire che il concorso giudicava le donne come bestiame. Il rogo fu ipotizzato da una giornalista prima della protesta.",
+      "note": "Sulla partecipazione le fonti divergono, da circa 200 a quasi 400 persone.",
+      "source": "Mindstream",
+      "url": "https://www.npr.org/2008/09/05/94240375/pageant-protest-sparked-bra-burning-myth"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Scienza · Plastica",
+      "title": "Una bottiglia di carta senza plastica tiene l'acqua per 28 giorni",
+      "summary": "Ricercatori dell'University College London hanno messo a punto un rivestimento vegetale e biodegradabile che rende la carta impermeabile senza strato di plastica. Una bottiglia così rivestita ha tenuto l'acqua per 28 giorni. Nelle prove i bicchieri con il nuovo strato hanno perso circa il 2,5% del peso dopo 28 giorni, contro il 6,2% di quelli con il rivestimento in plastica. Il materiale si produce con i macchinari già usati per la carta.",
+      "note": "Lo studio è su Advanced Science. I test non hanno stabilito per quanto tempo il contenuto resti sicuro dal punto di vista microbiologico.",
+      "source": "The DONUT",
+      "url": "https://www.ucl.ac.uk/news/2026/dec/new-plastic-free-paper-bottle-could-transform-future-packaging"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Costume · Natale",
+      "title": "L'albero di Natale costa 125 dollari a Thanksgiving, 42 alla vigilia di Natale",
+      "summary": "Secondo i dati di vendita di Square diffusi da Axios, negli Stati Uniti il prezzo medio di un albero di Natale sale a circa 125 dollari nel giorno del Ringraziamento e scende a circa 42 alla vigilia di Natale. Il Black Friday è stato il giorno di maggior acquisto negli ultimi tre anni, e il 90% delle vendite stagionali era già avvenuto entro il 13 dicembre.",
+      "note": "Dati dei venditori che usano Square, riferiti al mercato americano e alla stagione scorsa.",
+      "source": "The DONUT",
+      "url": "https://www.axios.com/2026/12/04/christmas-tree-prices-timing"
+    }
+  ]
+}
