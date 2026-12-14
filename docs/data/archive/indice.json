@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "edition": "mattina",
+      "titles": [
+        "DeepSeek punta a quotarsi a Shanghai con una valutazione di 250 miliardi di dollari",
+        "Samsung compra Modexus per 14,5 miliardi: punta sul raffreddamento dei data center",
+        "Pew: negli Usa raddoppia chi teme danni dell'AI all'ambiente, dal 25% al 52%"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "edition": "mattina",
       "titles": [

@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-14",
+  "edition": "mattina",
+  "newsletters": 33,
+  "news": [
+    {
+      "k": "DeepSeek · Borsa",
+      "title": "DeepSeek punta a quotarsi a Shanghai con una valutazione di 250 miliardi di dollari",
+      "summary": "Secondo Reuters, che cita due fonti, la startup cinese DeepSeek vuole presentare la domanda di quotazione alla borsa tecnologica di Shanghai entro il 6 febbraio 2027, con debutto previsto verso metà 2027. Cerca una valutazione di circa 250 miliardi di dollari, quasi il triplo dell'ultimo round di finanziamento. La cifra è il valore dell'azienda, non la somma che raccoglierebbe in borsa, e i suoi dati finanziari non sono noti.",
+      "note": "Cifre e tempi non sono definitivi e DeepSeek non ha commentato; le fonti divergono sulla valutazione precedente (52 oppure 90 miliardi di dollari).",
+      "source": "The Update",
+      "url": "https://scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+    },
+    {
+      "k": "Samsung · Acquisizioni",
+      "title": "Samsung compra Modexus per 14,5 miliardi: punta sul raffreddamento dei data center",
+      "summary": "Samsung ha annunciato l'acquisto di Modexus, azienda americana di gestione del calore e raffreddamento per data center, per circa 14,5 miliardi di dollari in contanti, 267,35 dollari per azione. L'accordo definitivo risulta firmato il 9 dicembre ed è la più grande acquisizione di Samsung. Modexus resterà una controllata autonoma e si affiancherà a FläktGroup, comprata nel 2025, per coprire Europa e Nord America. Il raffreddamento è uno dei colli di bottiglia dei data center per l'AI.",
+      "note": "L'operazione non risulta ancora conclusa e alcuni analisti giudicano alto il prezzo.",
+      "source": "The Update",
+      "url": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html"
+    },
+    {
+      "k": "Sondaggi · AI",
+      "title": "Pew: negli Usa raddoppia chi teme danni dell'AI all'ambiente, dal 25% al 52%",
+      "summary": "Un'indagine del centro Pew Research, pubblicata il 9 dicembre su un campione di 5.273 adulti americani, mostra un'opinione sempre più negativa sull'AI: il 52% prevede un impatto negativo sull'ambiente nei prossimi vent'anni, contro il 25% del 2024. Sulla società, la newsletter riporta che chi si aspetta effetti negativi è salito dal 40% a inizio anno al 45% di oggi. Il sondaggio è stato condotto a ottobre.",
+      "note": "La newsletter cita anche un sondaggio Reuters e Ipsos (52% «dannosa per l'umanità»): non ho trovato l'originale e un'altra testata riporta il 47%.",
+      "source": "The Update",
+      "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+    },
+    {
+      "k": "Lavoro · Giovani",
+      "title": "Implan: meno giovani assunti nei settori esposti all'AI costano 11 miliardi l'anno",
+      "summary": "La società di analisi Implan stima che circa 159.000 lavoratori fra 22 e 24 anni in meno, rispetto ai livelli del 2022, abbiano un impiego nei settori più esposti all'intelligenza artificiale: il calcolo parte da uno studio del Census Bureau sul 2024. L'effetto sull'economia americana sarebbe di circa 11,1 miliardi di dollari l'anno di prodotto interno lordo, con quasi 80.000 posti in più persi in altri settori. È circa lo 0,1% dei consumi nazionali.",
+      "note": "Il lavoro del Census Bureau è prudente sulle cause: il calo dei giovani occupati è iniziato con la pandemia e può pesare anche il lavoro da remoto.",
+      "source": "The Update",
+      "url": "https://fortune.com/2026/12/11/jobless-gen-z-cost-billions-to-american-economy-implan-report-artifical-intelligence-impact-future-of-work"
+    },
+    {
+      "k": "Ricerca · Contratti",
+      "title": "Stanford: più contratti vietano di testare i servizi e raccontarne i risultati",
+      "summary": "Ricercatori di Stanford, American Bar Foundation, Drexel e Università di Chicago hanno analizzato quasi 100.000 condizioni d'uso: oltre 1.500 contengono clausole che vietano di misurare le prestazioni di un servizio o di pubblicarne i risultati, e la loro diffusione è cresciuta dopo il 2022, soprattutto fra le aziende che usano l'AI. Lo studio, «The Rise of Benchmark Gag Clauses», chiede di estendere ai ricercatori le tutele dei consumatori. Fra chi le applica, la newsletter cita Nvidia.",
+      "note": "Non ho potuto leggere lo studio: dati e titolo vengono da resoconti della stampa e dalla newsletter.",
+      "source": "The Update",
+      "url": "https://cryptobriefing.com/ai-companies-banning-benchmark-tests-stanford/"
+    },
+    {
+      "k": "Modelli aperti",
+      "title": "OpenRouter: i modelli aperti gestiscono il 78% dei token, i chiusi il grosso della spesa",
+      "summary": "Il rapporto «State of AI 2026» di OpenRouter, piattaforma che smista le richieste fra molti modelli, copre 3,13 milioni di miliardi di token e 209 miliardi di richieste fra dicembre 2025 e novembre 2026. I modelli open-weight, quelli con parametri scaricabili, hanno gestito il 78% dei token nella settimana del 23 novembre, contro il 31% di inizio dicembre 2025, e l'83% di quel traffico viene da modelli cinesi. I modelli chiusi restano però quelli su cui si spende di più.",
+      "note": "È il conteggio di una sola piattaforma, non la quota di mercato dell'intero settore.",
+      "source": "8020AI",
+      "url": "https://openrouter.ai/state-of-ai/2026"
+    },
+    {
+      "k": "OpenAI · Agenti",
+      "title": "ChatGPT Dots, gli agenti che lavorano a chat chiusa, ora anche nel piano Plus",
+      "summary": "Da inizio dicembre i Dots, assistenti di ChatGPT che continuano a lavorare anche a chat chiusa e scrivono quando hanno qualcosa da mostrare, sono inclusi nel piano Plus, con distribuzione graduale, oltre che in Pro, Business ed Enterprise. Se ne ha uno per spazio di lavoro, dentro un tetto giornaliero che OpenAI potrebbe riabbassare. L'8 dicembre OpenAI ha annunciato anche un indirizzo email per ogni Dot, per ora in arrivo solo per Pro e Business.",
+      "note": "Su Plus la funzione può non essere ancora visibile e l'indirizzo email per i Dot risulta «in arrivo».",
+      "source": "Gladiatori Digitali",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "k": "Studi · Creatività",
+      "title": "Studio Cornell: storie scritte da persone e AI insieme sono più varie e più creative",
+      "summary": "Su PNAS è uscito l'8 dicembre uno studio guidato da Nori Jacoby, della Cornell University. In 879 hanno giocato a «telefono senza fili» con una breve storia, passata per 25 giri: gruppi di sole persone, di soli agenti AI (GPT-4o) e misti. Le AI si sono allontanate presto dall'originale e le loro storie sono diventate simili tra loro; le persone hanno cambiato i dettagli mantenendo la trama. I gruppi misti hanno ottenuto l'equilibrio migliore.",
+      "note": "Riguarda un solo compito di scrittura creativa: i risultati potrebbero non valere in altri contesti.",
+      "source": "There's An AI For That",
+      "url": "https://news.cornell.edu/node/334034"
+    },
+    {
+      "k": "OpenAI · Salute",
+      "title": "ChatGPT Health si collega ai referti di Labcorp e Quest, per ora solo negli Stati Uniti",
+      "summary": "Dal 9 dicembre gli utenti americani di ChatGPT, anche con il piano gratuito, possono collegare a Health i referti dei laboratori Labcorp e Quest Diagnostics accedendo con le credenziali del laboratorio. Possono poi chiedere come cambiano gli esami nel tempo e preparare le domande per il medico; l'assistente aiuta anche a trovare un appuntamento tramite Zocdoc o una visita in laboratorio. Il collegamento è facoltativo.",
+      "note": "Vale solo per laboratori e account americani; una fonte riferisce che i referti non servono all'addestramento, ma le chat potrebbero.",
+      "source": "The Update",
+      "url": "https://digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them"
+    },
+    {
+      "k": "Sicurezza · Passaporti",
+      "title": "Falle nei sistemi di visti e passaporti di sei Paesi: esposti milioni di dati personali",
+      "summary": "Il ricercatore di sicurezza Eaton Zveare ha mostrato di poter entrare nei sistemi di immigrazione e visti di Nigeria, Etiopia, Ghana, Zambia, Figi e Sri Lanka, dove erano archiviati milioni di domande di passaporto e visto. In Etiopia ha avuto accesso a 1,3 milioni di richieste e, in alcuni casi, poteva approvare o respingere le pratiche. La Nigeria dice di aver adottato misure di protezione, mentre il Regno Unito indaga sull'esposizione dei dati dei suoi cittadini.",
+      "note": "Zveare non ha usato l'AI; la newsletter cita fra i dati quelli di personaggi molto noti, ma non ho trovato conferma dei nomi.",
+      "source": "Beyond Intelligence",
+      "url": "https://idtechwire.com/researcher-says-flaws-exposed-millions-of-passport-and-visa-applications-in-nigeria-ethiopia-and-four-other-countries/"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Email",
+      "title": "Slashy",
+      "summary": "Servizio di posta con intelligenza artificiale per Gmail e Google Workspace: riunisce più indirizzi, prepara ogni mattina un riepilogo delle email importanti e di quelle senza risposta, avvisa con un messaggio quando arriva qualcosa di urgente e aiuta a ritrovare qualunque messaggio ricevuto.",
+      "note": "Outlook non risulta supportato; non ho aperto il sito, i dettagli vengono dalla pagina di Y Combinator e da recensioni, e i prezzi non sono indicati.",
+      "source": "Wonder Tools",
+      "url": "https://slashy.ai/"
+    },
+    {
+      "k": "Assistente AI",
+      "title": "Hark Pro",
+      "summary": "App gratuita per web, iPhone e Android che esegue compiti al posto tuo: con «Handoff» usa un browser per prenotazioni, acquisti e ricerche e prepara in anticipo schede di azioni da approvare. Chiede conferma prima dei passaggi delicati.",
+      "note": "Gratuita con limiti d'uso: gli abbonamenti da circa 20 e 100 dollari al mese alzano solo i limiti, e i prezzi cambiano fra sito e App Store.",
+      "source": "Wonder Tools",
+      "url": "https://hark.com/"
+    },
+    {
+      "k": "Documenti",
+      "title": "Pinpoint",
+      "summary": "Strumento gratuito di Google per cercare dentro grandi raccolte di PDF, appunti scritti a mano, audio e video, fino a 200.000 file per raccolta, e per individuare persone, luoghi e organizzazioni citati. Pensato per giornalisti e ricercatori.",
+      "note": "L'accesso richiede una richiesta con account Gmail; lo spazio è di 1 GB, fino a 100 GB per i professionisti approvati, secondo la newsletter.",
+      "source": "Wonder Tools",
+      "url": "https://journaliststudio.google.com/pinpoint/"
+    },
+    {
+      "k": "Grafica 3D",
+      "title": "Whorl",
+      "summary": "Programma nel browser, con app per iPhone, per creare grafiche con forme 3D animate e testi dagli effetti particolari, da usare in siti, locandine, post e sfondi di presentazioni. Si parte da un modello o da una tela vuota.",
+      "note": "Prova gratuita di 7 giorni senza carta, secondo Fast Company; non ho aperto il sito e l'app per iPhone ha un piano Pro a pagamento.",
+      "source": "Wonder Tools",
+      "url": "https://design.whorl.app/"
+    },
+    {
+      "k": "Calendario",
+      "title": "Agenda Hero",
+      "summary": "App che trasforma la foto o lo screenshot di un orario, per esempio le partite di una squadra, in eventi del calendario Google, Outlook o Apple. Si controllano e correggono i dati prima di salvare; c'è anche un'estensione per Chrome.",
+      "note": "L'App Store la elenca come gratuita su iPhone; non ho aperto il sito né verificato altre piattaforme.",
+      "source": "Wonder Tools",
+      "url": "https://agendahero.com/"
+    },
+    {
+      "k": "Dati per agenti",
+      "title": "Cube",
+      "summary": "Piattaforma che raccoglie in un solo punto, come codice, il significato dei numeri aziendali (che cos'è un'iscrizione, un ricavo), così che Claude Code, Codex e Cursor diano la stessa risposta. Offre un plugin per Claude Code e nove abilità open source.",
+      "note": "È per sviluppatori e team dati; la newsletter è sponsorizzata da Cube e la funzione «Automations» non l'ho trovata nella documentazione.",
+      "source": "The Code",
+      "url": "https://cube.dev/"
+    },
+    {
+      "k": "Mac",
+      "title": "Raycast",
+      "summary": "Lanciatore per Mac che dà accesso rapido a tutto: incolla frasi salvate, ritrova ciò che hai copiato giorni fa e ha una modalità Focus per bloccare per un po' siti e app che distraggono.",
+      "note": "Solo per Mac; i piani a pagamento ampliano alcune funzioni, per esempio la cronologia degli appunti.",
+      "source": "Wonder Tools",
+      "url": "https://www.raycast.com/"
+    },
+    {
+      "k": "Ricordi di famiglia",
+      "title": "Aeterna",
+      "summary": "Servizio web che ogni settimana pone a una persona una domanda sulla sua vita, tramite un intervistatore AI, e conserva le risposte con la sua voce. I familiari possono poi fare domande a una versione conversazionale costruita su quei ricordi.",
+      "note": "Dati dichiarati dall'azienda e da pagine di lancio, senza recensioni indipendenti; ha un piano gratuito e piani a pagamento di cui non ho verificato i prezzi.",
+      "source": "There's An AI For That",
+      "url": "https://helloaeterna.com/"
+    },
+    {
+      "k": "Video",
+      "title": "shortshort",
+      "summary": "Prende un solo video lungo e ne ricava clip verticali 9:16 con sottotitoli parola per parola, tenendo l'inquadratura su chi parla. Prima di generare si regolano inquadratura, sottotitoli e titolo; editor manuale ed esportazione in MP4 funzionano senza account.",
+      "note": "Sito ufficiale non trovato: la descrizione viene da un articolo di NewsShooter di settembre e dalla newsletter.",
+      "source": "There's An AI For That",
+      "url": "https://www.newsshooter.com/2026/09/21/shortshort-takes-one-long-uploaded-video-creates-vertical-916-cutdowns-with-word-by-word-captions/"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Serbia · Esplosioni",
+      "title": "Serbia, esplosioni in una fabbrica di esplosivi a Barič: 11 morti e oltre 1.600 feriti",
+      "summary": "Nella notte fra venerdì e sabato una serie di esplosioni ha devastato la Prva Iskra, stabilimento chimico che produce esplosivi ad alto potenziale per la difesa, a Barič, nel comune di Obrenovac, a 45 chilometri da Belgrado. Il bilancio provvisorio, riportato da Sky TG24 Insider, è di almeno 11 morti e oltre 1.640 feriti, tra cui almeno 90 bambini. Le autorità hanno ordinato l'evacuazione del centro abitato e non escludono il sabotaggio.",
+      "note": "Bilancio provvisorio e in aumento: il giorno prima Messaggero Veneto parlava di almeno 1.300 feriti. Non ho trovato una fonte online che confermi i numeri.",
+      "source": "Sky TG24 Insider",
+      "url": null
+    },
+    {
+      "tag": "Attualità",
+      "k": "Usa · Auto cinesi",
+      "title": "La Camera Usa approva il divieto di auto cinesi per 15 anni: ora serve il Senato",
+      "summary": "Il 9 dicembre la Camera dei rappresentanti ha approvato per voto a voce il Connected Vehicle Security Act, che vieterebbe importazione, vendita e produzione di auto cinesi per 15 anni, fino ad almeno il 2042, escludendo marchi come BYD e Geely. Sono previste esenzioni per chi produce da tempo negli Usa e limiti a software e hardware di origine cinese. Servono il sì del Senato e la firma del presidente; il divieto potrebbe anche entrare nella legge sulla difesa 2027.",
+      "note": "Non è ancora legge, la Cina ha condannato il voto e le testate divergono sulla scadenza (2041 o 2042).",
+      "source": "Noahpinion",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Friuli · Bilancio",
+      "title": "Friuli Venezia Giulia, approvata nella notte la manovra più ricca di sempre: 6,7 miliardi",
+      "summary": "Alle 3.34 di sabato 12 dicembre, dopo una lunga maratona, il Consiglio regionale ha approvato la manovra di bilancio da 6,7 miliardi di euro, la più alta di sempre per la Regione. I voti favorevoli sono stati 27, tutti del centrodestra, i contrari 17 e due gli astenuti. La quota maggiore, il 58%, va alla sanità. Le opposizioni sono critiche, mentre il presidente Fedriga parla di tutele rafforzate per cittadini e imprese.",
+      "note": "Le cifre vengono dalla newsletter del giornale: non ho trovato un comunicato online che le confermi, le ricerche mostrano solo la manovra dell'anno scorso.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "tag": "Attualità",
+      "k": "Sanremo 2027",
+      "title": "Sanremo 2027: Mariasole Pollio è la prima co-conduttrice, Sal Da Vinci tornerà come ospite",
+      "summary": "Stefano De Martino, conduttore del Festival di Sanremo 2027, ha presentato la prima co-conduttrice: Mariasole Pollio, che arriva da YouTube. L'11 dicembre, nello speciale «Sarà Sanremo» in prima serata su Rai 1, sono stati svelati i Big in gara. Tornerà come ospite anche Sal Da Vinci, vincitore dell'ultima edizione, in una serata ancora da decidere. Il Festival si svolgerà al Teatro Ariston da martedì 16 a sabato 20 febbraio 2027.",
+      "note": "Sky TG24 lo chiama «super ospite»: nelle fonti che ho trovato si parla solo di ospite, senza serata.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.sorrisi.com/musica/sanremo/mariasole-pollio-vi-sveliamo-i-big-del-festival-di-sanremo/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Ambiente · Data center",
+      "title": "Studio di Harvard: i grandi data center Usa emettono oltre 25 milioni di tonnellate di CO2",
+      "summary": "Uno studio dell'Università di Harvard, pubblicato su Nature Sustainability, ha stimato le emissioni di 403 grandi data center americani tra maggio 2024 e aprile 2025: circa 25,7 milioni di tonnellate di CO2, da due a tre volte le stime del 2018. Questi impianti hanno usato circa il 2% dell'elettricità degli Stati Uniti e più della metà dell'energia veniva da combustibili fossili. L'autore principale parla di una stima per difetto.",
+      "note": "Sky TG24 lo paragona alle emissioni della Bolivia: non ho trovato quel confronto, la stampa americana cita invece la Danimarca.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.wbur.org/news/2026/11/23/harvard-study-data-centers-climate-emissions-energy"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Turismo · Montagna",
+      "title": "Turismo sulla neve: l'inverno 2026-27 punta più su benessere e relax che sullo sport",
+      "summary": "L'Osservatorio Italiano del Turismo Montano, alla 34ª edizione e curato da JFC, definisce l'inverno 2026-27 una stagione «di valico»: la montagna bianca passa da palestra per lo sport a luogo di stile di vita, benessere e relazioni. Le previsioni indicano presenze in crescita del 4,1% e un fatturato di circa 12,8 miliardi di euro (+5,2%), ma meno pernottamenti degli italiani (−3,4%) e prezzi più alti in media del 5,6%. Cortina d'Ampezzo è la «destinazione bianca dell'anno».",
+      "note": "Le cifre vengono da resoconti della stampa: non ho potuto leggere il rapporto completo.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.ilnordest.it/societa/neve-montagna-inverno-turismo-bianco-osservatorio-italiano-turismo-montano-2026-2027-ezkt9kzu"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Social · Video lunghi",
+      "title": "Instagram prova «Features»: video orizzontali fino a 90 minuti per sfidare YouTube",
+      "summary": "Instagram sta testando dalla fine di ottobre un formato chiamato Features, che accetta video orizzontali fino a 90 minuti pensati per podcast, interviste, documentari e programmi più strutturati. I podcaster possono fissare brevi Reels per anticipare il video completo e i contenuti si guardano anche in tv. Viene letto come l'ennesimo tentativo di sfidare YouTube, dopo il fallimento di IGTV.",
+      "note": "È un test con alcuni creatori americani, non un lancio generale.",
+      "source": "Sky TG24 Insider",
+      "url": "https://9to5mac.com/2026/10/26/instagram-takes-on-youtube-with-new-90-minute-horizontal-video-format/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Storie · Solidarietà",
+      "title": "Spider-Man in corsia: un operaio del porto di Vado Ligure visita le pediatrie",
+      "summary": "Mattia Villardita lavora al porto di Vado Ligure, nel Savonese. Finito il turno, spesso indossa la tuta rossa e blu di Spider-Man ed entra nei reparti di pediatria, come il Gaslini di Genova e l'ospedale San Paolo di Savona, per portare un sorriso ai bambini malati. Il primo costume lo comprò per posta quasi dieci anni fa. Dice di aver pensato a Spider-Man come al supereroe che avrebbe voluto veder arrivare dalla finestra quando era lui il paziente.",
+      "note": "Storia ripresa da Sky TG24 Insider; i dettagli, per esempio l'età, variano fra le testate.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.quotidiano.net/luce/lifestyle/spiderman-chi-e-luomo-ragno-in-ospedale-che-fa-sorridere-1500-bambini-lanno-nato-per-fare-questo-cms2blyu"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Fai da te · Retrogame",
+      "title": "Una console retro con mini dischi in vinile: sollevandoli dal piatto il gioco si salva",
+      "summary": "Simon Edwardsson, un padre, ha costruito una console di giochi retro con un Raspberry Pi, due lettori NFC e un programma scritto in Rust. I giochi stanno su mini dischi in vinile stampati in 3D con un'etichetta NFC all'interno: quando si solleva il disco dal piatto la partita si salva da sola e riprende da lì il giorno dopo. Ogni figlio ha i propri salvataggi separati.",
+      "note": "È un progetto personale, non un prodotto in vendita; l'ho trovato in un articolo di Retro Dodo, non nel resoconto originale.",
+      "source": "XDA",
+      "url": "https://retrododo.com/dad-builds-retro-games-console-that-stops-the-i-need-to-find-a-save-point-problem/"
+    }
+  ]
+}
