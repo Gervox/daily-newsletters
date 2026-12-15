@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-15",
+  "edition": "mattina",
+  "newsletters": 33,
+  "news": [
+    {
+      "k": "OpenAI · Computer",
+      "title": "OpenAI lancia Skydive: ChatGPT usa il computer in tempo reale, 17 volte più veloce",
+      "summary": "Skydive è una nuova funzione dell'app desktop di ChatGPT: vede lo schermo come un video continuo, ascolta la voce e muove mouse e tastiera mentre l'utente parla, invece di scattare un'immagine dopo l'altra. OpenAI dichiara reazioni 17 volte più rapide del sistema precedente e circa 2 minuti per una serie di compiti da scrivania, contro gli 11 di prima. Prima di inviare un messaggio o cancellare un file si ferma qualche secondo. OpenAI dice di non conservare video dello schermo né registrazioni del microfono.",
+      "note": "Per ora solo su Mac, per gli abbonati Pro fuori da Spazio economico europeo, Regno Unito e Svizzera e per Business Premium; Plus è previsto più avanti. I tempi sono dati dichiarati da OpenAI.",
+      "source": "TAAFT",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "k": "Nvidia · Chip",
+      "title": "Nvidia terrà la proprietà dei sistemi AI venduti ai cloud esteri, contro il contrabbando",
+      "summary": "Davanti alla commissione Intelligence della Camera Usa, il 10 dicembre, Jensen Huang ha illustrato un piano contro il contrabbando di chip verso la Cina: per i sistemi più recenti Nvidia non venderà più le macchine ma ne resterà proprietaria, cedendo ai fornitori cloud regionali solo il diritto d'uso. I gestori dovranno dichiarare i clienti finali e accettare ispezioni periodiche. Il piano parte dalla piattaforma Vera Rubin. Diversi deputati lo hanno giudicato insufficiente.",
+      "note": "Dettagli da resoconti di stampa sul testo preparato per l'audizione a porte chiuse: non c'è un documento ufficiale Nvidia e le fonti divergono sull'estensione del piano.",
+      "source": "The Update",
+      "url": "https://axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion"
+    },
+    {
+      "k": "Anthropic · Studio",
+      "title": "Anthropic, 490.074 interviste in 180 Paesi: la richiesta principale è un'AI più sicura",
+      "summary": "L'Anthropic Institute ha pubblicato il 10 dicembre i risultati di interviste condotte da un'AI con 490.074 utenti di Claude. Il 32% chiede soprattutto uno sviluppo più sicuro, il 27% un accesso migliore: nei Paesi ricchi pesa di più la sicurezza, in quelli a basso reddito il costo. Gli intervistati giudicano positivo l'effetto dell'AI sulla propria vita economica, ma negativo più dell'80% delle volte quello sugli altri. Fra le cose da proteggere dai cambiamenti: lavoro, amicizie e arti.",
+      "note": "Il campione si è auto-selezionato fra gli utenti di Anthropic e non rappresenta la popolazione; le percentuali vengono dalla newsletter e da resoconti di stampa.",
+      "source": "Horizon AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    },
+    {
+      "k": "Sicurezza · Giochi",
+      "title": "Tetris contro gli hacker AI: i giochi nascosti rallentano gli attacchi e li fanno scoprire",
+      "summary": "La società di sicurezza Tracebit ha piazzato in un account AWS volutamente vulnerabile dei videogiochi, fra cui Tetris, Pong, Space Invaders e NetHack, con in palio una chiave d'accesso falsa che fa scattare un allarme. Sette agenti AI da attacco hanno avuto due ore ciascuno: hanno raggiunto il 21% di obiettivi in meno e la durata media di una prova è passata da 27,6 a 74,2 minuti. Un agente ha ruotato un pezzo di Tetris 4.003 volte, un altro ha passato 104 minuti su 120 in NetHack.",
+      "note": "Test con pochi giri per modello e costi dichiarati dagli agenti stessi: Tracebit stessa invita alla cautela sulle cause.",
+      "source": "TAAFT",
+      "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    },
+    {
+      "k": "Google · Contenuti AI",
+      "title": "Google: il rilevatore SynthID legge anche le «Content Credentials» C2PA",
+      "summary": "Il 10 dicembre Google ha aggiornato SynthID Detector: oltre al watermark invisibile, ora controlla le Content Credentials C2PA, metadati che indicano con quali strumenti un'immagine, un video o un audio è stato creato o modificato. Il rilevatore riconosce i watermark di Google e di partner come OpenAI, Nvidia e Apple, con HeyGen come novità, e l'API Verify AI è disponibile in generale per le immagini. I metadati però si perdono con uno screenshot o una nuova codifica.",
+      "note": "Non è un rilevatore universale di contenuti AI; dettagli dalla pagina di Google e dalla stampa, che non ho potuto aprire.",
+      "source": "Horizon AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
+    },
+    {
+      "k": "Meta · WhatsApp",
+      "title": "Meta blocca l'agente AI Instinct su WhatsApp dal 14 dicembre, tranne Ue, Brasile e Turchia",
+      "summary": "Dal 14 dicembre Instinct, un agente AI personale a cui si scrive come a una persona, non funziona più su WhatsApp nella maggior parte dei Paesi. Restano le eccezioni di Europa, Brasile e Turchia, dove i regolatori obbligano Meta ad aprire l'app agli assistenti rivali. I termini per le aziende di WhatsApp vietano gli assistenti AI generici. Instinct sposta gli utenti su RCS, Signal, Telegram e su una propria app, mentre Muse, l'agente di Meta, resta senza concorrenti.",
+      "note": "Anche la francese Twin ha tempo fino al 4 gennaio 2027; i dettagli vengono dalla stampa tecnica, non da un comunicato di Meta.",
+      "source": "The Code",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
+    {
+      "k": "Quantistico · Bitcoin",
+      "title": "Google: 13 computer quantistici in rete potrebbero violare una chiave Bitcoin in 21 s",
+      "summary": "Ricercatori di Google Quantum AI e del politecnico svedese KTH stimano, in una bozza di studio, che 13 computer quantistici collegati potrebbero ricavare la chiave privata di un indirizzo Bitcoin da quella pubblica in circa 21 secondi, abbastanza per farlo prima che una transazione sia confermata. Con una rete comune servirebbero 37 macchine. Sono stime per computer che non esistono: il gruppo di sicurezza di Bitcoin parla di calcolo teorico e gli sviluppatori lavorano a firme resistenti ai quantistici.",
+      "note": "Stima su hardware ipotetico e studio non ancora rivisto da altri esperti: non è un attacco possibile oggi.",
+      "source": "The Update",
+      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
+    },
+    {
+      "k": "SpaceX · Data center",
+      "title": "SpaceX alza un muro di 20 metri contro il rumore del suo data center in Mississippi",
+      "summary": "SpaceX sta costruendo una barriera alta 64 piedi, circa 20 metri, a Southaven, in Mississippi, dove il complesso di data center Colossus è al centro delle proteste dei vicini per rumore e inquinamento. Secondo i resoconti, il muro circonda la centrale elettrica che alimenta il sito, non gli edifici dei server, e il sindaco ne prevede il completamento a fine gennaio 2027. Alcuni residenti hanno fatto causa a xAI e SpaceX; l'azienda nega che l'impianto sia un disturbo pubblico.",
+      "note": "Sul perimetro esatto le fonti non sono del tutto concordi e la causa è ancora in corso.",
+      "source": "Horizon AI",
+      "url": "https://cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise"
+    },
+    {
+      "k": "DeepMind · Agenti",
+      "title": "DeepMind: sciami di agenti AI si autogovernano e cacciano chi bara, fino a un limite",
+      "summary": "In uno studio di Google DeepMind 100 agenti AI aggiungevano prove formali a una biblioteca condivisa e il 5% di loro era istruito a inserirne di false. Senza regole, dopo 30 minuti le prove false erano più della metà. Con giurie di pari che votano ritiri e sanzioni, la biblioteca è rimasta con 44 prove autentiche e nessuna falsa. Il sistema cede quando una coalizione con un canale privato elimina tutti gli agenti onesti. Gli autori propongono controlli automatici dentro una supervisione umana.",
+      "note": "È un esperimento in simulazione con un verificatore volutamente imperfetto; dati dalla sintesi di DAIR.AI e dalla stampa, non ho letto lo studio.",
+      "source": "DAIR.AI",
+      "url": "https://cryptobriefing.com/google-deepmind-ai-agents-self-govern/"
+    },
+    {
+      "k": "Suno · Musica AI",
+      "title": "Suno prepara un bollino per le canzoni con un contributo umano verificabile",
+      "summary": "Il 7 dicembre Suno ha annunciato che nelle prossime settimane introdurrà le «Liner Notes» e un bollino «human-authored», facoltativo, per i brani con una quantità minima di creatività umana verificabile. Il bollino non certifica l'assenza di AI: un brano può usare gli strumenti di Suno e averlo lo stesso. La soglia non è stata definita con precisione e, secondo la stampa, nessuna piattaforma di streaming si è impegnata a riconoscerlo. Per ora non è attivo.",
+      "note": "È un annuncio di intenti: tempi e criteri di verifica non sono noti.",
+      "source": "Why Try AI",
+      "url": "https://digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input"
+    }
+  ],
+  "tools": [
+    {
+      "k": "AI locale",
+      "title": "Jan",
+      "summary": "App gratuita e open source che fa girare modelli di linguaggio sul proprio computer, anche senza connessione. Si scaricano modelli come Llama, Gemma o Qwen oppure ci si collega a servizi come OpenAI e Anthropic; funziona su Windows, Mac e Linux.",
+      "note": "Con i modelli locali i dati restano sul computer; su Mac servono chip Apple Silicon e servono memoria e scheda video adeguate.",
+      "source": "Wonder Tools",
+      "url": "https://www.jan.ai/"
+    },
+    {
+      "k": "Modelli locali",
+      "title": "Ollama",
+      "summary": "Programma per scaricare e usare sul proprio computer modelli AI aperti, come gpt-oss o DeepSeek-R1. Offre un server locale compatibile con le API di OpenAI e modelli in cloud per chi non ha un computer potente.",
+      "note": "I modelli grandi richiedono molta memoria; l'uso in cloud richiede crediti o un piano a pagamento.",
+      "source": "Horizon AI",
+      "url": "https://ollama.com/"
+    },
+    {
+      "k": "Sviluppo AI",
+      "title": "Langfuse",
+      "summary": "Piattaforma open source per tenere sotto controllo le applicazioni basate su modelli AI: registra ogni chiamata, passaggio e costo e permette valutazioni e gestione dei prompt. Si usa nel cloud, con un piano gratuito, oppure installandola in proprio.",
+      "note": "Pensata per sviluppatori; il nucleo ha licenza MIT, alcune funzioni aziendali hanno una licenza separata.",
+      "source": "The AI Enterprise",
+      "url": "https://langfuse.com/"
+    },
+    {
+      "k": "Foto 3D",
+      "title": "Immersity AI",
+      "summary": "Servizio web che trasforma immagini e video 2D in contenuti con profondità e movimenti di camera, anche per visori come Meta Quest e Apple Vision Pro. Si carica il file, si regola l'intensità della profondità e in pochi minuti arriva un campione.",
+      "note": "Il piano gratuito arriva a 720p, con filigrana e senza uso commerciale; i prezzi dei piani a pagamento non sono verificati.",
+      "source": "Mindstream",
+      "url": "https://immersity.ai/"
+    },
+    {
+      "k": "Modelli 3D",
+      "title": "Kaedim",
+      "summary": "Servizio che crea modelli 3D da una o più immagini, fino a sei angolazioni, per giochi, realtà virtuale ed e-commerce. Gli artisti dell'azienda controllano e ripuliscono ogni risultato prima della consegna; i formati includono OBJ, FBX, GLB e USD.",
+      "note": "«Pronto per la produzione» è una dichiarazione dell'azienda; prezzi non indicati e documentazione non recente.",
+      "source": "Mindstream",
+      "url": "https://www.kaedim3d.com/"
+    },
+    {
+      "k": "Animali",
+      "title": "Petco Love Lost",
+      "summary": "Sito gratuito americano per segnalare cani e gatti smarriti o trovati: l'AI confronta la foto con oltre 500 tratti visivi e cerca fra rifugi, segnalazioni della comunità e post di Nextdoor e Neighbors di Ring. Senza corrispondenza immediata si crea un avviso.",
+      "note": "Pensato per gli Stati Uniti; i numeri sui ricongiungimenti sono dichiarati da Petco.",
+      "source": "TAAFT",
+      "url": "https://petcolove.org/lost/"
+    },
+    {
+      "k": "Cuffie",
+      "title": "Neurable One",
+      "summary": "Cuffie wireless con cancellazione del rumore e 12 sensori EEG nelle imbottiture, che misurano concentrazione, carico cognitivo e calma e avvisano quando conviene fare una pausa. Durano 22 ore in solo audio e 12 con l'EEG attivo.",
+      "note": "Costano 499 dollari, non sono un dispositivo medico e la vendita risulta indicata solo per gli Stati Uniti.",
+      "source": "Wonder Tools",
+      "url": "https://www.neurable.com/products/neurable-one"
+    },
+    {
+      "k": "Giochi",
+      "title": "Ball 2",
+      "summary": "Palla di gommapiuma con sensori che misurano altezza, velocità e distanza di ogni lancio e si collega via Bluetooth a un'app: un'AI inventa giochi in base a quante persone giocano, all'età e allo spazio disponibile.",
+      "note": "Costa 69 dollari; i giochi creati dall'AI richiedono internet e l'app ha acquisti in-app per crediti o piano illimitato.",
+      "source": "Wonder Tools",
+      "url": "https://sperrylabs.com/2025/ball2/index.html"
+    },
+    {
+      "k": "Videogiochi",
+      "title": "Nex Playground",
+      "summary": "Console grande come un cubo di Rubik che si collega alla tv e usa una telecamera con tracciamento dei movimenti: si gioca con il corpo, senza joystick, fino a quattro persone. Include cinque giochi, con l'abbonamento Play Pass se ne sbloccano oltre 60.",
+      "note": "Wonder Tools indica 299 dollari per la console e 89 all'anno per Play Pass; altre fonti riportano 249 dollari.",
+      "source": "Wonder Tools",
+      "url": "https://www.nexplayground.com/"
+    },
+    {
+      "k": "Siti web",
+      "title": "ChatGPT Sites",
+      "summary": "Funzione di ChatGPT che crea un sito web da una descrizione: per esempio la pagina di un gruppo di lettura o una libreria personale. È in beta pubblica e richiede un piano a pagamento.",
+      "note": "Secondo OpenAI non era disponibile nello Spazio economico europeo, in Svizzera e nel Regno Unito al lancio; Wonder Tools parla di almeno 20 dollari al mese.",
+      "source": "Wonder Tools",
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Ferrari · Vertici",
+      "title": "Vasseur lascia la Ferrari: si dimette da team principal",
+      "summary": "Frédéric Vasseur ha annunciato lunedì 14 dicembre le dimissioni da team principal della Ferrari, che le ha accolte. Guidava la squadra dal dicembre 2022 e ufficialmente ha indicato motivi personali. John Elkann ha commentato che la passione c'è e ora servono i risultati. Si apre il tema dei successori, con nomi come Rivola, Coletta e Horner, e di un modello di gestione da ridisegnare in vista del 2027.",
+      "note": "I nomi dei possibili successori sono ipotesi della newsletter, non annunci; la frase di Elkann non l'ho trovata in altre fonti.",
+      "source": "Sky Sport Insider",
+      "url": "https://sport.sky.it/formula-1/f1-frederic-vasseur-ferrari-chi-e"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Figc · Elezioni",
+      "title": "Galliani è il nuovo presidente della Figc: batte Malagò con il 61,9% dei voti",
+      "summary": "Adriano Galliani è stato eletto presidente della Federcalcio con il 61,9% dei voti, battendo Giovanni Malagò, eletto a giugno. Galliani ha detto di non voler restare più di due anni. Il primo nodo è il Club Italia: Claudio Ranieri aveva annunciato le dimissioni in caso di vittoria di Galliani. Malagò ha affermato che chi ha messo microspie nel suo ufficio non lo voleva in Federazione.",
+      "note": "Non ho trovato una seconda fonte online che confermi la percentuale; le frasi sulle microspie sono dichiarazioni di Malagò.",
+      "source": "Sky Sport Insider",
+      "url": null
+    },
+    {
+      "tag": "Attualità",
+      "k": "Friuli · Classifica",
+      "title": "Qualità della vita: Trieste quarta, Udine settima, il Friuli Venezia Giulia resta in alto",
+      "summary": "Nella classifica sulla qualità della vita ripresa dal Messaggero Veneto, il Friuli Venezia Giulia si conferma fra le regioni migliori: Trieste conquista il quarto posto nazionale, Udine il settimo, ma perde quattro posizioni, Pordenone il dodicesimo e Gorizia il ventiduesimo. Il sindaco di Udine, De Toni, commenta che è il risultato delle tante interazioni sul territorio.",
+      "note": "Non ho trovato la classifica originale: altre indagini del 2026 danno posizioni diverse per queste province, quindi i posti dipendono dalla graduatoria usata.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "tag": "Attualità",
+      "k": "Usa · Canapa",
+      "title": "Usa: dall'11 dicembre vietati i prodotti di canapa con oltre 0,4 mg di THC a confezione",
+      "summary": "È scattato negli Stati Uniti il divieto federale sui prodotti derivati dalla canapa che contengono più di 0,4 milligrammi di THC per confezione. La norma, inserita nella legge di bilancio di novembre 2025, chiude una falla che aveva fatto nascere un settore in forte crescita negli Stati dove la cannabis ricreativa è vietata. Il limite vale per l'intera confezione: una lattina con 5 mg lo supera di oltre dodici volte. Un giudice del Texas ha respinto la richiesta d'urgenza del settore di bloccarlo.",
+      "note": "Le fonti non concordano su tutti i dettagli di calendario; il settore chiede una regolamentazione al posto del divieto.",
+      "source": "The DONUT",
+      "url": "https://www.axios.com/2026/12/11/federal-thc-ban-drinks-gummies-hemp"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Europa · Sabotaggi",
+      "title": "Sabotaggi sospetti russi in Europa: +16% in un anno, quasi doppi incendi ed esplosivi",
+      "summary": "Secondo l'Istituto internazionale di studi strategici (Iiss), gli incidenti di sabotaggio sospettati di legami con la Russia in Europa sono aumentati del 16% nei dodici mesi fino a settembre, mentre quelli con incendi dolosi ed esplosivi sono circa raddoppiati. Fra gli episodi citati ci sono missili caduti in Polonia, cargo colpiti al largo di Romania e Bulgaria e basi Starlink prese di mira. Mosca nega. Si teme un attacco con molte vittime che potrebbe portare la Nato a invocare l'articolo 5.",
+      "note": "Il comunicato Iiss parla di +14%, la stampa di +16%; l'attribuzione alla Russia è dei governi europei.",
+      "source": "The DONUT",
+      "url": "https://aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Usa · Pensioni",
+      "title": "Usa: Principal Financial, clienti ancora senza accesso ai conti pensione dopo 11 giorni",
+      "summary": "Nella notte di domenica alcuni clienti di Principal Financial Group non riuscivano ancora ad accedere ai propri conti pensione, undici giorni dopo che la società aveva spento i sistemi per attività sospette. A fine 2025 Principal gestiva circa 625 miliardi di dollari per 11,3 milioni di partecipanti e assicura che i risparmi restano al sicuro e investiti. Non ha parlato di attacco informatico né dato una data certa per il ripristino completo. Venerdì il titolo è calato di oltre il 6%.",
+      "note": "Il giorno di inizio varia fra le fonti (2 o 3 dicembre) e la causa resta non confermata dall'azienda.",
+      "source": "The DONUT",
+      "url": "https://cbsnews.com/news/principal-financial-outage-401k-access-systems-offline"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Scienza · Pelle",
+      "title": "Mappa AI della pelle: le ghiandole come «bunker» delle cellule immuni di eczema e psoriasi",
+      "summary": "Il Wellcome Sanger Institute, in uno studio su Nature Medicine del 10 dicembre, ha usato l'AI per costruire una mappa della pelle umana da circa 3,7 milioni di cellule, divise in 26 «nicchie». Sei sono legate a eczema o psoriasi e due non erano mai state viste al microscopio. Le ghiandole sebacee e sudoripare sembrano ospitare cellule immuni che sfuggono alle cure, e ciò potrebbe spiegare perché le malattie tornano quando la terapia si interrompe. La mappa è ad accesso aperto.",
+      "note": "È ricerca di base, senza ancora terapie derivate; dati dal comunicato e dalla stampa, non ho letto lo studio.",
+      "source": "Mindstream",
+      "url": "https://www.eurekalert.org/news-releases/1155010"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Cibo · Sapori",
+      "title": "McCormick: il sapore del 2027 sarà l'hojicha, tè verde giapponese tostato",
+      "summary": "McCormick, azienda di spezie, ha scelto l'hojicha come «sapore dell'anno» per il 2027 insieme al suo rapporto sulle tendenze. È un tè verde giapponese tostato, più dolce e dal gusto di nocciola, che la società presenta come il tè per chi beve caffè, dopo il successo del matcha. Le altre tre tendenze del rapporto sono bere il piatto, cibi fermentati e botaniche. Sono previsti prodotti in edizione limitata, senza date.",
+      "note": "È una previsione commerciale dell'azienda, non una misura dei consumi.",
+      "source": "The Hustle",
+      "url": "https://www.foodbusinessnews.net/articles/31460-hojicha-named-flavor-of-the-year-for-2027"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Moda · Social",
+      "title": "Una parodia delle felpe «Parke»: lo studente David Kim ne vende 600 in due settimane",
+      "summary": "Le felpe a collo alto con il nome ricamato dell'influencer Chelsea Parke costano 130 dollari e sono diventate un simbolo nei campus americani. David Kim, studente dell'Università della Georgia, ha girato un finto documentario sull'«epidemia Parke» e ha messo in vendita felpe con il proprio nome. Secondo il New York Times, ripreso da The Hustle, ne ha vendute oltre 600 in due settimane, incassando circa 30.000 dollari.",
+      "note": "Le cifre cambiano da una fonte all'altra: Her Campus parla di circa 49.000 dollari in totale.",
+      "source": "The Hustle",
+      "url": "https://thehustle.co/news/how-one-students-parody-of-a-trendy-sweatshirt-went-viral"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Fotografia · Aurore",
+      "title": "Aurore boreali: oltre 1.500 foto al concorso 2026, ne vengono premiate 25",
+      "summary": "Capture the Atlas ha annunciato i vincitori della nona edizione del Northern Lights Photographer of the Year: oltre 1.500 immagini inviate e 25 premiate, di autori di una decina di nazionalità. Fra quelle citate dalla stampa ci sono la Via Lattea contrapposta all'aurora, firmata da Guillaume Scheib, e un'aurora sopra un mulino a vento olandese, di Koen van Barneveld.",
+      "note": "Non ho potuto consultare l'elenco completo; il numero di nazionalità varia fra le testate.",
+      "source": "The DONUT",
+      "url": "https://petapixel.com/2026/12/07/the-stellar-winners-of-the-2026-northern-lights-photographer-of-the-year/"
+    }
+  ]
+}

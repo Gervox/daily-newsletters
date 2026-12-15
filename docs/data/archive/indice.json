@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-15",
+      "edition": "mattina",
+      "titles": [
+        "OpenAI lancia Skydive: ChatGPT usa il computer in tempo reale, 17 volte più veloce",
+        "Nvidia terrà la proprietà dei sistemi AI venduti ai cloud esteri, contro il contrabbando",
+        "Anthropic, 490.074 interviste in 180 Paesi: la richiesta principale è un'AI più sicura"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "edition": "mattina",
       "titles": [
