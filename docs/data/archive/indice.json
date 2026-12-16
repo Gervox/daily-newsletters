@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "edition": "mattina",
+      "titles": [
+        "Anthropic alza a «basso» il rischio di disallineamento e rinvia il prossimo modello",
+        "OpenAI posta 12 manoscritti su abc, Schanuel e Riemann esteso, non ancora rivisti",
+        "Hacker con AI violano 81 server pubblici Usa in meno di 13 ore, dice Infrawatch"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "edition": "mattina",
       "titles": [

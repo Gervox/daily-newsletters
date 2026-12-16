@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-16",
+  "edition": "mattina",
+  "newsletters": 33,
+  "news": [
+    {
+      "k": "Anthropic · Rischi",
+      "title": "Anthropic alza a «basso» il rischio di disallineamento e rinvia il prossimo modello",
+      "summary": "In un aggiornamento del rapporto sui rischi di agosto, Anthropic porta da «molto basso» a «basso» il rischio di disallineamento catastrofico e sposta da «basso» a «incerto» quello legato alla ricerca AI automatizzata. Il motivo è Model 7, il modello interno non ancora rilasciato, più capace dei precedenti. L'azienda rinvia di almeno sei settimane l'addestramento del prossimo modello di punta, sposta oltre 100 persone su sicurezza e allineamento e prova un'attesa di 14 giorni prima di usare i nuovi modelli nella ricerca.",
+      "note": "Sono valutazioni dell'azienda stessa; le fonti non concordano sul ruolo di eventuali incidenti nella decisione.",
+      "source": "The Rundown AI",
+      "url": "https://anthropic.com/news/risk-report-updates"
+    },
+    {
+      "k": "OpenAI · Matematica",
+      "title": "OpenAI posta 12 manoscritti su abc, Schanuel e Riemann esteso, non ancora rivisti",
+      "summary": "Il 12 dicembre OpenAI ha messo su GitHub dodici manoscritti prodotti da un modello interno non rilasciato. Rivendicano risultati sulla congettura abc, su quella di Schanuel e su una versione estesa dell'ipotesi di Riemann per ogni campo di numeri. Il matematico Andrew Sutherland ha ricostruito i file su abc e Riemann con il verificatore Lean e i controlli passano, mentre quelli su Schanuel erano ancora in corso. Nessun testo è stato rivisto da altri matematici.",
+      "note": "Superare Lean non prova che gli enunciati formali coincidano con le congetture classiche; OpenAI parla di materiale di ricerca grezzo e a ottobre ne aveva ritirati tre.",
+      "source": "The Rundown AI",
+      "url": "https://forklog.com/hub/en/ai/openai-posts-12-math-preprints-a-lean-proof-passes-independent-checks/"
+    },
+    {
+      "k": "Sicurezza · AI",
+      "title": "Hacker con AI violano 81 server pubblici Usa in meno di 13 ore, dice Infrawatch",
+      "summary": "La società di sicurezza Infrawatch riferisce che il 9 e 10 dicembre un gruppo di lingua cinese ha installato accessi nascosti su 81 server di enti pubblici americani: sette agenzie federali, tre tribunali federali, dieci enti statali e 45 comuni. In 31 casi ha ottenuto il controllo completo. Sfruttava una falla del server web IIS di Microsoft, un giorno dopo la correzione, e secondo Infrawatch usava quasi certamente ARTEX, un sistema di attacco automatizzato. I tentativi su oltre 1.300 server militari sono falliti.",
+      "note": "Dati di Infrawatch non confermati dalle vittime e attribuzione incerta. Una newsletter cita anche NASA e Dipartimento dell'Energia: non trovo conferme.",
+      "source": "AI Snacks",
+      "url": "https://cryptobriefing.com/chinese-speaking-hackers-ai-breach-us-government-websites"
+    },
+    {
+      "k": "OpenAI · Ricavi",
+      "title": "WSJ: i prodotti business di OpenAI sono al 42% sotto l'obiettivo del quarto trimestre",
+      "summary": "Secondo il Wall Street Journal, che cita documenti finanziari riservati, a novembre il fatturato dei prodotti per le aziende di OpenAI era indietro del 42% rispetto all'obiettivo interno del quarto trimestre, in quasi tutti i segmenti. GitHub, Jane Street e OpenRouter, insieme, spendevano il 95% in meno sulla versione più costosa di GPT-6.2 Astra rispetto al modello precedente. Il giornale lega il ritardo all'accoglienza fredda di GPT-6.2 e ai tagli di prezzo; la dirigenza punta su GPT-6.3 Astra.",
+      "note": "Cifre di fonti anonime, senza commenti delle aziende. Un precedente articolo del Journal indicava un ritardo del 20%.",
+      "source": "The Rundown AI",
+      "url": "https://stockanalysis.com/news/openai-misses-business-revenue-goal-42-percent/"
+    },
+    {
+      "k": "DeepSeek · Modelli",
+      "title": "DeepSeek lancia V4.1 Flash: pesi aperti e prezzi da 0,15 dollari per milione di token",
+      "summary": "DeepSeek ha pubblicato V4.1 Flash, aggiornamento del suo modello economico con pesi scaricabili e licenza MIT. Secondo la newsletter The Code sale da 32 a 56 punti nell'indice di Artificial Analysis, uno in più di Claude Sonnet 5.5, con prezzi da 0,15 dollari per milione di token in ingresso e 0,60 in uscita. L'azienda dice di averlo addestrato su chip Nvidia e Huawei, mentre gli Stati Uniti stringono l'accesso della Cina all'hardware avanzato.",
+      "note": "La pagina di Artificial Analysis riporta punteggi diversi (39 con ragionamento massimo): i numeri dipendono dalla versione dell'indice.",
+      "source": "The Code",
+      "url": "https://artificialanalysis.ai/models/releases/deepseek-v4-1-flash"
+    },
+    {
+      "k": "G20 · Attacchi hacker",
+      "title": "G20: l'Australia chiede a OpenAI, Anthropic e Google aiuto contro gli attacchi hacker",
+      "summary": "A margine del G20 di Miami il premier australiano Anthony Albanese ha incontrato i capi di OpenAI, Anthropic e Google. Il governo collega le AI a un'ondata di attacchi contro aziende e uffici pubblici australiani, fra cui Woolworths, NAB e Bunnings, e chiede che siano parte della soluzione e non del problema. Albanese ha anticipato norme nazionali sull'AI in Parlamento nel 2027. Secondo Mindstream il Regno Unito metterà la governance dell'AI al centro della presidenza del G20 nel 2027, mentre Trump è contrario a nuove restrizioni.",
+      "note": "OpenAI dice di non avere prove di legami con i suoi sistemi; nessuna fonte collega i modelli delle tre aziende agli attacchi. Le date degli incontri variano da una fonte all'altra.",
+      "source": "Mindstream",
+      "url": "https://www.thenewdaily.com.au/life/tech/2026/12/14/anthony-albanese-g20-ai-bosses"
+    },
+    {
+      "k": "Virginia · Regole AI",
+      "title": "Virginia: la governatrice vuole poter tagliare il calcolo ai modelli AI pericolosi",
+      "summary": "Il 10 dicembre la governatrice Abigail Spanberger ha presentato un pacchetto di leggi sull'AI per la sessione 2027. Prevede poteri d'emergenza per limitare la potenza di calcolo dei modelli giudicati pericolosi, con multe fino a un milione di dollari al giorno per chi non obbedisce, regole di sicurezza e segnalazione degli incidenti per i modelli più avanzati e pene penali per chi toglie le protezioni ai modelli aperti per commettere reati.",
+      "note": "È una proposta, non una legge: deve passare dall'Assemblea. Non è chiaro come verrebbe definito «pericoloso».",
+      "source": "The Rundown AI",
+      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/"
+    },
+    {
+      "k": "Cloudflare · Contratto",
+      "title": "Cloudflare firma un contratto da oltre 8,6 miliardi di dollari con un laboratorio AI",
+      "summary": "Il 14 dicembre Cloudflare ha annunciato un accordo di sette anni da oltre 8,6 miliardi di dollari con un'azienda americana di intelligenza artificiale non nominata: 7,9 miliardi per infrastruttura di calcolo basata su CPU e più di 750 milioni per servizi cloud. L'azienda stima che entro cinque anni gli agenti AI online saranno mille volte più numerosi delle persone. Secondo The Update, Cloudflare alza anche le previsioni di ricavi dell'anno, a quasi 3 miliardi.",
+      "note": "Il cliente non è stato indicato. L'aumento delle previsioni di ricavi è riportato da The Update e non l'ho verificato.",
+      "source": "The Update",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    },
+    {
+      "k": "Google · TensorFlow",
+      "title": "Google mette TensorFlow in manutenzione: la 2.22 è l'ultima con novità",
+      "summary": "Con TensorFlow 2.22, uscito il 9 o 10 dicembre secondo le fonti, Google passa il framework alla sola manutenzione: le prossime versioni avranno solo correzioni critiche e aggiornamenti delle dipendenze. Per i nuovi progetti di AI generativa l'azienda indica Keras 3, JAX e TorchTPU; chi usa TensorFlow Lite è indirizzato a LiteRT. Non è una chiusura e non c'è una data di fine del periodo di manutenzione.",
+      "note": "Fonti secondarie: non ho trovato l'annuncio ufficiale di Google e le date divergono di un giorno.",
+      "source": "8020AI",
+      "url": "https://aiweekly.co/alerts/google-moves-tensorflow-into-maintenance-mode-at-222-release"
+    },
+    {
+      "k": "Nvidia · Compensi",
+      "title": "Nvidia porta lo stipendio di Jensen Huang a 1 dollaro fino all'anno fiscale 2028",
+      "summary": "Un documento depositato il 9 dicembre presso la Sec fissa a un dollaro l'anno lo stipendio base di Jensen Huang fino alla fine dell'anno fiscale 2028, a gennaio 2028. Il comitato compensi aveva approvato il 7 dicembre; Huang resta escluso da incentivi in denaro e nuovi premi azionari. Il suo compenso era stato di 36,3 milioni di dollari nell'anno fiscale 2026. Nello stesso documento la direttrice finanziaria Colette Kress e il responsabile legale Tim Teter ricevono premi di fidelizzazione da 15 milioni ciascuno.",
+      "note": "Dettagli dalla stampa sul documento Sec. Il taglio è in gran parte simbolico: il patrimonio di Huang è quasi tutto in azioni.",
+      "source": "The Hustle",
+      "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Agenti AI",
+      "title": "DigitalOcean Managed Agents",
+      "summary": "Servizio cloud che fa girare agenti di programmazione come Claude Code, Codex e OpenCode in ambienti isolati e persistenti. Ogni sessione ha una micro macchina virtuale propria, si può mettere in pausa e riprendere da un altro dispositivo, e le azioni sensibili richiedono approvazione umana.",
+      "note": "Risulta in anteprima pubblica; prezzi non indicati nelle fonti che ho trovato.",
+      "source": "The Rundown AI",
+      "url": "https://docs.digitalocean.com/products/managed-agents/"
+    },
+    {
+      "k": "Modelli AI",
+      "title": "Connettore OpenRouter per Claude",
+      "summary": "Aggiunge a Claude un connettore per interrogare altri modelli tramite OpenRouter, per esempio chiedendo a un secondo modello di controllare una bozza. Si configura in una decina di minuti come connettore personalizzato, con accesso OAuth e un tetto di spesa che si può abbassare.",
+      "note": "Le richieste a pagamento consumano crediti OpenRouter e la chiave dura al massimo sette giorni.",
+      "source": "The AI Enterprise",
+      "url": "https://openrouter.ai/docs/guides/overview/mcp-server"
+    },
+    {
+      "k": "Documenti AI",
+      "title": "Open Artifact",
+      "summary": "Progetto open source con cui un agente di programmazione crea slide, fogli di calcolo, documenti e lavagne come file modificabili. Si commentano le parti sbagliate e il commento torna all'agente per la correzione; si esporta in PDF, PPTX, XLSX, Word e altri formati.",
+      "note": "Progetto giovane (versione 0.14, licenza Apache-2.0): da provare con cautela.",
+      "source": "TAAFT",
+      "url": "https://github.com/JimLiu/open-artifact"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "ICM Architect",
+      "summary": "Skill open source (licenza MIT) che trasforma la descrizione di un processo in una cartella di lavoro ordinata, con fasi numerate e controlli, che un agente AI può seguire passo per passo. Può anche riorganizzare una cartella già esistente.",
+      "note": "Progetto personale su GitHub: serve un agente compatibile con le skill, per esempio Claude Code.",
+      "source": "TAAFT",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "k": "Finanza",
+      "title": "Concourse",
+      "summary": "Piattaforma che permette ai team finanziari di creare agenti AI in linguaggio naturale, collegati a gestionale, database e banche già in uso. Gli agenti controllano i dati, segnalano ciò che richiede attenzione e svolgono lavori come riconciliazioni e solleciti, nei limiti dei permessi.",
+      "note": "Prezzi non chiari: le fonti parlano sia di uso gratuito sia di tariffe a consumo.",
+      "source": "Horizon AI",
+      "url": "https://www.ycombinator.com/companies/concourse"
+    },
+    {
+      "k": "Analisi agenti",
+      "title": "Agnost AI",
+      "summary": "Analizza le conversazioni reali degli agenti AI di chat e voce per trovare dove gli utenti si bloccano o gli agenti sbagliano, errori che i test preparati prima non vedono. I problemi più importanti diventano proposte di correzione da rivedere.",
+      "note": "Funzioni dichiarate dall'azienda; l'integrazione richiede poche righe di codice oppure OpenTelemetry.",
+      "source": "Horizon AI",
+      "url": "https://agnost.ai/"
+    },
+    {
+      "k": "Sviluppo",
+      "title": "Supabase CLI v3",
+      "summary": "Nuova versione del programma da terminale di Supabase pensata per i coding agent: l'agente può leggere log e dati di produzione per capire e diagnosticare i problemi. I comandi lavorano in locale per impostazione predefinita e chiedono conferma prima di modificare un progetto remoto.",
+      "note": "Cambia alcuni comandi: prima di aggiornare conviene leggere la guida alla migrazione.",
+      "source": "Supabase",
+      "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging"
+    },
+    {
+      "k": "Sviluppo",
+      "title": "Claude Code /eval-builder",
+      "summary": "Comando di Claude Code che mette alla prova /code-review sulla storia del proprio repository: sceglie vecchie richieste di modifica con bug e altre sane, mostra quali errori sono stati trovati e aiuta a scrivere regole in REVIEW.md per ridurre quelli mancati.",
+      "note": "In beta pubblica: serve un abbonamento Claude (non basta una chiave API) e Claude Code 2.1.346 o successivo.",
+      "source": "The Code",
+      "url": "https://code.claude.com/docs/en/eval-builder"
+    },
+    {
+      "k": "Foto",
+      "title": "PortraitAI",
+      "summary": "App che trasforma un selfie in un ritratto dipinto in stile Settecento; secondo la newsletter ha oltre 100 filtri, dai cartoni animati a Halloween. È gratuita, con acquisti dentro l'app.",
+      "note": "Su App Store risulta solo per iPhone, con filtri extra a pagamento; non ho trovato conferma di una versione Android.",
+      "source": "Mindstream",
+      "url": "https://apps.apple.com/app/id1474684190"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Salute · Cuore",
+      "title": "Linee guida Usa sul cuore: l'alcol non protegge, sconsigliata la cannabis frequente",
+      "summary": "Il 10 dicembre le società americane di cardiologia ACC e AHA hanno aggiornato le linee guida sulla prevenzione di infarto e ictus. Bere non porta benefici al cuore, e già circa un bicchiere al giorno è collegato a piccoli aumenti della pressione. Per la prima volta c'è un'indicazione sulla cannabis: astenersi dall'uso frequente è considerato ragionevole. Fra le altre novità, la prevenzione deve cominciare dall'infanzia e agli adulti servono almeno due giorni a settimana di esercizi di forza.",
+      "note": "Le linee guida non definiscono cosa sia uso «frequente» di cannabis e le prove sono in gran parte osservazionali.",
+      "source": "The DONUT",
+      "url": "https://acc.org/About-ACC/Press-Releases/2026/12/10/21/18/Updated-ACC-AHA-Guideline-Emphasizes-Primary-Prevention"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Basket · Eurolega",
+      "title": "Eurolega a 24 squadre dal 2027-28, mentre si va verso le franchigie",
+      "summary": "L'Eurolega di basket passerà da 20 a 24 squadre dalla stagione 2027-28, mentre prosegue il percorso che trasformerà i club in franchigie; la stagione 2026-27 resta a 20. La proposta di novembre prevede due conference come nell'NBA, con ogni squadra che affronta due volte le avversarie della propria e una volta quelle dell'altra. Sky Sport Insider aggiunge che dal prossimo mese le squadre israeliane dovrebbero tornare a giocare nel loro Paese.",
+      "note": "Le fonti che ho trovato confermano l'allargamento ma non tutte le franchigie risultano assegnate; il rientro delle squadre israeliane è solo previsto.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.eurohoops.net/en/euroleague/2043071/euroleague-outlines-new-24-team-format-for-2027-28/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "G20 · Ucraina",
+      "title": "G20 di Miami: Putin interviene in video, Zelensky non è invitato",
+      "summary": "Il vertice si è aperto a Miami lunedì 14 dicembre con Putin collegato in video su invito di Donald Trump, mentre Zelensky non è stato invitato. Secondo Sky TG24 Insider, Putin ha negato che si tratti di un'invasione e si è detto pronto a trattare; la premier Meloni ha replicato che quella russa è un'invasione e che Mosca è la principale minaccia a pace e crescita. Fra i temi in agenda anche intelligenza artificiale, commercio e terre rare.",
+      "note": "Le parole di Putin e Meloni vengono dalla newsletter di Sky TG24 Insider: non ho trovato una cronaca che le riporti.",
+      "source": "Sky TG24 Insider",
+      "url": "https://it.euronews.com/2026/12/13/g20-a-miami-trump-riunisce-i-big-del-mondo-ma-lascia-fuori-zelensky"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Friuli · Inchiesta",
+      "title": "Fondi per eventi e concerti in Fvg: 15 indagati, tra loro due assessori regionali",
+      "summary": "La Procura di Udine indaga su presunte irregolarità nella concessione di finanziamenti pubblici per eventi e concerti in Friuli Venezia Giulia tra il 2022 e il 2026. Gli indagati sono 15; fra loro compaiono gli assessori regionali Riccardo Riccardi e Sergio Emidio Bini. Martedì 15 dicembre all'alba la Guardia di Finanza ha perquisito le sedi delle società organizzatrici e gli uffici regionali, recuperando documenti e dispositivi. L'ipotesi di reato è corruzione.",
+      "note": "Essere indagati non significa essere colpevoli. Fonte unica: la newsletter del Messaggero Veneto; non ho trovato altri articoli online.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Streaming · Microdrame",
+      "title": "Microdrame: serie da un minuto fatte quasi tutte con l'AI e già un affare da miliardi",
+      "summary": "Le microdrame sono serie verticali pensate per il telefono, con episodi anche di un solo minuto: i primi sono gratis, poi scatta il pagamento. Secondo The DONUT, quattro app del genere hanno superato Netflix per download nel primo trimestre 2026 e oltre il 90% delle nuove produzioni cinesi è creato con l'AI. Pechino ha avviato una campagna contro trame su miliardari ed eredi segreti, mentre Peacock e Fox puntano sul formato.",
+      "note": "Le cifre cambiano da una fonte all'altra: Screen Daily scrive che i titoli AI sono circa nove su dieci in Cina ma solo il 20% degli incassi.",
+      "source": "The DONUT",
+      "url": "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Sport · Insolito",
+      "title": "Una maratona dentro un Ikea di Londra: 120 corridori e 34 giri tra i mobili",
+      "summary": "Domenica 13 dicembre 120 persone hanno corso 42 chilometri dentro il negozio Ikea di Croydon, a sud di Londra, in 34 giri tra salotti, camere e cucine allestiti. Venti erano dipendenti. I posti, a 80 sterline, sono finiti in pochi minuti, con quasi mille persone in lista d'attesa. Parte dell'incasso è andata a Shelter, associazione contro la mancanza di una casa. Ai traguardi, medaglia da montare e polpette.",
+      "note": "",
+      "source": "The Hustle",
+      "url": "https://www.ctvnews.ca/lifestyle/article/for-120-runners-a-spin-through-an-ikea-store-in-london-becomes-a-real-marathon/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Storia · Asta",
+      "title": "La bozza di «I have a dream» va all'asta da Christie's: attesi oltre 10 milioni",
+      "summary": "Christie's venderà a New York il 22 gennaio 2027 la bozza manoscritta di sette pagine del discorso «I have a dream» di Martin Luther King, l'unica nota, ritrovata nel 2024 in un cassetto. La casa d'aste prevede almeno 10 milioni di dollari, con ricavato in beneficenza. Il testo non contiene la frase «I have a dream», tra le più famose del discorso del 1963: King la improvvisò dopo che la cantante Mahalia Jackson gli gridò di parlare del sogno.",
+      "note": "Una fonte scrive che Christie's non ha reso pubblica una stima; altre riportano «almeno 10 milioni».",
+      "source": "Sky TG24 Insider",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/16/handwritten-draft-of-mlks-i-have-a-dream-speech-to-go-on-display-before-its-sold-at-auction"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Ricerca · Profumi",
+      "title": "AromaGen, il ciondolo del MIT che crea un profumo da una descrizione a parole",
+      "summary": "AromaGen è un dispositivo da collo del Media Lab del MIT con 12 aromi base. Si descrive a parole l'odore voluto, per esempio «dolce e floreale», e un'AI sceglie la miscela, poi piccole ventole la diffondono a soffi; si può correggere con frasi come «meno acido». In uno studio con 26 persone, gli aromi preparati dall'AI sono stati riconosciuti circa il 70% delle volte, come quelli fatti da esperti.",
+      "note": "È un progetto di ricerca e non riesce sempre al primo colpo: la spiaggia è venuta molto diversa dall'originale, il bucato appena lavato quasi perfetto.",
+      "source": "TAAFT",
+      "url": "https://www.sciencenews.org/article/ai-smellorator-scents"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Videogiochi · Ban",
+      "title": "GTA VI: giocatori Xbox sospesi per un obiettivo con una parolaccia nel titolo",
+      "summary": "Dopo l'uscita di GTA VI alcuni giocatori Xbox hanno segnalato restrizioni agli account per un obiettivo della storia, sbloccabile dopo il secondo capitolo, che ha una parolaccia nel nome. Il sospetto è che la moderazione automatica scatti quando l'obiettivo compare nel flusso attività pubblico. Mindstream scrive che Microsoft sta annullando le sospensioni e ha corretto il problema. Fra i rimedi indicati dai giocatori c'è spegnere il caricamento automatico di clip e catture.",
+      "note": "Microsoft non ha confermato pubblicamente la causa; le fonti che ho trovato non riportano l'annullamento dei ban, che viene solo da Mindstream.",
+      "source": "Mindstream",
+      "url": "https://www.notebookcheck.net/GTA-6-Xbox-a-are-being-banned-for-story-achievement-with-vulgar-name.1476309.0.html"
+    }
+  ]
+}
