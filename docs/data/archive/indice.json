@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "edition": "mattina",
+      "titles": [
+        "OpenAI dice che un suo modello ha dimostrato la congettura di Beal; la prova passa Lean",
+        "Anthropic: 43.000 agenti Claude attivi insieme, contro 5.300 dipendenti",
+        "OpenAI propone un'agenzia federale per limitare e ispezionare i modelli AI più potenti"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "edition": "mattina",
       "titles": [

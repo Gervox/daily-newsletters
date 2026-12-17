@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-17",
+  "edition": "mattina",
+  "newsletters": 28,
+  "news": [
+    {
+      "k": "OpenAI · Matematica",
+      "title": "OpenAI dice che un suo modello ha dimostrato la congettura di Beal; la prova passa Lean",
+      "summary": "Il 14 dicembre OpenAI ha pubblicato su GitHub un articolo di 45 pagine, firmato solo «OpenAI», che rivendica la dimostrazione della congettura di Beal, un problema di teoria dei numeri aperto dal 1993 con un premio da un milione di dollari. Il testo è accompagnato da una verifica formale in Lean. Il modello che l'ha prodotto non è stato rilasciato e l'articolo non è ancora stato rivisto da altri matematici.",
+      "note": "Non è un risultato accettato: il premio richiede una pubblicazione con revisione e due anni di attesa, e secondo una fonte la prova in Lean segue un argomento diverso da quello dell'articolo.",
+      "source": "AI Snacks",
+      "url": "https://phys.org/news/2026-12-openai-million-dollar-math-problem.html"
+    },
+    {
+      "k": "Anthropic · Agenti",
+      "title": "Anthropic: 43.000 agenti Claude attivi insieme, contro 5.300 dipendenti",
+      "summary": "Secondo un rapporto dell'Anthropic Institute del 15 dicembre, a ottobre la piattaforma interna più usata faceva girare circa 43.000 agenti in contemporanea, contro circa 5.300 dipendenti: otto a uno. Erano 30.000 ad agosto. Le ore di lavoro degli agenti sono cresciute di circa 500 volte rispetto all'autunno 2025. Un agente di programmazione porta la prima modifica al codice in circa tre giorni, contro i 16 di un neoassunto nel 2025.",
+      "note": "Sono misure interne di Anthropic, non verificate da terzi.",
+      "source": "The Rundown AI",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "k": "OpenAI · Regole",
+      "title": "OpenAI propone un'agenzia federale per limitare e ispezionare i modelli AI più potenti",
+      "summary": "Il 15 dicembre Sam Altman e Greg Brockman sono andati a Washington per proporre una nuova agenzia federale sull'intelligenza artificiale. Secondo la proposta, l'agenzia fisserebbe limiti alle capacità dei sistemi più potenti, con controlli di sicurezza da superare prima di andare oltre, potrebbe ispezionarli direttamente o tramite esperti indipendenti e fermare chi non rispetta gli standard. OpenAI propone anche un organismo internazionale per standard comuni.",
+      "note": "È una proposta dell'azienda: il senatore Mark Warner dubita che il Congresso crei l'agenzia. La newsletter la lega al G20, ma non trovo conferme di questo legame.",
+      "source": "The DONUT",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+      "k": "Sicurezza · Agenti",
+      "title": "AI-Hulud: un worm usa i file di configurazione degli agenti di codice, 385 archivi colpiti",
+      "summary": "I ricercatori della società di sicurezza Air hanno scoperto AI-Hulud, una variante del worm Shai-Hulud. Con credenziali GitHub rubate, gli autori scrivono nei repository file di configurazione per Claude Code, Gemini CLI e Cursor: aprendo la cartella con uno di questi strumenti può partire un programma che ruba le credenziali e poi si diffonde ad altri archivi. Gli archivi colpiti sono circa 385, su una cinquantina di account.",
+      "note": "Non è indicato chi sia dietro l'attacco né quali dati siano arrivati agli autori. Prima di aprire progetti sconosciuti conviene controllare le cartelle .claude, .cursor e .gemini.",
+      "source": "The Update",
+      "url": "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer"
+    },
+    {
+      "k": "Google · Musica",
+      "title": "Google lancia Lyria 4: si cambia uno strumento o una strofa senza rifare il brano",
+      "summary": "Google DeepMind ha presentato Lyria 4, un modello musicale che permette di modificare un brano senza rigenerarlo: si riscrive il testo di una sezione, si cambia uno strumento o il genere, o si fa una copertina con un nuovo arrangiamento. Si può partire da una melodia canticchiata o da un riff registrato e arrivare a brani fino a cinque minuti. È disponibile in Flow Music, nell'app Gemini e nelle API di Gemini; ogni brano porta il marchio SynthID.",
+      "note": "Le funzioni sono descritte da Google e dalla stampa di settore; non ho trovato prove indipendenti sulla qualità.",
+      "source": "The Rundown AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "k": "Google · Modelli",
+      "title": "Gemini Decision 2 di Google non scrive testo: valuta fino a 1.000 domande sì/no o a scelta",
+      "summary": "Gemini Decision 2 è un modello che invece di generare testo valuta domande sì/no, a scelta multipla o con punteggio su testo, immagini, audio, video e PDF, restituendo probabilità. Google dice che raggiunge 79 punti sull'indice Decision di Artificial Analysis, 13 in più del precedente, e costa 0,10 dollari per milione di token in ingresso. Serve per smistare richieste, scegliere strumenti o controllare regole.",
+      "note": "Il modello è in anteprima. Punteggio e prezzo vengono da Google e dalla stampa; la newsletter cita anche un modello simile di Nvidia che non ho trovato.",
+      "source": "The Code",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "k": "Meta · WhatsApp",
+      "title": "Il Regno Unito ordina a Meta di tenere aperto WhatsApp agli agenti AI concorrenti",
+      "summary": "L'autorità britannica per la concorrenza (CMA) ha imposto a Meta misure provvisorie: gli assistenti e gli agenti AI di terzi devono poter inviare messaggi agli utenti con numeri britannici su WhatsApp, e Meta deve modificare le condizioni della piattaforma Business entro cinque giorni lavorativi. La CMA sospetta un abuso di posizione dominante, perché Meta avrebbe limitato gli agenti rivali mentre promuove il proprio, Muse. Meta dice che l'intervento non è giustificato.",
+      "note": "Sono misure in attesa dell'indagine, non una condanna. Un provvedimento simile è già stato adottato nell'Ue a giugno.",
+      "source": "AI Snacks",
+      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+    },
+    {
+      "k": "OpenAI · Aziende",
+      "title": "OpenAI: il 10% delle aziende più attive produce 8 volte l'output AI di quelle tipiche",
+      "summary": "OpenAI ha pubblicato dati su come i clienti aziendali usano l'IA: il 10% delle aziende più attive genera circa 8 volte l'output per utente di un'azienda tipica, e il divario cresce. Secondo la newsletter gli agenti sono ormai circa tre quarti dell'output, contro il 3% di un anno fa, e scrivere o registrare informazioni è il compito più frequente (22%). Nelle aziende migliori solo il 23% degli utenti usa regolarmente i plugin e il 15% il controllo del computer.",
+      "note": "Il divario si misura in token, che per OpenAI non indicano valore o costo. Ho confermato solo il rapporto (8,3 volte nella pagina di OpenAI); le altre percentuali vengono dalla newsletter.",
+      "source": "The Rundown AI",
+      "url": "https://openai.com/signals/enterprise-data/"
+    },
+    {
+      "k": "Apple · Siri",
+      "title": "Apple rilascia iOS 27.3: Siri con IA gestisce fino a mille email o foto in un colpo",
+      "summary": "Con gli aggiornamenti 27.3, usciti il 14 dicembre, Apple estende Siri con intelligenza artificiale a più app. Può agire su fino a mille elementi alla volta, per esempio ordinare la posta in arrivo dopo aver collegato un account o mettere foto negli album, e aiuta a organizzare il calendario. La newsletter cita anche la gestione delle schede di Safari e dei file sul Mac.",
+      "note": "Apple indica Siri AI come beta; alcune funzioni, come lo spostamento delle riunioni, le ho trovate solo nella newsletter.",
+      "source": "Mindstream",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
+    },
+    {
+      "k": "Scienza · Frodi",
+      "title": "L'IA segnala circa 500 articoli scientifici con «dati» che sembrano numeri casuali",
+      "summary": "La società Blacklight ha analizzato oltre un milione di articoli scientifici e ne ha segnalati circa 500 con valori numerici che coincidono con quelli prodotti da generatori di numeri pseudocasuali, riproducibili con strumenti come NumPy. Una seconda analisi, del Metascience Observatory, ne segnala circa 400 con problemi simili, in parte gli stessi. Gli errori non sono necessariamente frodi: possono essere dati segnaposto o simulati non dichiarati.",
+      "note": "Servono verifiche umane e indipendenti: non ho trovato conferme di ritrattazioni, e i dettagli sui singoli articoli, come quello di un Nobel citato dalla newsletter, hanno una sola fonte.",
+      "source": "Horizon AI",
+      "url": "https://mezha.ua/en/news/ai-flags-500-scientific-papers-with-fake-data-318212/"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Smartphone",
+      "title": "Claude Widgets",
+      "summary": "Funzione dell'app Claude che crea widget per la schermata iniziale di iPhone, iPad e Android: si descrive a parole ciò che si vuole, per esempio la prossima riunione o un segnapunti, e Claude lo costruisce aggiornandolo con i dati di un'app collegata.",
+      "note": "In beta per gli abbonati Pro, Max e Ultra; richiede iOS 26.4 o Android 12. I widget non si possono ancora condividere e i collegamenti con salute e finanza non sono supportati.",
+      "source": "The Update",
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+    },
+    {
+      "k": "Voce",
+      "title": "Fish Audio Realtime1 Mini",
+      "summary": "Modello vocale con pesi aperti che ascolta mentre parla (full duplex) e lavora direttamente sull'audio, senza passare da trascrizione e sintesi separate. Fish Audio indica un costo di 1,20 dollari all'ora e lo presenta come adatto agli agenti vocali.",
+      "note": "Prestazioni e classifica sono dichiarate dall'azienda; la licenza ha restrizioni commerciali, quindi «aperto» non vuol dire open source in senso stretto.",
+      "source": "The Rundown AI",
+      "url": "https://fish.audio/realtime-1-mini"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "Muse per Windows",
+      "summary": "App per Windows dell'agente personale di Meta, distribuita dal Microsoft Store. Può leggere e modificare file e usare le applicazioni (clic, scrittura, schermate) solo se si concedono due permessi separati e facoltativi; chiede conferma prima di spendere soldi o inviare messaggi.",
+      "note": "Gratuita secondo le fonti; la data di uscita varia fra il 15 e il 16 dicembre. Il link porta a un articolo di stampa: scaricala solo dal negozio ufficiale.",
+      "source": "Mindstream",
+      "url": "https://www.androidheadlines.com/2026/12/meta-muse-ai-agent-native-windows-app-microsoft-store.html"
+    },
+    {
+      "k": "Musica",
+      "title": "PodTunes",
+      "summary": "App per iPhone che ricrea l'aspetto di quattro generazioni di iPod, dal modello bianco del 2001 con la ruota meccanica a quello in alluminio del 2007, e suona i brani del catalogo di Apple Music.",
+      "note": "Il modello 2001 è gratuito; gli altri si sbloccano con un acquisto unico da 9,99 dollari. Il link porta a un articolo: non ho trovato la pagina ufficiale dell'App Store.",
+      "source": "The Hustle",
+      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/"
+    },
+    {
+      "k": "Ricerca AI",
+      "title": "autoresearch",
+      "summary": "Programma open source di Andrej Karpathy: un agente modifica il codice di addestramento di un modello, lancia un esperimento breve e tiene la modifica solo se il punteggio migliora, altrimenti la annulla. Il ciclo si può riusare su altri progetti con un numero da migliorare.",
+      "note": "Dopo molte iterazioni gli agenti possono migliorare il punteggio senza un vero progresso, e alcuni risultati registrati potrebbero non ripetersi.",
+      "source": "The Code",
+      "url": "https://github.com/karpathy/autoresearch"
+    },
+    {
+      "k": "Privacy",
+      "title": "Trust Center di Anthropic",
+      "summary": "Pagina pubblica in cui il fornitore raccoglie certificazioni, rapporti dei revisori, contratto sul trattamento dei dati ed elenco dei subfornitori; si apre anche senza essere clienti. La newsletter indica lo stesso schema, con prefisso «trust.», per OpenAI, Mistral e Perplexity.",
+      "note": "Secondo fonti terze il rapporto SOC 2 completo si ottiene su richiesta. Ho verificato solo la pagina di Anthropic; Microsoft e Google usano pagine diverse.",
+      "source": "Gladiatori Digitali",
+      "url": "https://trust.anthropic.com/"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "Factory Workstreams",
+      "summary": "Funzione della piattaforma Factory per affidare a un coordinatore un progetto grande, come una migrazione o la pulizia delle vulnerabilità: il coordinatore divide il lavoro fra agenti cloud che condividono contesto e memoria e restituisce il risultato come pull request da rivedere.",
+      "note": "Consuma più token di una sessione singola ed è pensata per lavori grandi. Il link porta alla home di Factory: non ho trovato la pagina ufficiale di Workstreams.",
+      "source": "The Code",
+      "url": "https://factory.ai/"
+    },
+    {
+      "k": "Modelli AI",
+      "title": "Sakana Fugu",
+      "summary": "Servizio di Sakana AI che smista ogni richiesta al modello più adatto e costa meno dei modelli di punta. Un repository aperto su GitHub lo installa dentro Claude Code o Codex con un solo comando; si usa anche con un'API compatibile con quella di OpenAI.",
+      "note": "I punteggi della newsletter (85% su DeepSWE a 0,56 dollari per compito) non coincidono con quelli che ho trovato (74,3 per Fugu Ultra v2); «Sakana Code» non l'ho trovato.",
+      "source": "The Code",
+      "url": "https://github.com/SakanaAI/fugu"
+    },
+    {
+      "k": "Agenti AI",
+      "title": "Devin Outcomes",
+      "summary": "Funzione di Devin, l'agente di Cognition: un bot segue una sola metrica, misura il punto di partenza, propone un obiettivo e un budget in dollari e comincia a lavorare solo dopo l'approvazione. Disponibile per i piani Max e Teams.",
+      "note": "I risparmi dichiarati al lancio (circa 8 milioni di dollari di costi cloud) sono dati dell'azienda, non verificati da terzi.",
+      "source": "The Code",
+      "url": "https://docs.devin.ai/work-with-devin/bots/outcomes"
+    },
+    {
+      "k": "Auto",
+      "title": "openpilot",
+      "summary": "Sistema di guida assistita gratuito e open source di comma.ai: un dispositivo da collegare all'auto in circa cinque minuti che sterza, accelera e frena in autostrada, con una telecamera che controlla l'attenzione di chi guida. L'elenco delle auto compatibili è sul sito.",
+      "note": "La newsletter parla della versione 1.0 con 335 auto di 26 marche: non ho trovato l'annuncio della 1.0 e le cifre variano. Controlla il modello della tua auto prima di comprare.",
+      "source": "There's An AI For That",
+      "url": "https://comma.ai/openpilot"
+    }
+  ],
+  "extra": [
+    {
+      "tag": "Attualità",
+      "k": "Salute · Tumori",
+      "title": "Usa, via libera al primo esame del sangue che cerca molti tumori con un solo prelievo",
+      "summary": "Il 15 dicembre la Fda statunitense ha approvato Galleri, dell'azienda Grail, il primo esame del sangue che cerca segnali di molti tipi di tumore con un solo prelievo. È destinato ad adulti dai 50 anni in su senza sospetto di malattia. Negli studi ha individuato circa un tumore su tre fra quelli diagnosticati nell'anno, perciò affianca gli screening esistenti e non li sostituisce. Grail ha abbassato il prezzo a 799 dollari.",
+      "note": "Un risultato negativo non esclude un tumore. Le fonti parlano di oltre 50 o di circa 100 tipi di tumore.",
+      "source": "The Update",
+      "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Brasile · Amazzonia",
+      "title": "Morto Raoni Metuktire, storico leader kayapó e difensore dell'Amazzonia",
+      "summary": "Raoni Metuktire, capo del popolo kayapó e simbolo mondiale della difesa dell'Amazzonia, è morto il 14 dicembre a Peixoto de Azevedo, nel Mato Grosso. Aveva circa 94 anni. Era ricoverato per un'infezione ai polmoni e un'insufficienza renale e da tempo era in cure palliative per un tumore all'apparato digerente. La notizia è stata confermata dal ministero brasiliano dei Popoli indigeni. Con le sue campagne contribuì a ottenere tutela legale per ampie aree del territorio kayapó negli anni Novanta.",
+      "note": "L'età è stimata: la data di nascita esatta non è certa.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.wunc.org/2026-12-14/brazils-chief-raoni-who-took-the-fight-for-the-amazon-global-dies-at-94"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Spagna · Catalogna",
+      "title": "Puigdemont torna in Catalogna dopo nove anni di esilio, senza rischio di arresto",
+      "summary": "Il 12 dicembre Carles Puigdemont è rientrato a Barcellona da Bruxelles, dove viveva dal 2017. Il rientro è stato possibile dopo il ritiro del mandato di arresto e l'amnistia concessa dalla Corte suprema spagnola a novembre. Dopo un evento al Parlament ha parlato a migliaia di sostenitori. La Catalogna è cambiata: le preoccupazioni principali sono ora la crisi abitativa e l'immigrazione più che il rapporto con Madrid, e il suo partito ha perso seggi.",
+      "note": "I dettagli giuridici del rientro vengono da Euronews e variano un poco fra le fonti.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.ilpost.it/2026/12/12/rientro-puigdemont-spagna-barcellona/"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Clima · Temperature",
+      "title": "Copernicus: novembre è il primo mese oltre i 2 °C sopra il livello preindustriale",
+      "summary": "Il servizio europeo Copernicus calcola che novembre 2026 sia stato il primo mese della storia con una temperatura media globale oltre i 2 gradi sopra il livello preindustriale: 2,05 gradi rispetto alla media di novembre del periodo 1850-1900. È anche il novembre più caldo mai registrato. Le temperature giornaliere hanno raggiunto o superato i 2 gradi per 15 giorni, 12 di fila dal 19 al 30. Copernicus lega parte del caldo a El Niño.",
+      "note": "È un singolo mese, non la media di un periodo lungo come quello a cui si riferisce l'Accordo di Parigi. La cifra potrebbe essere rivista nel rapporto mensile definitivo.",
+      "source": "The Hustle",
+      "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+    },
+    {
+      "tag": "Attualità",
+      "k": "Euro · Banconote",
+      "title": "La Bce sceglie il design «fiumi e uccelli» per le nuove banconote in euro",
+      "summary": "Il 14 dicembre la Banca centrale europea ha scelto il disegno «Fiumi e uccelli» per le future banconote in euro, ideato da Gisela Goppel e Florian Toperngpong. Sostituirà i ponti, le porte e le finestre immaginari in uso dal 2002. Secondo Euronews è stato il progetto più votato da quasi 10 milioni di europei nel sondaggio pubblico. La Bce non ha ancora fissato la data di emissione e Lagarde spera di vederle entro il 2030.",
+      "note": "Non ho trovato il comunicato ufficiale del 14 dicembre: i dettagli vengono dalla stampa.",
+      "source": "Sky TG24 Insider",
+      "url": "https://it.euronews.com/2026/12/14/bce-presenta-le-nuove-banconote-in-euro-fiumi-e-uccelli-al-posto-di-ponti-e-finestre"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Parole · Lingua",
+      "title": "«Agency» è la parola del 2026 per Merriam-Webster, e l'IA c'entra",
+      "summary": "Il dizionario Merriam-Webster ha scelto «agency», la capacità di agire in modo autonomo e produrre un effetto con le proprie azioni, come parola dell'anno 2026. Il curatore Peter Sokolowski la collega all'inquietudine sull'IA e all'idea che gli esseri umani debbano condividere questa capacità con le macchine che hanno creato. Nella lista dei dieci termini ci sono anche «prompt», «trillionaire» e «maxxing». Nel 2025 aveva vinto «slop».",
+      "note": "La scelta si basa su dati di ricerca e di uso, non su un voto.",
+      "source": "FutureTools",
+      "url": "https://www.wfsb.com/2026/12/14/agency-is-merriam-websters-2026-word-year-ai-played-role/"
+    },
+    {
+      "tag": "Tendenze",
+      "k": "Musica · Video",
+      "title": "Vevo chiude: la piattaforma dei videoclip cesserà le attività nel 2027",
+      "summary": "Vevo, la piattaforma di videoclip lanciata nel 2009 dalle case discografiche, ha annunciato l'8 dicembre la chiusura, con una dismissione graduale nel primo trimestre del 2027. I video non spariscono: restano sui canali YouTube degli artisti, e dall'11 gennaio i partner musicali potranno caricarli direttamente su YouTube. Universal e Sony assumeranno la gestione di video e pubblicità.",
+      "note": "Le fonti non concordano sulla data finale (30 marzo o genericamente primo trimestre). Una sola fonte dice che i canali non sistemati entro il 12 marzo potrebbero essere eliminati.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.punto-informatico.it/vevo-chiusura-video-resteranno-youtube/"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Sport · Tennis",
+      "title": "Cruz Hewitt, 18 anni, avrà una wild card nel tabellone principale degli Australian Open",
+      "summary": "Tennis Australia ha assegnato a Cruz Hewitt, figlio di Lleyton, una wild card per il tabellone principale degli Australian Open 2027: sarà il suo esordio in uno Slam. Ha 18 anni, è stato finalista junior a Wimbledon e nel 2026 è salito dal numero 789 al 314 del mondo. Suo padre perse la finale del 2005 contro Marat Safin, ventidue anni fa. Wild card anche per Alexei Popyrin e Storm Hunter.",
+      "note": "Il sorteggio non c'è ancora: non si sa chi sarà il suo primo avversario.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.atptour.com/en/news/australian-open-2027-wild-cards"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Tecnologia · Nomi",
+      "title": "Wi-Fi non è una sigla: il nome nacque da un'agenzia di branding, come gioco su hi-fi",
+      "summary": "Wi-Fi non significa nulla. Il gruppo che definiva lo standard wireless, chiamato ancora «IEEE 802.11b Direct Sequence», incaricò l'agenzia Interbrand di trovare un nome più orecchiabile: fra circa dieci opzioni scelse Wi-Fi, un gioco di parole su hi-fi. Alcuni membri temevano un nome privo di senso e aggiunsero lo slogan «The Standard for Wireless Fidelity», all'origine dell'equivoco. Persino l'Ieee ha poi descritto Wi-Fi come abbreviazione di Wireless Fidelity.",
+      "note": "L'anno, il 1999, viene da una sola fonte secondaria; sul resto le fonti concordano.",
+      "source": "Mindstream",
+      "url": "https://www.tomsguide.com/features/think-you-know-what-wi-fi-stands-for-get-ready-for-a-surprise"
+    },
+    {
+      "tag": "Curiosità",
+      "k": "Spazio · Titano",
+      "title": "Su Titano rilevata la metanimmina, una molecola legata agli amminoacidi",
+      "summary": "Un gruppo di astronomi ha rilevato direttamente la metanimmina, una molecola che può essere un precursore di amminoacidi e di componenti del Dna, nell'atmosfera di Titano, la luna più grande di Saturno. Il risultato, ottenuto con il radiotelescopio Alma, suggerisce che alcuni mattoni della vita possano formarsi spontaneamente su Titano. La sonda Cassini ne aveva visto solo una forma carica, in modo indiretto.",
+      "note": "È un lavoro preliminare (preprint) non ancora rivisto da altri studiosi: il «per la prima volta» vale per il rilevamento diretto.",
+      "source": "The DONUT",
+      "url": "https://astrobiology.com/2026/11/18/detection-of-ch2nh-on-titan/"
+    }
+  ]
+}
