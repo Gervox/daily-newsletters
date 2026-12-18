@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "edition": "mattina",
+      "titles": [
+        "Quattro Stati Usa fanno causa ai laboratori di IA per fermare i modelli più rischiosi",
+        "Google presenta Gemini Titanium: oltre 100 falle trovate in 48 ore, ma non sarà pubblico",
+        "Google pagherà 1 miliardo alla Ftc per Gemini ai minori e farà spegnere l'IA nella Ricerca"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "edition": "mattina",
       "titles": [
