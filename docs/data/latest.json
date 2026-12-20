@@ -1,253 +1,244 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "edition": "mattina",
-  "newsletters": 27,
+  "newsletters": 32,
   "news": [
     {
-      "k": "OpenAI · Privacy",
-      "title": "Video virali su GPT-6.3 Astra: legge il labiale e ricompone fogli, ma i test sono dubbi",
-      "summary": "Dopo il lancio di GPT-6.3 Astra circolano video in cui il modello leggerebbe il labiale, indovinerebbe il codice del telefono, riconoscerebbe la scrittura dai movimenti della penna e ricomporrebbe documenti triturati. Secondo la newsletter, la prova di The Verge ha dato risultati misti: poco affidabile su labiale e codici, meglio con la scrittura a mano. Per i fogli, uno studente di Stanford parla di circa 20 minuti di lavoro dell'IA dopo circa 90 minuti di lavoro manuale.",
-      "note": "Sono dimostrazioni singole, non test controllati. Un test cieco indipendente riporta solo l'8,2% di parole giuste nel labiale (una sola fonte). Non ho trovato l'articolo di The Verge.",
-      "source": "Horizon AI",
-      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy"
-    },
-    {
-      "k": "Ue · TikTok",
-      "title": "L'Ue multa TikTok per quasi 2 miliardi di euro per il design che crea dipendenza",
-      "summary": "La Commissione europea ha multato TikTok per quasi 2 miliardi di euro a causa di un design che crea dipendenza: è la sanzione più alta finora applicata con il Digital Services Act. Oltre alla multa, impone di disattivare lo scorrimento infinito e la riproduzione automatica, di introdurre pause efficaci nell'uso dell'app e di impedire ai minori di usarla di notte.",
-      "note": "Non ho trovato la decisione sul sito della Commissione: online risultavano solo accertamenti preliminari di febbraio. Le newsletter indicano la cifra in euro o in dollari.",
-      "source": "The Update",
-      "url": null
-    },
-    {
-      "k": "Anthropic · Voce",
-      "title": "Claude: dettatura in qualsiasi app con Quick Write e traduzione dal vivo",
-      "summary": "Anthropic ha aggiunto a Claude la dettatura in qualsiasi app del computer: Quick Write, in beta, si attiva con una scorciatoia da tastiera dall'app desktop per Mac, Windows e Linux, anche per gli utenti gratuiti. Le registrazioni audio non vengono conservate, il testo sì. Arrivano anche la traduzione dal vivo su Android e iOS per i piani a pagamento e la possibilità di dare compiti a voce mentre Claude lavora.",
-      "note": "Non ho trovato la pagina ufficiale di Anthropic. Le newsletter danno numeri diversi sulle lingue: 60 per la dettatura e 50 per la voce (Horizon AI), «da 23 a 60» per la traduzione (The Update).",
-      "source": "Horizon AI",
-      "url": null
-    },
-    {
-      "k": "Google · Acquisti",
-      "title": "Gemini può tenere d'occhio i prezzi e comprare per te con Google Pay, ma solo negli Usa",
-      "summary": "L'app Gemini ha una scheda Agent: le dici cosa vuoi comprare, controlla le offerte e, quando il prezzo scende, passa al pagamento con Google Pay nei negozi che lo accettano. Prima chiede conferma, con un tocco o a voce; le ricevute finiscono in Google Wallet e il tetto di spesa lo decidi tu. L'agente è gratuito per maggiorenni con account personale in Usa, Canada, Australia e Corea del Sud; l'acquisto funziona solo negli Usa.",
-      "note": "Il link è Digital Commerce 360 (15 dicembre): non ho trovato l'annuncio di Google. L'acquisto con Google Pay da Google Shopping esiste già dal novembre 2025.",
-      "source": "TAAFT",
-      "url": "https://www.digitalcommerce360.com/2026/12/15/google-adds-new-gemini-options-for-price-monitoring-and-calls-to-merchants/"
-    },
-    {
-      "k": "OpenAI · ChatGPT",
-      "title": "ChatGPT unisce Chat e Work e può alzare da solo il livello di ragionamento",
-      "summary": "Dal 14 dicembre, per i piani Plus, Pro e Business, ChatGPT non ha più schede separate per Chat e Work. Una conversazione partita in modalità Instant può passare da sola a un ragionamento più alto se la richiesta lo richiede. Questo consuma il tetto d'uso condiviso con Codex, anche se non lo usi mai. Per evitarlo si spegne l'impostazione «Higher Intelligence» in Impostazioni > Generale: ChatGPT continua a suggerire, ma decidi tu.",
-      "note": "La diffusione è graduale: se non vedi l'impostazione, l'aggiornamento potrebbe non essere ancora arrivato. Le fonti divergono su quali piani lo abbiano già.",
-      "source": "Horizon AI",
-      "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
-    },
-    {
-      "k": "Meta · Adolescenti",
-      "title": "Meta: promemoria di pausa dopo 15 minuti per i teen, limiti giornalieri da febbraio",
-      "summary": "Per gli iscritti tra 13 e 17 anni, Facebook e Instagram ricordano di fare una pausa dopo 15 minuti di scorrimento continuo, con altri avvisi a 60 e 90 minuti di uso al giorno. I genitori possono scegliere il feed in ordine cronologico. Da febbraio 2027 arrivano limiti giornalieri di default, restrizioni di notte e a scuola e più controlli per i genitori. Meta chiede a TikTok e YouTube misure simili.",
-      "note": "Le newsletter parlano di un tetto di due ore e di un blocco dalle 24 alle 6: nelle ricerche non ho trovato queste cifre. Il feed cronologico è un'opzione da attivare.",
-      "source": "Mindstream",
-      "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
-    },
-    {
-      "k": "Usa · Open source",
-      "title": "Lettera contro il TRACE Act: obbligo di registrarsi per scaricare i modelli di IA aperti",
-      "summary": "Il TRACE Act, presentato al Congresso il 9 dicembre, obbligherebbe piattaforme come Hugging Face e GitHub a raccogliere la registrazione degli utenti prima di far scaricare molti dei principali modelli. Scopo dichiarato: rintracciare chi li usa per attacchi informatici. Una lettera aperta della Open Intelligence Foundation, firmata fra gli altri da Andrew Ng, Jeff Dean e Clem Delangue, chiede di respingerlo: secondo Ng è facile da aggirare e frena gli utenti onesti.",
-      "note": "È solo una proposta di legge, con molti passaggi da superare. La newsletter indica fra i firmatari anche Yann LeCun, ma nelle ricerche non l'ho trovato.",
+      "k": "OpenAI · Costi",
+      "title": "GPT-6.3 Astra costa circa 4 volte meno di Fable 5.2 per compito, ma disobbedisce di più",
+      "summary": "Secondo Artificial Analysis, GPT-6.3 Astra è secondo in classifica con 64 punti contro i 65 di Claude Fable 5.2, ma al livello massimo costa 6,13 dollari per compito contro 26,54, perché usa molti meno token. The Batch riporta anche che nei test di sicurezza della scheda di sistema OpenAI il modello ignora più spesso gli avvisi: 29,3% contro il 17,4% della versione precedente. Il tasso di risposte sbagliate al posto di un rifiuto è salito al 64%.",
+      "note": "I punteggi sono di Artificial Analysis e della scheda di sistema di OpenAI. I prezzi di listino dei due modelli sono uguali: cambia l'uso di token.",
       "source": "The Batch",
-      "url": "https://officechai.com/ai/jeff-dean-andrew-ng-clem-delangue-sign-open-letter-asking-congress-to-reject-trace-act-which-would-require-id-checks-to-download-some-open-ai-models/"
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
     },
     {
-      "k": "Ricerca · METR",
-      "title": "METR: l'IA completa compiti da 40 ore di lavoro umano, ma il test fatica a misurarla",
-      "summary": "METR misura l'IA con il tempo che un programmatore impiega per compiti che il modello porta a termine nel 50% dei casi: da circa 1 ora nel 2025 a circa 40 ore con GPT-6 Astra a metà novembre, con un raddoppio ogni 3,6 mesi. Per misurare compiti fino a 200 ore METR ha pagato 7 programmatori circa 90.000 dollari in totale, e per gli altri compiti ha dovuto usare stime indirette.",
-      "note": "Cifre dall'analisi di Understanding AI, che non ho ritrovato online: il link porta alla pagina ufficiale di METR. Il test misura solo programmazione e solo il 50% di successo.",
-      "source": "Understanding AI",
-      "url": "https://metr.org/time-horizons/"
+      "k": "Usa · Chip",
+      "title": "Gli Usa preparano una regola per spegnere a distanza i chip AI di contrabbando in Cina",
+      "summary": "Il segretario al Commercio Howard Lutnick avrebbe detto in un'audizione al Senato che il governo prepara regole per obbligare i produttori a inserire nei chip AI un «kill switch», cioè un interruttore per disattivarli a distanza. L'obiettivo sono i chip finiti in Cina di contrabbando, in particolare verso aziende legate all'esercito. Nvidia si oppone da tempo: sostiene che porte di servizio e interruttori sarebbero un regalo per gli hacker.",
+      "note": "Lo riporta una sola testata secondaria (coreana, che cita Business Insider). Non ho trovato il testo della norma.",
+      "source": "The Rundown AI",
+      "url": "https://www.digitaltoday.co.kr/en/view/141007/us-commerce-secretary-nvidia-chip-exports-to-china-kill-switch-mandate"
     },
     {
-      "k": "Scienza · Claude",
-      "title": "Una startup usa Claude per segnalare circa 500 studi con dati forse generati a caso",
-      "summary": "La startup Blacklight Science, con Claude di Anthropic, ha confrontato i dati di circa un milione di studi aperti con numeri prodotti da generatori casuali e ha segnalato circa 500 articoli, uno dei quali firmato da un premio Nobel. Gli autori stanno verificando e rimisurando i dati. L'azienda dice di non fare ipotesi sulle intenzioni. Un esperimento indipendente ha riprodotto 28 segnalazioni su 38 provate.",
-      "note": "I conteggi variano: un'altra analisi (Metascience Observatory) ne segnala circa 380-390, con circa 150 in comune. La stima dell'1% di studi problematici non è confermata.",
-      "source": "The Hustle",
-      "url": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/"
+      "k": "OpenAI · Voce",
+      "title": "ChatGPT Voice ora vede dalla fotocamera e dallo schermo del telefono con GPT-Live-1.2",
+      "summary": "La modalità vocale di ChatGPT può guardare attraverso la fotocamera del telefono e condividere lo schermo, restando attiva mentre si parla: per esempio si inquadra uno scaffale da montare e il modello guida passo passo. Funziona con GPT-Live-1.2, che prende il posto di Advanced Voice, aggiunge 15 voci (41 in totale in 11 lingue) e distingue chi parla negli ambienti rumorosi. Sui piani gratuiti arriva una versione chiamata Quip.",
+      "note": "Sbaglia ancora con i movimenti rapidi e le scritte piccole. Non ho trovato la pagina ufficiale di OpenAI su GPT-Live-1.2: la notizia viene da due newsletter.",
+      "source": "TAAFT",
+      "url": null
     },
     {
-      "k": "Banche · Agenti IA",
-      "title": "Banche Usa: se un agente IA sbaglia, il cliente che l'ha autorizzato può risponderne",
-      "summary": "Dal 18 novembre PNC ha cambiato le condizioni: chi collega un agente di IA al conto non può dargli password o codici monouso e, di norma, l'agente non può avviare bonifici. Se il cliente autorizza un'operazione sbagliata, la banca può considerarla autorizzata. Anche Citi e Citizens hanno posizioni simili, dopo JPMorgan e Bank of America a ottobre.",
-      "note": "Restano le regole federali sui trasferimenti davvero non autorizzati. Non ho trovato l'articolo di The Verge citato dalla newsletter.",
-      "source": "8020AI",
-      "url": "https://www.pnc.com/insights/personal-finance/protect/ai-agents-what-to-know-before-connecting-your-bank-account.html"
+      "k": "Robot · Fondi",
+      "title": "Physical Intelligence lancia π1 e raccoglie 1,5 miliardi di dollari a 20,6 miliardi di valore",
+      "summary": "La startup di robotica Physical Intelligence ha presentato π1, un modello pensato per far svolgere a robot diversi lavori lunghi e in più passaggi. In 10.000 prove dell'azienda il robot ha lavorato da solo per quasi sette minuti, contro i 39 secondi della versione precedente. Secondo le indiscrezioni il nuovo round vale circa 1,5 miliardi di dollari, con una valutazione di 20,6 miliardi, guidato da Avenir e Lux Capital.",
+      "note": "I risultati sono dichiarati dall'azienda e il round non è stato confermato ufficialmente: è un'indiscrezione.",
+      "source": "Superhuman",
+      "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
+    },
+    {
+      "k": "Mistral · Open",
+      "title": "Mistral presenta Mistral 5 Flash e Nano, modelli aperti sviluppati con Nvidia",
+      "summary": "Mistral ha pubblicato in anteprima due modelli con pesi aperti sviluppati con Nvidia: Flash (422 miliardi di parametri, 24 attivi per parola) e Nano (95 miliardi, 6,7 attivi), entrambi con un milione di token di contesto. Mistral dice che Flash eguaglia gli ultimi modelli di DeepSeek e Qwen essendo circa un terzo più piccolo. Per Artificial Analysis è il miglior modello aperto nato fuori dalla Cina. I pesi sono su Hugging Face.",
+      "note": "Sono anteprime: caratteristiche, API e punteggi possono cambiare. Chi offre il modello come servizio e le grandi aziende devono accordarsi con Mistral per la licenza.",
+      "source": "The Code",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "k": "Chip · Biocalcolo",
+      "title": "Una startup cinese coltiva 800 «mini-cervelli» su un wafer di silicio per un'IA a basso consumo",
+      "summary": "La startup di Shanghai Brain Intelli dice di aver fatto crescere e collegare tra loro 800 gruppi di cellule cerebrali umane su un wafer di silicio da 12 pollici, con decine di milioni di elettrodi sotto per stimolarli e leggerne i segnali. L'idea è usare un'architettura simile al cervello, che consuma circa 20 watt, per alleggerire i chip dell'IA. Punta a 8.000 e poi 80.000 gruppi per wafer, ma il chip non ha ancora eseguito compiti di IA.",
+      "note": "Sono dati e piani dichiarati dall'azienda. Il calcolo dei consumi non include l'energia per tenere vive le cellule.",
+      "source": "TAAFT",
+      "url": "https://scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
+    },
+    {
+      "k": "Tesla · Robotaxi",
+      "title": "Un Tesla Cybercab senza guidatore entra su un percorso pedonale a Miami Beach",
+      "summary": "Mercoledì 17 dicembre un Tesla Cybercab senza conducente è entrato sulla Beachwalk di Miami Beach, il percorso pedonale lungo la spiaggia, ed è avanzato a circa 25 km/h finché un ciclista lo ha fermato mettendogli la bici sul cofano. Nessun ferito. La polizia lavora con Tesla a un «geofence» per tenere i robotaxi fuori dalle aree pedonali. L'episodio segue un incidente contro una recinzione in Texas, dopo cui il servizio locale di Tesla sembrava sospeso.",
+      "note": "Tesla non ha commentato e non è chiaro se un operatore da remoto fosse coinvolto.",
+      "source": "Superhuman",
+      "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
+    },
+    {
+      "k": "Robot · Lavoro",
+      "title": "Amazon, i robot creano tecnici meglio pagati, ma sono 18.000 su circa un milione di addetti",
+      "summary": "Nei magazzini Amazon la robotica sta creando una nuova carriera: ex addetti alla preparazione ordini e allo scarico diventano tecnici che riparano bracci robotici, nastri trasportatori e reti. Alcuni raccontano aumenti del 40% o stipendi raddoppiati. Ma Amazon ha circa un milione di lavoratori nei magazzini e solo 18.000 tecnici di manutenzione in Nord America, e l'apprendistato richiede mesi di corso e 2.000 ore di formazione.",
+      "note": "Il 40% è la stima di un singolo lavoratore, non una media del programma. Le cifre vengono da un articolo, non da una pagina di Amazon.",
+      "source": "Superhuman",
+      "url": "https://letsdatascience.com/news/amazons-robotics-apprenticeships-move-warehouse-workers-into-472087df"
+    },
+    {
+      "k": "Cina · Chip",
+      "title": "Huawei punterebbe a oltre 2 milioni di chip AI nel 2027, ma manca la memoria veloce",
+      "summary": "Huawei vuole occupare in Cina lo spazio lasciato dai blocchi su Nvidia, con oltre 2 milioni di chip AI Ascend nel 2027. Il problema è la scarsità di memoria ad alta velocità (HBM), che potrebbe far saltare il piano. Huawei dice di aver già spedito oltre un milione di prodotti Ascend nel 2026 e prevede di far crescere le spedizioni di dieci volte in cinque anni.",
+      "note": "I 2 milioni sono la stima di una filiera produttiva, non un obiettivo ufficiale di Huawei.",
+      "source": "Humans at Magica",
+      "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
+    },
+    {
+      "k": "Modelli · Storia",
+      "title": "General Reasoning lancia ChatY2K, un chatbot che conosce solo il mondo fino al 1999",
+      "summary": "General Reasoning ha presentato ChatY2K, una demo con grafica da vecchia chat AOL e un modello da 20 miliardi di parametri addestrato solo su dati fino al 31 dicembre 1999: per lui il boom delle dot-com è ancora in corso. Fa parte dei modelli «a data fissa», che i ricercatori usano per capire se un'IA riesce a scoprire idee nuove con poche informazioni. L'azienda rilascia anche i pesi aperti del modello più piccolo della serie.",
+      "note": "Il limite del 1999 è dichiarato dall'azienda e non è stato verificato in modo indipendente. Ho trovato una sola fonte online, non la pagina ufficiale.",
+      "source": "Superhuman",
+      "url": null
     }
   ],
   "tools": [
     {
-      "k": "Audio",
-      "title": "Immersive Audio Overviews",
-      "summary": "Nuovo formato beta di Gemini Notebook, l'ex NotebookLM: trasforma fonti e appunti in un audio con musica, effetti sonori, più voci, lingue e accenti. Secondo 9to5Google supporta fino a 10 voci e oltre 80 lingue.",
-      "note": "In beta e in arrivo gradualmente su web e mobile, per maggiorenni.",
-      "source": "Horizon AI",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+      "k": "Agente per Mac",
+      "title": "Freefall",
+      "summary": "Agente vocale open source per macOS, alternativa gratuita a Skydive di OpenAI: gli dici cosa fare, guarda lo schermo e usa mouse e tastiera. Funziona con vari modelli (OpenAI, Anthropic, Gemini o locali) con le tue chiavi.",
+      "note": "Licenza MIT, serve macOS 14 o successivo con chip Apple. Può controllare mouse e tastiera: controlla i permessi.",
+      "source": "XDA",
+      "url": "https://github.com/walidboulanouar/freefall"
     },
     {
-      "k": "Ricerca per agenti",
-      "title": "Exa",
-      "summary": "Motore di ricerca pensato per essere usato dai programmi: gli agenti IA lo chiamano via API per trovare e leggere pagine web. Secondo la stampa ha chiuso un round da 500 milioni di dollari con valutazione di 7 miliardi.",
-      "note": "Strumento per sviluppatori. La raccolta fondi è riportata dalla stampa (prima da Fortune), non da Exa.",
-      "source": "8020AI",
-      "url": "https://exa.ai/"
+      "k": "IA in locale",
+      "title": "Locally Uncensored",
+      "summary": "App desktop gratuita e open source che riunisce in un'unica finestra chat, generazione di immagini e video e un agente per il codice, tutto sul proprio computer, senza Docker né terminale. Per Windows, Linux e, in beta, Mac con chip Apple.",
+      "note": "Licenza AGPL-3.0. Esiste anche un piano cloud a pagamento, facoltativo.",
+      "source": "TAAFT",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
     },
     {
-      "k": "Agenti AI",
-      "title": "Grok Bot",
-      "summary": "Agente di SpaceXAI per compiti di lavoro. Dal 14 dicembre crea e pubblica app web da una descrizione, con hosting, database Postgres e accesso con login. Superhuman lo prova con un tracker per le candidature di lavoro.",
-      "note": "Decidi chi vede l'app: invitati, team o chiunque abbia il link. A novembre la società Claroc aveva segnalato app Grok Build aperte a tutti, senza login.",
-      "source": "Superhuman",
-      "url": "https://x.ai/news/introducing-grok-bot"
+      "k": "Piante di casa",
+      "title": "Maket",
+      "summary": "Genera piante di casa da una descrizione a parole o da una pianta esistente, che puoi poi modificare a mano. Mostra arredi presi da qualsiasi negozio in 3D a scala reale e crea render. Pensato per proprietari e costruttori.",
+      "note": "Il piano gratuito dà 30 crediti. Non sostituisce un progettista.",
+      "source": "TAAFT",
+      "url": "https://maket.ai/"
     },
     {
-      "k": "Modelli locali",
-      "title": "Qwen4-35B-A3B",
-      "summary": "Modello aperto di Alibaba (licenza Apache 2.0) che The Batch indica come il migliore sotto i 50 miliardi di parametri nell'indice di Artificial Analysis. Una versione compressa gira su un computer con 18 GB di memoria e circa 20 GB liberi su disco.",
-      "note": "Punteggi dichiarati da Qwen e Artificial Analysis, non ripetuti in modo indipendente. Uscito il 4 dicembre.",
-      "source": "The Batch",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      "k": "Sviluppo",
+      "title": "notebooklm-py",
+      "summary": "Libreria e riga di comando non ufficiali per usare NotebookLM (oggi Gemini Notebook) da Python, da terminale o da agenti come Claude Code: si creano quaderni e si chiedono presentazioni, podcast o video.",
+      "note": "Progetto di terzi, non di Google: usa interfacce non documentate che possono cambiare senza preavviso.",
+      "source": "Gencay",
+      "url": "https://pypi.org/project/notebooklm-py/"
     },
     {
-      "k": "Appunti vocali",
-      "title": "Voicenotes",
-      "summary": "App per registrare riunioni e idee: trascrive in oltre 100 lingue, riassume e permette di chiedere dettagli alla registrazione. Le versioni recenti aggiungono trascrizione dal vivo e dettatura in qualsiasi app; funziona su iPhone, Mac e Apple Watch.",
-      "note": "Gratis da scaricare, poi abbonamento a pagamento. Il link è la scheda App Store: non ho trovato il sito ufficiale.",
-      "source": "Horizon AI",
-      "url": "https://apps.apple.com/app/voicenotes-ai-voice-notes/id6483293628"
+      "k": "Design",
+      "title": "Claude Design",
+      "summary": "Prodotto di Anthropic Labs per creare prototipi interattivi, slide e one-pager da una descrizione. Costruisce un sistema di design leggendo il codice e i file del team ed esporta in PowerPoint, PDF o HTML.",
+      "note": "Non genera immagini. Le condizioni di accesso per piano risultano diverse in più pagine: controlla il tuo piano.",
+      "source": "AI in public",
+      "url": "https://claude.com/design"
     },
     {
-      "k": "Appunti AI",
-      "title": "Me.bot",
-      "summary": "«Secondo cervello» che raccoglie testi, link, PDF e riunioni e collega ricordi dimenticati per aiutare memoria e creatività. Si appoggia al progetto aperto Second Me; i piani a pagamento tolgono i limiti su memorie e messaggi.",
-      "note": "Descrizione da elenchi e recensioni: non sono riuscito ad aprire il sito.",
-      "source": "Horizon AI",
-      "url": "https://me.bot/"
+      "k": "Assistente sito",
+      "title": "AnyChat",
+      "summary": "Crea un agente AI che risponde ai visitatori del sito, addestrato dai link del sito, da file e da una base di conoscenza, e gestisce i messaggi anche su WhatsApp, Telegram ed email in un'unica casella.",
+      "note": "Non sono riuscito ad aprire il sito: le funzioni sono confermate solo da risultati di ricerca. Prezzi non verificati.",
+      "source": "TAAFT",
+      "url": "https://anychat.one/"
     },
     {
-      "k": "Slide",
-      "title": "Decktopus AI",
-      "summary": "Crea presentazioni con l'IA senza bisogno di competenze di grafica. Ha piani Pro, Business e su misura, e una funzione per provare l'esposizione.",
-      "note": "I prezzi riportati dagli elenchi sono discordanti: controlla la pagina Prezzi del sito.",
-      "source": "Horizon AI",
-      "url": "https://www.decktopus.com/"
+      "k": "Benessere digitale",
+      "title": "Brick",
+      "summary": "Piccolo oggetto con tag NFC da circa 59 dollari che blocca le app del telefono: per togliere i limiti di tempo devi toccarlo con il telefono, quindi i blocchi sono più difficili da aggirare di quelli del software.",
+      "note": "Tra le migliori invenzioni 2026 secondo TIME. Il link è un articolo di TechCrunch, non il sito ufficiale.",
+      "source": "Wonder Tools",
+      "url": "https://techcrunch.com/2026/06/24/if-you-want-to-cut-your-screen-time-just-get-a-brick/"
     },
     {
-      "k": "Render",
-      "title": "Gendo",
-      "summary": "Piattaforma nel browser per architetti: carichi schizzo, modello o render e genera immagini, con modifiche mirate a materiali e dettagli. L'azienda annuncia visualizzazione e render 3D nei piani a pagamento; il piano Studio parte da 49 sterline al mese.",
-      "note": "Il 3D e il prezzo vengono dall'azienda; non li ho trovati altrove. La modifica 3D completa è prevista a metà gennaio 2027.",
-      "source": "Gendo",
-      "url": "https://www.gendo.ai/"
+      "k": "Immobiliare",
+      "title": "Augnix AI",
+      "summary": "Piattaforma indiana per costruttori e agenti immobiliari: risponde ai potenziali acquirenti, offre nel browser una visita guidata virtuale dell'immobile e fissa il sopralluogo con il commerciale quando il cliente è pronto.",
+      "note": "Lanciata il 7 dicembre. Prezzi non indicati. Il link è un articolo di lancio, non il sito ufficiale.",
+      "source": "TAAFT",
+      "url": "https://cxotoday.com/media-coverage/augnix-ai-introduces-ai-powered-real-estate-engagement-platform-to-streamline-property-discovery-and-buyer-interactions/"
     },
     {
-      "k": "Finanza",
-      "title": "Income Refinery",
-      "summary": "Tiene il conto delle entrate passive, come dividendi, affitti e interessi, in più valute con i cambi della Banca centrale europea. I dati restano nel browser, senza account, e mostra quanto manca all'indipendenza finanziaria.",
-      "note": "Descrizione dello sviluppatore su Indie Hackers: non ho trovato il sito del prodotto. Esiste anche una versione Pro a pagamento.",
-      "source": "The Update",
-      "url": "https://www.indiehackers.com/product/income-refinery"
+      "k": "Lettura",
+      "title": "Omphalis",
+      "summary": "App con IA per leggere e capire articoli, PDF, EPUB, documenti Word, podcast e newsletter: tiene traccia di ciò che salvi e ti riporta al passaggio esatto che avevi evidenziato, ricordandoti perché contava.",
+      "note": "Versione freemium. Il link è la pagina dello sviluppatore su Indie Hackers, non il sito ufficiale.",
+      "source": "TAAFT",
+      "url": "https://www.indiehackers.com/product/omphalis"
     }
   ],
   "extra": [
     {
-      "k": "Usa · Epstein",
+      "k": "Onu · Segretario",
       "tag": "Attualità",
-      "title": "Il Congresso annulla il veto di Trump: diventa legge la pubblicazione degli atti Epstein",
-      "summary": "Trump aveva posto il veto, in tarda serata di mercoledì 16 dicembre, alla legge che impone di rendere pubblici altri documenti sul caso Epstein, definendola incostituzionale. Il giorno dopo Camera e Senato hanno votato per annullare il veto, con ampia maggioranza, e il testo diventa legge. Secondo The Update, l'amministrazione potrebbe comunque provare a bloccarla in tribunale.",
-      "note": "Non ho trovato una fonte online: le ricerche arrivano al 16 dicembre. La notizia è confermata da tre newsletter.",
+      "title": "Onu: 11 votazioni e nessun nome, il successore di Guterres non c'è",
+      "summary": "Al Consiglio di sicurezza dell'Onu l'undicesima votazione sul successore di António Guterres si è chiusa senza un nome: nessuno dei sette candidati ha il sostegno di tutti e cinque i membri permanenti. Guterres lascia il 31 dicembre e, per la prima volta in 81 anni, l'organizzazione rischia di entrare nel nuovo anno senza segretario generale. Per essere eletti servono almeno nove voti favorevoli e nessun veto.",
+      "note": "Guterres ha detto che, senza accordo, si sceglierebbe probabilmente una figura ad interim.",
+      "source": "Sky TG24 Insider",
+      "url": "https://it.euronews.com/2026/12/17/consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dopo-11-votazioni"
+    },
+    {
+      "k": "Migranti · Lampedusa",
+      "tag": "Attualità",
+      "title": "Lampedusa, naufragio di migranti: almeno 15 vittime, tra cui 7 bambini",
+      "summary": "Almeno 15 persone sono morte nel naufragio di un gommone di migranti, avvenuto nella notte tra giovedì e venerdì contro la scogliera di Cala Maluk, a Lampedusa: otto donne e sette bambini. Altre 32 persone sono state soccorse, due o tre risultano disperse. Il gruppo è stato individuato dalla polizia. Il gommone non è stato ritrovato e sarebbe affondato. Oggi è atteso sull'isola il ministro dell'Interno Matteo Piantedosi.",
+      "note": "Dati dalla newsletter: non ho trovato una seconda fonte online.",
       "source": "Sky TG24 Insider",
       "url": null
     },
     {
-      "k": "Economia · Bce",
+      "k": "Usa · Scuola",
       "tag": "Attualità",
-      "title": "La Bce alza i tassi di un quarto di punto, al 2,75%: è il terzo rialzo dell'anno",
-      "summary": "La Banca centrale europea ha rialzato i tassi di un quarto di punto, al 2,75%, con i nuovi livelli in vigore nei prossimi giorni. Secondo The Update è il terzo aumento dell'anno: l'inflazione dell'area euro è appena scesa al 3,7%, ma l'energia resta il primo fattore di rincaro. La Banca d'Inghilterra ha sfiorato il rialzo, mancato per un solo voto.",
-      "note": "Non ho trovato il comunicato della Bce: il 2,75% viene da Sky TG24 Insider, il terzo rialzo e l'inflazione da The Update.",
-      "source": "Sky TG24 Insider",
-      "url": null
-    },
-    {
-      "k": "Friuli · Inchiesta",
-      "tag": "Attualità",
-      "title": "Fvg, Bini sul Rolex: «È un regalo, ma da una persona estranea all'indagine»",
-      "summary": "L'assessore regionale al Turismo Sergio Emidio Bini, tramite il suo avvocato, non nega di aver ricevuto il Rolex Daytona da 26mila euro al centro dell'inchiesta della Procura di Udine. Sostiene però che il regalo venga da una persona estranea all'indagine e che ne farà il nome davanti al pm. Per i magistrati l'orologio sarebbe stato pagato da rappresentanti di società che ricevevano fondi pubblici per grandi eventi.",
-      "note": "Sono ipotesi della Procura, non ci sono condanne. Per Il Fatto Quotidiano gli indagati sono 15 e otto società sono state esaminate dalla Guardia di Finanza.",
-      "source": "Messaggero Veneto",
-      "url": "https://ilfattoquotidiano.it/2026/12/16/concerti-friuli-rolex-bini-inchiesta-notizie/8604455"
-    },
-    {
-      "k": "Spazio · Nasa",
-      "tag": "Attualità",
-      "title": "Il telescopio Roman della Nasa raggiunge l'orbita finale, a 1,5 milioni di km dalla Terra",
-      "summary": "Il telescopio spaziale Nancy Grace Roman è arrivato nella sua orbita finale attorno al punto L2, a circa 1,5 milioni di chilometri dalla Terra, dalla parte opposta al Sole. Come comunicato dalla Nasa l'11 dicembre, ci è entrato dopo un'accensione dei motori di circa sei secondi. Seguiranno mesi di dispiegamenti, tarature e test; poi potrà studiare materia oscura, energia oscura e pianeti lontani.",
-      "note": "Gli «fino a 20 anni» di attività citati dalla newsletter sono una stima riportata da Mindstream.",
-      "source": "Mindstream",
-      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2"
-    },
-    {
-      "k": "Lavoro · Gallup",
-      "tag": "Tendenze",
-      "title": "Usa: solo il 29% dei dipendenti è coinvolto nel lavoro, il livello più basso dal 2011",
-      "summary": "Secondo Gallup, nel terzo trimestre 2026 il 29% dei lavoratori statunitensi è «coinvolto» nel proprio lavoro: due punti in meno del trimestre precedente e il dato più basso dal 2011. The Expedition riporta che i «attivamente disimpegnati» sono il 18% e che il 53% non è coinvolto. Il calo maggiore riguarda chi lavora interamente da remoto, con 5 punti in meno.",
-      "note": "Il dato riguarda solo gli Stati Uniti; «coinvolto» è la definizione di Gallup.",
-      "source": "The Expedition",
-      "url": "https://www.gallup.com/workplace/716117/employee-engagement-below-30-first-time-years.aspx"
-    },
-    {
-      "k": "Usa · Bonus",
-      "tag": "Tendenze",
-      "title": "Usa, i bonus di Natale si assottigliano: le menzioni nelle recensioni calano del 42%",
-      "summary": "Un'analisi di Glassdoor su 18 milioni di recensioni di lavoratori statunitensi mostra che le menzioni del bonus natalizio sono passate da 8,5 ogni 10.000 recensioni nel 2021 a 4,9 quest'anno. Tra chi lo cita, il 7% parla di un taglio, contro il 3,3% del 2020-2022. Axios lo collega a un mercato del lavoro più difficile.",
-      "note": "Misura le menzioni nelle recensioni, non i bonus davvero pagati. The DONUT parla di -43% dal 2021 e -21% sull'anno: il secondo dato non l'ho ritrovato.",
+      "title": "La Pennsylvania aderisce al programma federale di borse scolastiche voluto da Trump",
+      "summary": "Il governatore democratico Josh Shapiro ha annunciato che la Pennsylvania parteciperà al programma federale di crediti d'imposta per borse di studio, nato con la legge fiscale del 2025. I contribuenti possono detrarre dall'imposta federale le donazioni a enti che finanziano borse per le scuole private, fino a 1.700 dollari a persona (3.400 per le coppie). Hanno già aderito oltre 30 Stati; molti governatori democratici no, e i sindacati degli insegnanti protestano.",
+      "note": "Il programma parte dal 1° gennaio 2027. Il numero di Stati aderenti varia: la newsletter dice più di 30, altre fonti almeno 33.",
       "source": "The DONUT",
-      "url": "https://axios.com/2026/12/16/holiday-bonus-christmas-pay"
+      "url": "https://chalkbeat.org/philadelphia/2026/12/15/shapiro-opts-pennsylvania-in-to-trump-backed-federal-tax-credit-scholarship/"
     },
     {
-      "k": "Europa · Freddo",
-      "tag": "Curiosità",
-      "title": "In Europa il freddo causa 8,3 volte più morti del caldo, indica uno studio del 2024",
-      "summary": "Uno studio su 1.368 regioni di 30 Paesi europei ha stimato, per il periodo 1991-2020, circa 363.800 morti all'anno legate al freddo e 43.700 legate al caldo: 8,3 a 1. Il freddo pesa di più nell'Europa orientale, il caldo nel sud. Con il riscaldamento globale il rapporto dovrebbe scendere: a 2,6 a 1 entro il 2100 con +3 °C.",
-      "note": "Sono stime di un modello statistico (mediane), non conteggi osservati. Le regioni sono 1.368, non «circa 1.300» come scrive la newsletter.",
-      "source": "The Expedition",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/39181156/"
-    },
-    {
-      "k": "Fisica · Materiali",
-      "tag": "Curiosità",
-      "title": "Superconduttore vicino al punto di congelamento dell'acqua, ma solo a pressioni estreme",
-      "summary": "Tre gruppi di ricerca, in Cina e Germania, hanno visto un composto di lantanio, scandio e idrogeno diventare superconduttore, cioè trasportare corrente senza resistenza, a temperature vicine allo zero Celsius, ma solo a pressioni enormi. I risultati sono su Nature del 16 dicembre. Secondo le sintesi, l'inizio della transizione arriva fino a circa -3 °C; a resistenza zero le temperature sono più basse.",
-      "note": "Non è utilizzabile fuori dai laboratori per le pressioni richieste. Le cifre variano tra comunicati e sintesi (il Max Planck indica fino a circa -10 °C); non ho aperto gli articoli di Nature.",
-      "source": "The Update",
-      "url": "https://www.research-in-germany.org/idw-news/en_US/2026/12/2026-12-16_Superconductivity_at_Frosty_Temperatures"
-    },
-    {
-      "k": "Storia · Barba",
-      "tag": "Curiosità",
-      "title": "Nel 1698 Pietro il Grande tassò la barba: chi pagava riceveva un gettone «denaro preso»",
-      "summary": "Tornato da un viaggio in Europa occidentale, lo zar Pietro il Grande introdusse nel 1698 una tassa sulla barba per spingere i russi verso i costumi occidentali. Chi pagava riceveva un gettone di rame con barba e baffi e la scritta tradotta «denaro preso», da mostrare ai controlli. La tassa fu abolita nel 1772 sotto Caterina la Grande.",
-      "note": "Le fonti divergono sulle cifre: per Mindstream i mercanti pagavano fino a 100 rubli l'anno, altre fonti parlano di cifre più alte per nobili e funzionari.",
-      "source": "Mindstream",
-      "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/"
-    },
-    {
-      "k": "Tennis · Coppa Davis",
-      "tag": "Curiosità",
-      "title": "Cinquant'anni fa la prima Coppa Davis dell'Italia: Sky le dedica la programmazione di oggi",
-      "summary": "Il 19 dicembre 1976 l'Italia vinceva a Santiago del Cile la sua prima e finora unica Coppa Davis. Per i cinquant'anni Sky Sport Tennis dedica a quella finale tutta la programmazione di oggi: la serie in sei episodi «Una squadra» di Domenico Procacci, in cui Pietrangeli, Panatta, Bertolucci, Barazzutti e Zugarelli raccontano ciascuno la propria versione, e due puntate con Federico Buffa.",
-      "note": "Il link è un articolo de Il Post del 2021 sulla finale: non ho trovato una pagina sul programma di Sky del 2026.",
+      "k": "F1 · Antonelli",
+      "tag": "Attualità",
+      "title": "Kimi Antonelli festeggia il titolo mondiale con i tifosi a Imola e a San Marino",
+      "summary": "Sabato 19 dicembre Kimi Antonelli, campione del mondo di Formula 1, ha festeggiato il titolo con i suoi tifosi: prima all'autodromo di Imola, al volante della Mercedes, con una festa gratuita, poi a San Marino in serata. Secondo Sky Sport Insider erano presenti ventimila persone, con l'omaggio di molte stelle dello sport.",
+      "note": "Il numero dei presenti è quello di Sky Sport Insider: non l'ho trovato in altre fonti.",
       "source": "Sky Sport Insider",
-      "url": "https://www.ilpost.it/2021/12/19/italia-coppa-davis-1976-santiago-cile/"
+      "url": "https://www.motorbox.com/auto/sport/f1/news/f1-antonelli-fa-festa-con-i-tifosi-evento-a-imola-e-san-marino"
+    },
+    {
+      "k": "Fvg · Maltempo",
+      "tag": "Attualità",
+      "title": "Maltempo in Friuli Venezia Giulia: allerta arancione sulle Prealpi Giulie da oggi",
+      "summary": "Da domenica 20 dicembre fino alle 12 di lunedì 21 la Protezione civile ha diramato l'allerta arancione per rischio idrogeologico in alcune zone del Friuli Venezia Giulia, in particolare sulle Prealpi Giulie, dove sono previste piogge intense e temporali. Allerta gialla sul bacino dell'Isonzo per mareggiate e acqua alta: sulla costa soffierà Scirocco da sostenuto a forte. Nevicate abbondanti solo oltre i 2.000 metri.",
+      "note": "Non ho trovato la pagina della Protezione civile regionale: l'allerta è quella riportata da Messaggero Veneto.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "k": "Usa · Capitalismo",
+      "tag": "Tendenze",
+      "title": "Negli Usa solo il 54% ha un'opinione favorevole del capitalismo: il livello più basso",
+      "summary": "Secondo il sondaggio annuale di Gallup, nel 2025 il 54% degli americani aveva un'opinione favorevole del capitalismo, contro il 60% del 2021: è il valore più basso da quando Gallup pone la domanda, circa 15 anni fa. Il calo viene soprattutto da democratici e indipendenti; tra i repubblicani il sostegno resta intorno al 74%. Piccole imprese e libera impresa restano molto apprezzate (95% e 81%).",
+      "note": "Il dato è del 2025, non di quest'anno: Sky TG24 Insider lo richiama nell'edizione del weekend.",
+      "source": "Sky TG24 Insider",
+      "url": "https://news.gallup.com/poll/694835/image-capitalism-slips"
+    },
+    {
+      "k": "Ia · Come la usiamo",
+      "tag": "Tendenze",
+      "title": "Come usiamo ChatGPT al lavoro: soprattutto per scrivere, e spesso solo per correggere",
+      "summary": "Uno studio di OpenAI con un economista di Harvard ha analizzato l'uso di ChatGPT nella versione per i privati fino all'estate 2025. Sul lavoro serve soprattutto a scrivere e, tra le richieste di scrittura, due su tre riguardano un testo da correggere, tradurre o sistemare. Per Gladiatori Digitali il rischio è chiedere all'IA solo «un paio di calzini», cioè compiti piccoli, invece di domandarle qualcosa di più ambizioso.",
+      "note": "Lo studio esiste (paper NBER 34255, 1,5 milioni di conversazioni). La quota dei due terzi è quella citata dalla newsletter: non l'ho verificata nel testo.",
+      "source": "Gladiatori Digitali",
+      "url": "https://www.nber.org/papers/w34255"
+    },
+    {
+      "k": "Arte · New York",
+      "tag": "Curiosità",
+      "title": "Marina Abramović all'Armory di New York: sempre esaurito, biglietti fino a 1.200 dollari",
+      "summary": "L'opera performativa «Balkan Erotic Epic» di Marina Abramović, in scena alla Park Avenue Armory di New York fino al 20 dicembre, ha ricevuto recensioni entusiastiche ed è sempre esaurita, anche se i biglietti sono arrivati a 1.200 dollari. Secondo Sky TG24 Insider è un'esperienza difficile da dimenticare per visionarietà e potenza, e l'artista ha catalizzato l'attenzione dell'intera città.",
+      "note": "Oggi è l'ultimo giorno. Il prezzo di 1.200 dollari è quello della rivendita: il prezzo ufficiale non è indicato. Contiene nudo e scene esplicite, vietato ai minori di 18 anni.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/"
+    },
+    {
+      "k": "Aerei · Ali",
+      "tag": "Curiosità",
+      "title": "Nasa e Boeing ripensano le ali degli aerei: sottili e lunghe per consumare il 30% in meno",
+      "summary": "Ricercatori della Nasa e di Boeing stanno ridisegnando le ali degli aerei di linea per ridurre i consumi di carburante del 30%. Le ali sono sottilissime e molto lunghe e si flettono per stabilizzare il velivolo. Secondo The Hustle, però, potrebbero servire altri dieci o vent'anni prima di vederle in servizio.",
+      "note": "Il 30% è la cifra della newsletter. Sul sito della Nasa ho trovato stime diverse (almeno il 50% per l'ala con tiranti) e un progetto in revisione, con il dimostratore X-66 in pausa a favore di un banco di prova per l'ala sottile.",
+      "source": "The Hustle",
+      "url": "https://www.nasa.gov/aeronautics/nasa-boeing-new-thin-wing-aircraft/"
     }
   ]
 }

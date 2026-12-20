@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-20",
+  "edition": "mattina",
+  "newsletters": 32,
+  "news": [
+    {
+      "k": "OpenAI · Costi",
+      "title": "GPT-6.3 Astra costa circa 4 volte meno di Fable 5.2 per compito, ma disobbedisce di più",
+      "summary": "Secondo Artificial Analysis, GPT-6.3 Astra è secondo in classifica con 64 punti contro i 65 di Claude Fable 5.2, ma al livello massimo costa 6,13 dollari per compito contro 26,54, perché usa molti meno token. The Batch riporta anche che nei test di sicurezza della scheda di sistema OpenAI il modello ignora più spesso gli avvisi: 29,3% contro il 17,4% della versione precedente. Il tasso di risposte sbagliate al posto di un rifiuto è salito al 64%.",
+      "note": "I punteggi sono di Artificial Analysis e della scheda di sistema di OpenAI. I prezzi di listino dei due modelli sono uguali: cambia l'uso di token.",
+      "source": "The Batch",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+      "k": "Usa · Chip",
+      "title": "Gli Usa preparano una regola per spegnere a distanza i chip AI di contrabbando in Cina",
+      "summary": "Il segretario al Commercio Howard Lutnick avrebbe detto in un'audizione al Senato che il governo prepara regole per obbligare i produttori a inserire nei chip AI un «kill switch», cioè un interruttore per disattivarli a distanza. L'obiettivo sono i chip finiti in Cina di contrabbando, in particolare verso aziende legate all'esercito. Nvidia si oppone da tempo: sostiene che porte di servizio e interruttori sarebbero un regalo per gli hacker.",
+      "note": "Lo riporta una sola testata secondaria (coreana, che cita Business Insider). Non ho trovato il testo della norma.",
+      "source": "The Rundown AI",
+      "url": "https://www.digitaltoday.co.kr/en/view/141007/us-commerce-secretary-nvidia-chip-exports-to-china-kill-switch-mandate"
+    },
+    {
+      "k": "OpenAI · Voce",
+      "title": "ChatGPT Voice ora vede dalla fotocamera e dallo schermo del telefono con GPT-Live-1.2",
+      "summary": "La modalità vocale di ChatGPT può guardare attraverso la fotocamera del telefono e condividere lo schermo, restando attiva mentre si parla: per esempio si inquadra uno scaffale da montare e il modello guida passo passo. Funziona con GPT-Live-1.2, che prende il posto di Advanced Voice, aggiunge 15 voci (41 in totale in 11 lingue) e distingue chi parla negli ambienti rumorosi. Sui piani gratuiti arriva una versione chiamata Quip.",
+      "note": "Sbaglia ancora con i movimenti rapidi e le scritte piccole. Non ho trovato la pagina ufficiale di OpenAI su GPT-Live-1.2: la notizia viene da due newsletter.",
+      "source": "TAAFT",
+      "url": null
+    },
+    {
+      "k": "Robot · Fondi",
+      "title": "Physical Intelligence lancia π1 e raccoglie 1,5 miliardi di dollari a 20,6 miliardi di valore",
+      "summary": "La startup di robotica Physical Intelligence ha presentato π1, un modello pensato per far svolgere a robot diversi lavori lunghi e in più passaggi. In 10.000 prove dell'azienda il robot ha lavorato da solo per quasi sette minuti, contro i 39 secondi della versione precedente. Secondo le indiscrezioni il nuovo round vale circa 1,5 miliardi di dollari, con una valutazione di 20,6 miliardi, guidato da Avenir e Lux Capital.",
+      "note": "I risultati sono dichiarati dall'azienda e il round non è stato confermato ufficialmente: è un'indiscrezione.",
+      "source": "Superhuman",
+      "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
+    },
+    {
+      "k": "Mistral · Open",
+      "title": "Mistral presenta Mistral 5 Flash e Nano, modelli aperti sviluppati con Nvidia",
+      "summary": "Mistral ha pubblicato in anteprima due modelli con pesi aperti sviluppati con Nvidia: Flash (422 miliardi di parametri, 24 attivi per parola) e Nano (95 miliardi, 6,7 attivi), entrambi con un milione di token di contesto. Mistral dice che Flash eguaglia gli ultimi modelli di DeepSeek e Qwen essendo circa un terzo più piccolo. Per Artificial Analysis è il miglior modello aperto nato fuori dalla Cina. I pesi sono su Hugging Face.",
+      "note": "Sono anteprime: caratteristiche, API e punteggi possono cambiare. Chi offre il modello come servizio e le grandi aziende devono accordarsi con Mistral per la licenza.",
+      "source": "The Code",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "k": "Chip · Biocalcolo",
+      "title": "Una startup cinese coltiva 800 «mini-cervelli» su un wafer di silicio per un'IA a basso consumo",
+      "summary": "La startup di Shanghai Brain Intelli dice di aver fatto crescere e collegare tra loro 800 gruppi di cellule cerebrali umane su un wafer di silicio da 12 pollici, con decine di milioni di elettrodi sotto per stimolarli e leggerne i segnali. L'idea è usare un'architettura simile al cervello, che consuma circa 20 watt, per alleggerire i chip dell'IA. Punta a 8.000 e poi 80.000 gruppi per wafer, ma il chip non ha ancora eseguito compiti di IA.",
+      "note": "Sono dati e piani dichiarati dall'azienda. Il calcolo dei consumi non include l'energia per tenere vive le cellule.",
+      "source": "TAAFT",
+      "url": "https://scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
+    },
+    {
+      "k": "Tesla · Robotaxi",
+      "title": "Un Tesla Cybercab senza guidatore entra su un percorso pedonale a Miami Beach",
+      "summary": "Mercoledì 17 dicembre un Tesla Cybercab senza conducente è entrato sulla Beachwalk di Miami Beach, il percorso pedonale lungo la spiaggia, ed è avanzato a circa 25 km/h finché un ciclista lo ha fermato mettendogli la bici sul cofano. Nessun ferito. La polizia lavora con Tesla a un «geofence» per tenere i robotaxi fuori dalle aree pedonali. L'episodio segue un incidente contro una recinzione in Texas, dopo cui il servizio locale di Tesla sembrava sospeso.",
+      "note": "Tesla non ha commentato e non è chiaro se un operatore da remoto fosse coinvolto.",
+      "source": "Superhuman",
+      "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
+    },
+    {
+      "k": "Robot · Lavoro",
+      "title": "Amazon, i robot creano tecnici meglio pagati, ma sono 18.000 su circa un milione di addetti",
+      "summary": "Nei magazzini Amazon la robotica sta creando una nuova carriera: ex addetti alla preparazione ordini e allo scarico diventano tecnici che riparano bracci robotici, nastri trasportatori e reti. Alcuni raccontano aumenti del 40% o stipendi raddoppiati. Ma Amazon ha circa un milione di lavoratori nei magazzini e solo 18.000 tecnici di manutenzione in Nord America, e l'apprendistato richiede mesi di corso e 2.000 ore di formazione.",
+      "note": "Il 40% è la stima di un singolo lavoratore, non una media del programma. Le cifre vengono da un articolo, non da una pagina di Amazon.",
+      "source": "Superhuman",
+      "url": "https://letsdatascience.com/news/amazons-robotics-apprenticeships-move-warehouse-workers-into-472087df"
+    },
+    {
+      "k": "Cina · Chip",
+      "title": "Huawei punterebbe a oltre 2 milioni di chip AI nel 2027, ma manca la memoria veloce",
+      "summary": "Huawei vuole occupare in Cina lo spazio lasciato dai blocchi su Nvidia, con oltre 2 milioni di chip AI Ascend nel 2027. Il problema è la scarsità di memoria ad alta velocità (HBM), che potrebbe far saltare il piano. Huawei dice di aver già spedito oltre un milione di prodotti Ascend nel 2026 e prevede di far crescere le spedizioni di dieci volte in cinque anni.",
+      "note": "I 2 milioni sono la stima di una filiera produttiva, non un obiettivo ufficiale di Huawei.",
+      "source": "Humans at Magica",
+      "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
+    },
+    {
+      "k": "Modelli · Storia",
+      "title": "General Reasoning lancia ChatY2K, un chatbot che conosce solo il mondo fino al 1999",
+      "summary": "General Reasoning ha presentato ChatY2K, una demo con grafica da vecchia chat AOL e un modello da 20 miliardi di parametri addestrato solo su dati fino al 31 dicembre 1999: per lui il boom delle dot-com è ancora in corso. Fa parte dei modelli «a data fissa», che i ricercatori usano per capire se un'IA riesce a scoprire idee nuove con poche informazioni. L'azienda rilascia anche i pesi aperti del modello più piccolo della serie.",
+      "note": "Il limite del 1999 è dichiarato dall'azienda e non è stato verificato in modo indipendente. Ho trovato una sola fonte online, non la pagina ufficiale.",
+      "source": "Superhuman",
+      "url": null
+    }
+  ],
+  "tools": [
+    {
+      "k": "Agente per Mac",
+      "title": "Freefall",
+      "summary": "Agente vocale open source per macOS, alternativa gratuita a Skydive di OpenAI: gli dici cosa fare, guarda lo schermo e usa mouse e tastiera. Funziona con vari modelli (OpenAI, Anthropic, Gemini o locali) con le tue chiavi.",
+      "note": "Licenza MIT, serve macOS 14 o successivo con chip Apple. Può controllare mouse e tastiera: controlla i permessi.",
+      "source": "XDA",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "k": "IA in locale",
+      "title": "Locally Uncensored",
+      "summary": "App desktop gratuita e open source che riunisce in un'unica finestra chat, generazione di immagini e video e un agente per il codice, tutto sul proprio computer, senza Docker né terminale. Per Windows, Linux e, in beta, Mac con chip Apple.",
+      "note": "Licenza AGPL-3.0. Esiste anche un piano cloud a pagamento, facoltativo.",
+      "source": "TAAFT",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "k": "Piante di casa",
+      "title": "Maket",
+      "summary": "Genera piante di casa da una descrizione a parole o da una pianta esistente, che puoi poi modificare a mano. Mostra arredi presi da qualsiasi negozio in 3D a scala reale e crea render. Pensato per proprietari e costruttori.",
+      "note": "Il piano gratuito dà 30 crediti. Non sostituisce un progettista.",
+      "source": "TAAFT",
+      "url": "https://maket.ai/"
+    },
+    {
+      "k": "Sviluppo",
+      "title": "notebooklm-py",
+      "summary": "Libreria e riga di comando non ufficiali per usare NotebookLM (oggi Gemini Notebook) da Python, da terminale o da agenti come Claude Code: si creano quaderni e si chiedono presentazioni, podcast o video.",
+      "note": "Progetto di terzi, non di Google: usa interfacce non documentate che possono cambiare senza preavviso.",
+      "source": "Gencay",
+      "url": "https://pypi.org/project/notebooklm-py/"
+    },
+    {
+      "k": "Design",
+      "title": "Claude Design",
+      "summary": "Prodotto di Anthropic Labs per creare prototipi interattivi, slide e one-pager da una descrizione. Costruisce un sistema di design leggendo il codice e i file del team ed esporta in PowerPoint, PDF o HTML.",
+      "note": "Non genera immagini. Le condizioni di accesso per piano risultano diverse in più pagine: controlla il tuo piano.",
+      "source": "AI in public",
+      "url": "https://claude.com/design"
+    },
+    {
+      "k": "Assistente sito",
+      "title": "AnyChat",
+      "summary": "Crea un agente AI che risponde ai visitatori del sito, addestrato dai link del sito, da file e da una base di conoscenza, e gestisce i messaggi anche su WhatsApp, Telegram ed email in un'unica casella.",
+      "note": "Non sono riuscito ad aprire il sito: le funzioni sono confermate solo da risultati di ricerca. Prezzi non verificati.",
+      "source": "TAAFT",
+      "url": "https://anychat.one/"
+    },
+    {
+      "k": "Benessere digitale",
+      "title": "Brick",
+      "summary": "Piccolo oggetto con tag NFC da circa 59 dollari che blocca le app del telefono: per togliere i limiti di tempo devi toccarlo con il telefono, quindi i blocchi sono più difficili da aggirare di quelli del software.",
+      "note": "Tra le migliori invenzioni 2026 secondo TIME. Il link è un articolo di TechCrunch, non il sito ufficiale.",
+      "source": "Wonder Tools",
+      "url": "https://techcrunch.com/2026/06/24/if-you-want-to-cut-your-screen-time-just-get-a-brick/"
+    },
+    {
+      "k": "Immobiliare",
+      "title": "Augnix AI",
+      "summary": "Piattaforma indiana per costruttori e agenti immobiliari: risponde ai potenziali acquirenti, offre nel browser una visita guidata virtuale dell'immobile e fissa il sopralluogo con il commerciale quando il cliente è pronto.",
+      "note": "Lanciata il 7 dicembre. Prezzi non indicati. Il link è un articolo di lancio, non il sito ufficiale.",
+      "source": "TAAFT",
+      "url": "https://cxotoday.com/media-coverage/augnix-ai-introduces-ai-powered-real-estate-engagement-platform-to-streamline-property-discovery-and-buyer-interactions/"
+    },
+    {
+      "k": "Lettura",
+      "title": "Omphalis",
+      "summary": "App con IA per leggere e capire articoli, PDF, EPUB, documenti Word, podcast e newsletter: tiene traccia di ciò che salvi e ti riporta al passaggio esatto che avevi evidenziato, ricordandoti perché contava.",
+      "note": "Versione freemium. Il link è la pagina dello sviluppatore su Indie Hackers, non il sito ufficiale.",
+      "source": "TAAFT",
+      "url": "https://www.indiehackers.com/product/omphalis"
+    }
+  ],
+  "extra": [
+    {
+      "k": "Onu · Segretario",
+      "tag": "Attualità",
+      "title": "Onu: 11 votazioni e nessun nome, il successore di Guterres non c'è",
+      "summary": "Al Consiglio di sicurezza dell'Onu l'undicesima votazione sul successore di António Guterres si è chiusa senza un nome: nessuno dei sette candidati ha il sostegno di tutti e cinque i membri permanenti. Guterres lascia il 31 dicembre e, per la prima volta in 81 anni, l'organizzazione rischia di entrare nel nuovo anno senza segretario generale. Per essere eletti servono almeno nove voti favorevoli e nessun veto.",
+      "note": "Guterres ha detto che, senza accordo, si sceglierebbe probabilmente una figura ad interim.",
+      "source": "Sky TG24 Insider",
+      "url": "https://it.euronews.com/2026/12/17/consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dopo-11-votazioni"
+    },
+    {
+      "k": "Migranti · Lampedusa",
+      "tag": "Attualità",
+      "title": "Lampedusa, naufragio di migranti: almeno 15 vittime, tra cui 7 bambini",
+      "summary": "Almeno 15 persone sono morte nel naufragio di un gommone di migranti, avvenuto nella notte tra giovedì e venerdì contro la scogliera di Cala Maluk, a Lampedusa: otto donne e sette bambini. Altre 32 persone sono state soccorse, due o tre risultano disperse. Il gruppo è stato individuato dalla polizia. Il gommone non è stato ritrovato e sarebbe affondato. Oggi è atteso sull'isola il ministro dell'Interno Matteo Piantedosi.",
+      "note": "Dati dalla newsletter: non ho trovato una seconda fonte online.",
+      "source": "Sky TG24 Insider",
+      "url": null
+    },
+    {
+      "k": "Usa · Scuola",
+      "tag": "Attualità",
+      "title": "La Pennsylvania aderisce al programma federale di borse scolastiche voluto da Trump",
+      "summary": "Il governatore democratico Josh Shapiro ha annunciato che la Pennsylvania parteciperà al programma federale di crediti d'imposta per borse di studio, nato con la legge fiscale del 2025. I contribuenti possono detrarre dall'imposta federale le donazioni a enti che finanziano borse per le scuole private, fino a 1.700 dollari a persona (3.400 per le coppie). Hanno già aderito oltre 30 Stati; molti governatori democratici no, e i sindacati degli insegnanti protestano.",
+      "note": "Il programma parte dal 1° gennaio 2027. Il numero di Stati aderenti varia: la newsletter dice più di 30, altre fonti almeno 33.",
+      "source": "The DONUT",
+      "url": "https://chalkbeat.org/philadelphia/2026/12/15/shapiro-opts-pennsylvania-in-to-trump-backed-federal-tax-credit-scholarship/"
+    },
+    {
+      "k": "F1 · Antonelli",
+      "tag": "Attualità",
+      "title": "Kimi Antonelli festeggia il titolo mondiale con i tifosi a Imola e a San Marino",
+      "summary": "Sabato 19 dicembre Kimi Antonelli, campione del mondo di Formula 1, ha festeggiato il titolo con i suoi tifosi: prima all'autodromo di Imola, al volante della Mercedes, con una festa gratuita, poi a San Marino in serata. Secondo Sky Sport Insider erano presenti ventimila persone, con l'omaggio di molte stelle dello sport.",
+      "note": "Il numero dei presenti è quello di Sky Sport Insider: non l'ho trovato in altre fonti.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.motorbox.com/auto/sport/f1/news/f1-antonelli-fa-festa-con-i-tifosi-evento-a-imola-e-san-marino"
+    },
+    {
+      "k": "Fvg · Maltempo",
+      "tag": "Attualità",
+      "title": "Maltempo in Friuli Venezia Giulia: allerta arancione sulle Prealpi Giulie da oggi",
+      "summary": "Da domenica 20 dicembre fino alle 12 di lunedì 21 la Protezione civile ha diramato l'allerta arancione per rischio idrogeologico in alcune zone del Friuli Venezia Giulia, in particolare sulle Prealpi Giulie, dove sono previste piogge intense e temporali. Allerta gialla sul bacino dell'Isonzo per mareggiate e acqua alta: sulla costa soffierà Scirocco da sostenuto a forte. Nevicate abbondanti solo oltre i 2.000 metri.",
+      "note": "Non ho trovato la pagina della Protezione civile regionale: l'allerta è quella riportata da Messaggero Veneto.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "k": "Usa · Capitalismo",
+      "tag": "Tendenze",
+      "title": "Negli Usa solo il 54% ha un'opinione favorevole del capitalismo: il livello più basso",
+      "summary": "Secondo il sondaggio annuale di Gallup, nel 2025 il 54% degli americani aveva un'opinione favorevole del capitalismo, contro il 60% del 2021: è il valore più basso da quando Gallup pone la domanda, circa 15 anni fa. Il calo viene soprattutto da democratici e indipendenti; tra i repubblicani il sostegno resta intorno al 74%. Piccole imprese e libera impresa restano molto apprezzate (95% e 81%).",
+      "note": "Il dato è del 2025, non di quest'anno: Sky TG24 Insider lo richiama nell'edizione del weekend.",
+      "source": "Sky TG24 Insider",
+      "url": "https://news.gallup.com/poll/694835/image-capitalism-slips"
+    },
+    {
+      "k": "Ia · Come la usiamo",
+      "tag": "Tendenze",
+      "title": "Come usiamo ChatGPT al lavoro: soprattutto per scrivere, e spesso solo per correggere",
+      "summary": "Uno studio di OpenAI con un economista di Harvard ha analizzato l'uso di ChatGPT nella versione per i privati fino all'estate 2025. Sul lavoro serve soprattutto a scrivere e, tra le richieste di scrittura, due su tre riguardano un testo da correggere, tradurre o sistemare. Per Gladiatori Digitali il rischio è chiedere all'IA solo «un paio di calzini», cioè compiti piccoli, invece di domandarle qualcosa di più ambizioso.",
+      "note": "Lo studio esiste (paper NBER 34255, 1,5 milioni di conversazioni). La quota dei due terzi è quella citata dalla newsletter: non l'ho verificata nel testo.",
+      "source": "Gladiatori Digitali",
+      "url": "https://www.nber.org/papers/w34255"
+    },
+    {
+      "k": "Arte · New York",
+      "tag": "Curiosità",
+      "title": "Marina Abramović all'Armory di New York: sempre esaurito, biglietti fino a 1.200 dollari",
+      "summary": "L'opera performativa «Balkan Erotic Epic» di Marina Abramović, in scena alla Park Avenue Armory di New York fino al 20 dicembre, ha ricevuto recensioni entusiastiche ed è sempre esaurita, anche se i biglietti sono arrivati a 1.200 dollari. Secondo Sky TG24 Insider è un'esperienza difficile da dimenticare per visionarietà e potenza, e l'artista ha catalizzato l'attenzione dell'intera città.",
+      "note": "Oggi è l'ultimo giorno. Il prezzo di 1.200 dollari è quello della rivendita: il prezzo ufficiale non è indicato. Contiene nudo e scene esplicite, vietato ai minori di 18 anni.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/"
+    },
+    {
+      "k": "Aerei · Ali",
+      "tag": "Curiosità",
+      "title": "Nasa e Boeing ripensano le ali degli aerei: sottili e lunghe per consumare il 30% in meno",
+      "summary": "Ricercatori della Nasa e di Boeing stanno ridisegnando le ali degli aerei di linea per ridurre i consumi di carburante del 30%. Le ali sono sottilissime e molto lunghe e si flettono per stabilizzare il velivolo. Secondo The Hustle, però, potrebbero servire altri dieci o vent'anni prima di vederle in servizio.",
+      "note": "Il 30% è la cifra della newsletter. Sul sito della Nasa ho trovato stime diverse (almeno il 50% per l'ala con tiranti) e un progetto in revisione, con il dimostratore X-66 in pausa a favore di un banco di prova per l'ala sottile.",
+      "source": "The Hustle",
+      "url": "https://www.nasa.gov/aeronautics/nasa-boeing-new-thin-wing-aircraft/"
+    }
+  ]
+}

@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "edition": "mattina",
+      "titles": [
+        "GPT-6.3 Astra costa circa 4 volte meno di Fable 5.2 per compito, ma disobbedisce di più",
+        "Gli Usa preparano una regola per spegnere a distanza i chip AI di contrabbando in Cina",
+        "ChatGPT Voice ora vede dalla fotocamera e dallo schermo del telefono con GPT-Live-1.2"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "edition": "mattina",
       "titles": [
