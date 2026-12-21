@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "edition": "mattina",
+      "titles": [
+        "Science elegge l'IA in matematica scoperta dell'anno 2026, ma le prove sono da verificare",
+        "Anthropic: +20% di produttività nei settori esposti all'IA, ma l'effetto è 0,3-1 punti",
+        "Anthropic tratta un prestito da circa 17 miliardi di dollari per comprare chip Nvidia"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "edition": "mattina",
       "titles": [

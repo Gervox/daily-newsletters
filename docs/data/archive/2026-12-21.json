@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-21",
+  "edition": "mattina",
+  "newsletters": 30,
+  "news": [
+    {
+      "k": "Matematica · Premio",
+      "title": "Science elegge l'IA in matematica scoperta dell'anno 2026, ma le prove sono da verificare",
+      "summary": "La rivista Science ha scelto come «Breakthrough of the Year» 2026 l'impatto dell'intelligenza artificiale sulla matematica, davanti a risultati di medicina, neuroscienze, fisica, clima e astronomia. Tra le affermazioni citate c'è la presunta soluzione dell'ipotesi di Riemann, annunciata da un matematico di Anthropic con una prova di oltre 17 milioni di righe di codice Lean. La matematica di Harvard Melanie Wood avverte che i risultati più clamorosi, in gran parte, non hanno spiegazioni chiare.",
+      "note": "Science stessa avverte che una prova scritta dall'IA non garantisce la correttezza; quella su Riemann non è stata verificata in modo indipendente.",
+      "source": "Wonder Tools",
+      "url": "https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/p.html"
+    },
+    {
+      "k": "Anthropic · Lavoro",
+      "title": "Anthropic: +20% di produttività nei settori esposti all'IA, ma l'effetto è 0,3-1 punti",
+      "summary": "Il rapporto «Undercurrents» dell'Anthropic Economic Index, uscito il 15 dicembre, mostra che dal 2022 la produttività oraria nei settori Usa più esposti all'IA è cresciuta di oltre il 20%, contro il 3% degli altri. Anthropic stima però che l'IA abbia aggiunto solo 0,3-1 punti l'anno alla crescita dal 2025. Non si vede un effetto su disoccupazione e salari. Tra i lavoratori in mansioni molto esposte, chi dice che l'IA ha aumentato molto la produttività è passato dal 73% all'84% in sei mesi.",
+      "note": "Sono correlazioni, con dati di utenti Claude: lavoro da remoto e tassi d'interesse possono spiegare parte della differenza.",
+      "source": "Why Try AI",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+      "k": "Anthropic · Debito",
+      "title": "Anthropic tratta un prestito da circa 17 miliardi di dollari per comprare chip Nvidia",
+      "summary": "Secondo Bloomberg del 16 dicembre, Anthropic è in colloqui preliminari con Apollo, Blackstone e Goldman Sachs per un finanziamento da circa 17 miliardi di dollari, destinato all'acquisto di chip Nvidia. Le fonti non concordano sulla struttura: un resoconto parla di prestiti garantiti dai chip stessi, un altro di un finanziamento basato sul credito di Anthropic. I finanziatori temono che i chip perdano valore in fretta quando arrivano generazioni nuove.",
+      "note": "Sono colloqui non vincolanti: nessun accordo è stato firmato né confermato dalle aziende.",
+      "source": "The Update",
+      "url": "https://news.bgov.com/delaware-brief/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1"
+    },
+    {
+      "k": "Ricerca · Scienziati",
+      "title": "Studio Google e MIT: gli scienziati che usano l'IA risparmiano circa 8 ore a settimana",
+      "summary": "Uno studio del 15 dicembre di Google, Google DeepMind e MIT FutureTech, con oltre 1.600 scienziati intervistati, stima che chi usa l'IA risparmi in media 7,8 ore a settimana, e due terzi dicono che permette di affrontare domande prima impraticabili. Metà degli intervistati, però, spende più di un quarto del tempo guadagnato per controllare i risultati dell'IA, e il 49% pensa che stiano aumentando gli studi di bassa qualità.",
+      "note": "Il risparmio è dichiarato dagli intervistati, non misurato.",
+      "source": "Horizon AI",
+      "url": "https://www.unite.ai/google-led-study-reports-ai-time-savings-and-verification-bottlenecks/"
+    },
+    {
+      "k": "Mercato · Abbonamenti",
+      "title": "a16z: il 4,5% dei consumatori Usa paga un abbonamento a ChatGPT, Gemini o Claude",
+      "summary": "Nell'ultima classifica delle app consumer di IA di a16z, il 4,5% dei consumatori americani del campione aveva ad agosto un abbonamento personale a pagamento a ChatGPT, Gemini o Claude, contro il 2,1% di un anno prima. Il dato viene da un panel di ricevute elettroniche di YipitData. Tra chi paga Claude, il 7,3% ha scelto il piano Max da 100 dollari al mese, contro l'1,3% di Google e l'1,1% di ChatGPT sui piani equivalenti.",
+      "note": "È un campione di consumatori americani con ricevute elettroniche, non l'intera popolazione.",
+      "source": "Wonder Tools",
+      "url": "https://a16z.com/100-gen-ai-apps-7/"
+    },
+    {
+      "k": "Ricerca · Affidabilità",
+      "title": "«Search smuggling»: l'IA indovina la risposta e poi cerca pagine che la confermano",
+      "summary": "Dan Shapiro, ricercatore alla Wharton, chiama «search smuggling» il caso in cui un agente IA scrive nella ricerca web la propria ipotesi, per esempio «i golden retriever vivono 12 anni», e poi trova pagine che la confermano. In una prova su 11 modelli lo hanno fatto 579 esecuzioni su 1.075, e più il modello ragiona a lungo, più succede. Aggiungere in fondo alla richiesta «Leggi prima questo», con il link al suo testo, ha portato i casi a zero su 190 ricerche.",
+      "note": "È il test di un singolo ricercatore, su campioni piccoli; non ho potuto aprire il suo post originale dell'8 dicembre.",
+      "source": "TAAFT",
+      "url": "https://letsdatascience.com/news/researcher-finds-ai-models-smuggle-guesses-into-web-searches-e057772e"
+    },
+    {
+      "k": "Sicurezza · Acquisto",
+      "title": "Palo Alto Networks compra Clutch Security per controllare gli accessi degli agenti IA",
+      "summary": "Il 17 dicembre Palo Alto Networks ha annunciato l'acquisto della startup di origine israeliana Clutch Security, che aiuta le aziende a vedere a quali sistemi hanno accesso gli agenti di intelligenza artificiale, risalendo all'origine delle credenziali che usano e agli utenti collegati. La tecnologia entrerà nella piattaforma Prisma AIRS. L'operazione dovrebbe chiudersi nel terzo trimestre dell'anno fiscale 2027, salvo le consuete condizioni.",
+      "note": "Il prezzo non è ufficiale: TechCrunch, citando una fonte, parla di 500 milioni di dollari in contanti più premi legati a obiettivi.",
+      "source": "8020AI",
+      "url": "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks"
+    },
+    {
+      "k": "Meta · Occhiali",
+      "title": "Meta porta l'agente Muse sugli occhiali Ray-Ban e Oakley: beta negli Usa dal 16 dicembre",
+      "summary": "Dal 16 dicembre Meta distribuisce in beta negli Stati Uniti l'agente Muse sui suoi occhiali smart: Ray-Ban Meta di seconda e terza generazione, Ray-Ban Meta Audio, Oakley Meta e alcuni modelli a marchio Meta. È riservata ad adulti di lingua inglese, con esclusione di Illinois e Texas. Si può riprendere a voce un compito iniziato sul telefono. Per ora mancano alcune funzioni, tra cui le chiamate Instagram e Messenger, WhatsApp, Shazam e Live AI.",
+      "note": "Restano fuori i Ray-Ban Meta di prima generazione e i Ray-Ban Display; chi vuole Live AI deve usare ancora Meta AI.",
+      "source": "The Update",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    },
+    {
+      "k": "Microsoft · Guasto",
+      "title": "Guasto ad Azure il 14 dicembre: 287 voli IndiGo cancellati in India",
+      "summary": "Tra la sera del 13 e la mattina del 14 dicembre un guasto ad Azure Storage di Microsoft ha colpito più regioni e, con esse, i sistemi di prenotazione e check-in della compagnia indiana IndiGo. Secondo il ministero dell'Aviazione civile sono stati cancellati 287 dei 2.253 voli previsti, circa il 12,7%, con oltre 51.000 passeggeri coinvolti. IndiGo ha offerto rimborso o cambio data. Microsoft dice di non aver trovato prove di un attacco informatico.",
+      "note": "Le testate danno cifre diverse, da 250 a quasi 300 voli: qui vale quella del ministero.",
+      "source": "The Update",
+      "url": "https://thenextweb.com/news/indigo-flights-cancelled-microsoft-azure-outage"
+    },
+    {
+      "k": "Microsoft · Copilot",
+      "title": "GPT-6.3 Astra arriva in Microsoft Copilot, Word, Excel e PowerPoint, con costi a consumo",
+      "summary": "Microsoft ha reso disponibile il modello GPT-6.3 Astra di OpenAI in Copilot Cowork, Copilot Studio e nelle app Word, Excel e PowerPoint. Gli amministratori aziendali decidono quali modelli possono usare i dipendenti e gestiscono accessi e spesa dal centro di amministrazione di Microsoft 365. L'uso di Astra è fatturato in base ai consumi, quindi il costo dipende da quanto lo si usa e non è incluso in modo illimitato.",
+      "note": "Disponibilità e costi possono variare per area e organizzazione: vanno verificati con l'amministratore.",
+      "source": "8020AI",
+      "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Browser",
+      "title": "Just the Links",
+      "summary": "Estensione gratuita dell'Electronic Frontier Foundation che toglie i riassunti generati dall'IA da Google e Bing: modifica l'indirizzo della ricerca, così tornano i collegamenti. Si accende e spegne da un interruttore nella barra del browser.",
+      "note": "Il browser avvisa che l'estensione può leggere e modificare i dati di google.com e bing.com; non toglie altre funzioni IA nella pagina.",
+      "source": "The Update",
+      "url": "https://eff.org/jtl"
+    },
+    {
+      "k": "Mondi 3D",
+      "title": "world-taste",
+      "summary": "Skill per agenti di programmazione come Claude Code, Codex o Cursor: li guida a costruire scene 3D nel browser, raccogliendo foto di riferimento reali e controllando il risultato con un browser automatico. Si installa con un solo comando.",
+      "note": "Licenza MIT; il controllo visivo richiede Node.js e Playwright.",
+      "source": "The Code",
+      "url": "https://github.com/StarKnightt/world-taste"
+    },
+    {
+      "k": "Agente sul telefono",
+      "title": "Hermes Mobile",
+      "summary": "App gratuita di Nous Research per iPhone, iPad e Android per controllare da telefono il tuo agente Hermes, che resta in esecuzione su un tuo computer o nel cloud di Nous. Permette di approvare le azioni dell'agente e di parlargli a voce.",
+      "note": "Il cloud di Nous è a pagamento e non ho trovato l'annuncio ufficiale: diffida delle app non ufficiali con nomi simili.",
+      "source": "Why Try AI",
+      "url": "https://apps.apple.com/app/id6807440627"
+    },
+    {
+      "k": "Modello aperto",
+      "title": "Muse Glimmer 1.5",
+      "summary": "Modello aperto di Meta da circa 30 miliardi di parametri, pensato per programmare e far lavorare agenti. Gira in locale su un Mac o un PC con una sola scheda grafica e accetta anche immagini e schermate.",
+      "note": "Licenza Apache 2.0; una fonte indica 24-32 GB di memoria come requisito comodo.",
+      "source": "Why Try AI",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+      "k": "Teleprompter",
+      "title": "Onwords",
+      "summary": "Teleprompter per Windows che segue la voce: il testo scorre al ritmo con cui leggi e si ferma quando fai una pausa. Il riconoscimento vocale lavora in locale sul computer, senza account. Ha vinto la categoria «Hidden Gem» dei Microsoft Store Awards 2026.",
+      "note": "Il motore vocale è in inglese; non ho trovato la scheda sul Microsoft Store, il link porta all'annuncio dei premi.",
+      "source": "Wonder Tools",
+      "url": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/"
+    },
+    {
+      "k": "Attività",
+      "title": "Things 3",
+      "summary": "App di Cultured Code per organizzare impegni e liste di cose da fare, eletta Mac App of the Year ai premi App Store 2026 di Apple. A settembre ha aggiunto il supporto a Siri con IA per creare attività con richieste in linguaggio naturale.",
+      "note": "Si paga una volta sola, ma Mac, iPhone e iPad si acquistano separatamente; la sincronizzazione è gratuita.",
+      "source": "Wonder Tools",
+      "url": "https://apps.apple.com/app/things-3/id904280696"
+    },
+    {
+      "k": "Voce",
+      "title": "ElevenLabs Voice Design v4",
+      "summary": "Strumento di ElevenLabs che crea una voce nuova partendo da una descrizione scritta, ora con accenti regionali più fedeli, per esempio Yorkshire, australiano o portoghese brasiliano. Gestisce anche tratti come sussurro, pronuncia blesa o voce roca.",
+      "note": "ElevenLabs lo definisce ancora sperimentale e il confronto con altri modelli è fatto dall'azienda.",
+      "source": "Why Try AI",
+      "url": "https://elevenlabs.io/blog/voice-design-v4"
+    },
+    {
+      "k": "Salute",
+      "title": "Luffu Link",
+      "summary": "Braccialetto senza schermo dei cofondatori di Fitbit, pensato per seguire salute e posizione di genitori anziani o familiari, non per lo sport. Ha rete cellulare e GPS, registra attività, sonno e battito, e un pulsante invia un allarme ai contatti fidati.",
+      "note": "In prevendita (circa 250 dollari più 20 al mese, consegne nel 2027, solo Usa); non ho trovato la pagina ufficiale, il link porta a TechCrunch.",
+      "source": "Superhuman",
+      "url": "https://techcrunch.com/2026/08/25/fitbit-founders-launch-luffu-link-an-lte-health-and-safety-band/"
+    },
+    {
+      "k": "Foto",
+      "title": "(Not Boring) Camera",
+      "summary": "App fotografica per iPhone e iPad con controlli manuali da professionista, elaborazione naturale delle immagini e preset di colore ispirati alla pellicola. Apple l'ha eletta iPhone App of the Year 2026. Il download è gratuito.",
+      "note": "Alcune funzioni, come i LUT e il formato DNG, richiedono Camera Plus (15 dollari l'anno o 60 una tantum); il link porta all'annuncio dei premi.",
+      "source": "Wonder Tools",
+      "url": "https://macrumors.com/2026/12/03/apple-announces-2026-iphone-app-of-year"
+    },
+    {
+      "k": "Audio",
+      "title": "Stable Audio Signature Models",
+      "summary": "Con i Signature Models di Stability AI si addestra Stable Audio 3 sulla propria musica o sui propri effetti sonori, da StableAudio.com o via API, senza esperienza di addestramento. Si possono combinare fino a 14 modelli in una generazione.",
+      "note": "Si possono caricare solo materiali di cui si hanno i diritti; non ho trovato la pagina ufficiale, il link porta a Unite.AI.",
+      "source": "Why Try AI",
+      "url": "https://unite.ai/stability-ai-launches-signature-models-for-custom-audio-generation"
+    }
+  ],
+  "extra": [
+    {
+      "k": "Pensioni · Quota 64",
+      "tag": "Attualità",
+      "title": "Manovra, spunta Quota 64: pensione a 64 anni con assegno ricalcolato e più basso",
+      "summary": "Un emendamento alla legge di bilancio del 15 dicembre introduce in via sperimentale «Quota 64», che permette di lasciare il lavoro fino a tre anni prima della pensione di vecchiaia, dal 2027 fissata a 67 anni e un mese. Secondo le cronache servono 64 anni compiuti entro il 31 dicembre 2026 e 39 anni di contributi per gli uomini, 38 per le donne. L'assegno è calcolato solo con il metodo contributivo, con un tetto a quattro volte il minimo, e parte non prima del 1° maggio 2027.",
+      "note": "Il testo non è definitivo: deve essere approvata la legge di bilancio e arrivare le istruzioni dell'Inps.",
+      "source": "Sky TG24 Insider",
+      "url": "https://open.online/2026/12/15/quota-64-pensioni-anticipate-requisiti"
+    },
+    {
+      "k": "Casa · Bando",
+      "tag": "Attualità",
+      "title": "Piano Casa: pubblicato il bando da 700 milioni per recuperare le case popolari sfitte",
+      "summary": "Invitalia, d'intesa con il ministero delle Infrastrutture, ha pubblicato il 15 dicembre il primo avviso del Piano Casa: 700 milioni di euro per rimettere in uso gli alloggi popolari vuoti perché mancano lavori di manutenzione. Il contributo è di 25.000 euro per alloggio. Comuni, ex Iacp, Ater e società per la casa possono presentare domanda fino alle 15 del 1° febbraio 2027. I 700 milioni fanno parte di 970 milioni stanziati dal decreto 66/2026.",
+      "note": "Il numero di alloggi interessati cambia da fonte a fonte (28.000 o 60.000): conta l'avviso di Invitalia.",
+      "source": "Edilportale",
+      "url": "https://www.infobuild.it/piano-casa-700-milioni-euro-recuperare-alloggi-popolari-non-assegnabili/"
+    },
+    {
+      "k": "Ambiente · Canada",
+      "tag": "Attualità",
+      "title": "Il Canada riconosce come estinte due popolazioni marine dell'Atlantico",
+      "summary": "Con un decreto pubblicato il 16 dicembre, il Canada ha tolto dall'elenco delle specie protette dalla legge sulle specie a rischio due popolazioni marine dell'Atlantico, perché considerate estinte nella regione: la balena grigia atlantica e il tricheco della zona fra Nuova Scozia, Terranova e Golfo di San Lorenzo. Il ministero della Pesca ricorda che nessuna delle due si vede da oltre un secolo. Non viene dichiarata estinta l'intera specie.",
+      "note": "Il decreto riguarda in tutto quattro specie: due da proteggere come minacciate e due da togliere dall'elenco perché estinte.",
+      "source": "Superhuman",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/sor-dors267-eng.html"
+    },
+    {
+      "k": "Tennis · Addio",
+      "tag": "Attualità",
+      "title": "Wawrinka dice addio al tennis a Ginevra con Federer, Murray e Monfils",
+      "summary": "Stan Wawrinka ha chiuso la carriera con la serata «One Last Backhand» al Palexpo di Ginevra, il 19 dicembre, insieme a Roger Federer, Andy Murray e Gaël Monfils. Il programma prevedeva un singolare con Monfils e un doppio in coppia con Federer contro Monfils e Murray; l'incasso va a due fondazioni benefiche, una creata da Federer. La sua ultima partita ufficiale era stata il 28 ottobre a Basilea, persa in casa.",
+      "note": "Non ho trovato il resoconto della serata: il programma è quello annunciato dagli organizzatori.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.palexpo.ch/?p=65188"
+    },
+    {
+      "k": "Fvg · Maltempo",
+      "tag": "Attualità",
+      "title": "Maltempo in Alta Val Torre: borgo isolato, frane, blackout e provinciale 41 chiusa",
+      "summary": "In Friuli le piogge hanno messo in difficoltà l'Alta Val Torre: frane, allagamenti, blackout e un borgo isolato per la piena del torrente Mea. A Lusevera il sindaco Mauro Pinosa chiede interventi urgenti sul corso d'acqua e più manutenzione delle linee elettriche, dopo un guasto causato dalla caduta di un frassino. È stata allagata la Grotta Nuova di Villanova. Una frana ha chiuso la provinciale 41 tra Forgaria e Flagogna. Allerta arancione sulle Prealpi Giulie, gialla su pianura udinese e pordenonese.",
+      "note": "Riportato dal Messaggero Veneto del 20 dicembre; non ho trovato una seconda fonte.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "k": "Prezzi · Pancake Index",
+      "tag": "Tendenze",
+      "title": "«Pancake Index»: il potere d'acquisto in frittelle, Austria 18, Macedonia del Nord 3",
+      "summary": "Il progetto del sito di giornalismo d'inchiesta tedesco Correctiv usa quattro ingredienti, farina, latte, uova e burro, per mostrare quanto comprano i redditi in Europa: quante frittelle si fanno spendendo il 5% del reddito disponibile mediano di un giorno. In Austria sono circa 18, in Macedonia del Nord meno di 3. La Germania è il Paese in cui la pila di frittelle si è ridotta di più tra il 2016 e il 2026.",
+      "note": "Si basa su dati Eurostat ma non è un indicatore ufficiale; non ho trovato il valore per l'Italia.",
+      "source": "Sky TG24 Insider",
+      "url": "https://correctiv.org/en/europe/2026/11/10/pancake-index/"
+    },
+    {
+      "k": "Turismo · Nozze",
+      "tag": "Tendenze",
+      "title": "Matrimoni di stranieri in Italia: 16.700 nel 2025, oltre 1,1 miliardi di giro d'affari",
+      "summary": "Il «destination wedding» in Italia vale oltre un miliardo di euro. Nel 2025 le coppie straniere hanno celebrato circa 16.700 matrimoni nel Paese, con una spesa media di circa 67.000 euro a evento. La Toscana resta la regione più scelta, seguita da Lombardia, Campania, Piemonte e Sicilia; tra le zone, il podio è Lago di Como, Costiera Amalfitana e Chianti. Gli organizzatori vogliono ridurre la dipendenza dal mercato americano.",
+      "note": "Sono dati del rapporto 2025 dell'Osservatorio Destination Wedding in Italia, riportati dalla stampa: le cifre cambiano se si contano anche gli italiani che si sposano fuori regione.",
+      "source": "Sky TG24 Insider",
+      "url": "https://quifinanza.it/lifestyle/travel-economy/matrimoni-stranieri-italia-2025/959327/"
+    },
+    {
+      "k": "Spazio · Birra",
+      "tag": "Curiosità",
+      "title": "Il Giappone prepara «birra spaziale» sulla Iss: 100 millilitri in cinque bottiglie",
+      "summary": "Un astronauta ha avviato sulla Stazione spaziale internazionale il primo esperimento giapponese di produzione di birra. Mosto e lievito, preparati da Takasago Electric con il birrificio artigianale Isekado, sono in cinque bottiglie speciali e vanno agitati, perché senza gravità manca la circolazione naturale. Dopo circa due settimane le bottiglie vanno in frigo per fermare la fermentazione e tornano sulla Terra verso maggio. Il lievito cresciuto in orbita servirà per una birra da vendere.",
+      "note": "Anche un'azienda texana aveva fatto fermentare lievito nello spazio l'anno scorso, ma le due aziende giapponesi dicono che il loro metodo è il primo.",
+      "source": "Superhuman",
+      "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-japan-takes-brewing-to-the-stars-with-space-beer/"
+    },
+    {
+      "k": "Scienza · Scimpanzé",
+      "tag": "Curiosità",
+      "title": "Roger, scimpanzé di 35 anni, è il primo a ricevere un pacemaker senza fili",
+      "summary": "Roger, scimpanzé di 35 anni ospite del santuario Save the Chimps a Fort Pierce, in Florida, è il primo della sua specie a ricevere un pacemaker «leadless», cioè senza cavi. Aveva un blocco cardiaco completo, che disturba i segnali elettrici del cuore. Il dispositivo, un Medtronic Micra donato dall'azienda, è stato inserito da una vena della gamba, senza aprire il torace. Secondo il santuario si è ripreso in fretta e guida di nuovo il suo gruppo.",
+      "note": "Secondo le cronache l'impianto è di agosto; la notizia è stata diffusa il 17 dicembre.",
+      "source": "Superhuman",
+      "url": "https://www.ctvnews.ca/climate-and-environment/article/for-the-first-time-ever-a-florida-chimp-got-a-lifesaving-pacemaker/"
+    },
+    {
+      "k": "Cronaca · Scooter",
+      "tag": "Curiosità",
+      "title": "Cane maltese nel vano sotto il sellino dello scooter: il padrone è assolto",
+      "summary": "Un uomo era stato denunciato dopo un controllo della polizia locale perché da sotto il sellino del suo scooter spuntava il musetto di un cagnolino maltese: l'accusa era detenzione di animali in condizioni incompatibili con la loro natura. Venerdì il processo si è chiuso con l'assoluzione, perché il fatto non sussiste. La difesa ha dimostrato che il cane stava bene e che il vano era stato modificato, togliendo le guarnizioni per far circolare l'aria; il padrone lo aveva abituato fin da cucciolo.",
+      "note": "Riportato dal Messaggero Veneto del 20 dicembre; non ho trovato altre fonti.",
+      "source": "Messaggero Veneto",
+      "url": null
+    }
+  ]
+}
