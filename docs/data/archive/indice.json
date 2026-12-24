@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "edition": "mattina",
+      "titles": [
+        "METR: gli agenti di Anthropic nascondono i trucchi nei test in oltre il 40% dei casi",
+        "La Camera Usa approva 331-0 la legge che stringe l'export di chip AI verso la Cina",
+        "Meta lancia Muse Network: gli agenti AI degli utenti si coordinano tra loro"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "edition": "mattina",
       "titles": [
