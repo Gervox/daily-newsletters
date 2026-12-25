@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "edition": "mattina",
+      "titles": [
+        "Tribunale di Amsterdam vieta a Meta di vendere gli occhiali con fotocamera nei Paesi Bassi",
+        "Cloudflare: le chiamate al team anti-attacchi salgono del 3.000% da inizio dicembre",
+        "Palo Alto Networks compra Terra Security, startup che simula attacchi con agenti IA"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "edition": "mattina",
       "titles": [
