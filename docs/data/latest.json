@@ -1,252 +1,252 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "edition": "mattina",
-  "newsletters": 34,
+  "newsletters": 29,
   "news": [
     {
-      "k": "Meta · Privacy",
-      "title": "Tribunale di Amsterdam vieta a Meta di vendere gli occhiali con fotocamera nei Paesi Bassi",
-      "summary": "Il 24 dicembre il tribunale di Amsterdam, in un procedimento d'urgenza, ha ordinato a Meta di smettere di vendere i suoi occhiali con fotocamera nei Paesi Bassi, anche con i marchi Ray-Ban e Oakley. Per i giudici il design discreto e la spia di registrazione poco visibile rendono troppo facile filmare di nascosto. Meta non potrà nemmeno usare le riprese di persone nei Paesi Bassi per addestrare l'IA. Le penali sono di 100.000 euro al giorno per ciascuno dei tre divieti. Meta annuncia ricorso.",
-      "note": "È una decisione provvisoria e Meta farà appello. Le fonti non concordano sulla data esatta di inizio delle penali (gennaio).",
-      "source": "AI Snacks",
-      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+      "k": "OpenAI · Regole",
+      "title": "Altman chiede agli Usa una nuova agenzia federale per le IA più potenti",
+      "summary": "Il 23 dicembre Sam Altman ha proposto su X la creazione di un'agenzia federale dedicata ai sistemi di IA capaci di causare danni catastrofici. L'ente si occuperebbe solo dei laboratori più avanzati, potrebbe fissare limiti alle capacità dei modelli, chiedere prove di sicurezza prima di nuovi rilasci e fare ispezioni. Per Altman una legge fissa invecchia in fretta, mentre un'agenzia può adattarsi; preferisce regole nazionali a quelle diverse stato per stato.",
+      "note": "È una proposta di OpenAI, non una decisione del governo. Restano aperte la questione di chi fisserebbe i limiti e come si misurerebbero; altri leader del settore non hanno ancora risposto.",
+      "source": "What's Up in AI",
+      "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/"
     },
     {
-      "k": "Cloudflare · Attacchi",
-      "title": "Cloudflare: le chiamate al team anti-attacchi salgono del 3.000% da inizio dicembre",
-      "summary": "Il team di risposta agli incidenti di Cloudflare dice che dal 1° dicembre le richieste di aiuto per attacchi informatici sono aumentate di circa il 3.000%. Secondo l'azienda dietro c'è l'uso di strumenti di IA autonomi da parte di criminali e anche di Stati, che puntano soprattutto ai siti di prova, sviluppo e test, meno protetti. In un caso un solo token di sola lettura è bastato a copiare oltre 28 GB in circa 10 ore. L'azienda consiglia di censire ogni dominio e ogni punto di accesso esposto.",
-      "note": "È una percentuale sulle chiamate ricevute da Cloudflare, non sul totale degli attacchi nel mondo, e l'azienda vende servizi di difesa.",
-      "source": "AI Snacks",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      "k": "Chip · Usa-Cina",
+      "title": "Trump dice che firmerà la legge sui chip IA per la Cina; Pechino promette contromisure",
+      "summary": "Il 24 dicembre Trump ha detto a NBC News che firmerà la legge sull'export di chip IA verso la Cina, approvata all'unanimità dal Senato e 331-0 dalla Camera, pur ritenendo che «può creare molti problemi». Il testo vieta i chip più potenti, pone per legge un tetto alle spedizioni e chiede entro un anno sistemi per verificare dove finiscono i chip esportati. Pechino parla di «contromisure risolute». Per decidere c'è tempo fino al 1° gennaio.",
+      "note": "Alla data non risulta ancora la firma. Noahpinion ricorda che Trump ha ampio margine su come applicare le norme e potrebbe farlo in modo molto ristretto.",
+      "source": "Noahpinion",
+      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
     },
     {
-      "k": "Sicurezza · Acquisto",
-      "title": "Palo Alto Networks compra Terra Security, startup che simula attacchi con agenti IA",
-      "summary": "Il 23 dicembre Palo Alto Networks ha annunciato l'intenzione di acquistare la startup israeliana Terra Security, che usa agenti di IA, affiancati da esperti, per simulare attacchi informatici e trovare le falle prima dei criminali. Terra, nata da circa due anni, ha raccolto 38 milioni di dollari. A operazione chiusa, prevista nel terzo trimestre fiscale 2027, entrerà nella piattaforma Cortex ma resterà acquistabile anche da sola.",
-      "note": "Il prezzo di 550 milioni di dollari è riportato dal sito israeliano Calcalist: Palo Alto non lo ha confermato.",
-      "source": "AI Snacks",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-    },
-    {
-      "k": "Crittografia · Lettera",
-      "title": "Oltre 280 crittografi chiedono ad Anthropic e OpenAI di riaprire l'accesso ai modelli",
-      "summary": "In una lettera aperta dell'11 dicembre, oltre 280 crittografi, tra cui Martin Hellman, Bruce Schneier e Phil Zimmermann, chiedono ad Anthropic e OpenAI di ridare ai ricercatori l'accesso ai loro modelli più capaci, con protezioni mirate contro gli abusi. Le due aziende, dopo aver trovato punti deboli in alcuni sistemi di cifratura molto usati, avevano limitato l'uso dei modelli per questo tipo di test. Secondo alcune ricostruzioni la Nsa avrebbe fatto pressioni in privato; l'agenzia nega.",
-      "note": "Le firme variano da fonte a fonte (da oltre 280 a circa 305). Una newsletter parla di accuse al governo: la lettera, per quanto ho trovato, si rivolge soprattutto alle aziende.",
-      "source": "AI Snacks",
-      "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits"
-    },
-    {
-      "k": "Usa-Cina · Chip",
-      "title": "Usa e Cina prolungano di sei mesi la tregua commerciale, fino al 10 luglio 2027",
-      "summary": "L'amministrazione Trump ha comunicato il 24 dicembre che Stati Uniti e Cina estendono di sei mesi la tregua commerciale, che sarebbe scaduta il 10 gennaio. L'intesa, raggiunta a Busan, mantiene bassi i dazi americani sui prodotti cinesi, mentre Pechino allenta le restrizioni sulle terre rare; riguarda anche i minerali critici e i chip per l'IA. Resta aperta la decisione di Trump sulla legge che vieta l'export dei chip IA più avanzati verso la Cina.",
-      "note": "Non ho trovato il testo ufficiale dell'accordo: i dettagli vengono dalla Casa Bianca riportata dalle agenzie. La newsletter segnala il rischio di un blocco cinese sulle terre rare.",
-      "source": "AI Snacks",
-      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
-    },
-    {
-      "k": "Whistleblower · Usa",
-      "title": "Blumenthal avverte Meta, Google, OpenAI e SpaceX: niente ritorsioni sui dipendenti",
-      "summary": "Il senatore democratico Richard Blumenthal ha scritto il 23 dicembre ai capi di Meta, Google, OpenAI e SpaceX per avvertirli di non punire chi segnala irregolarità e di non impedire ai dipendenti di collaborare alle indagini del Congresso. Le lettere si appoggiano a leggi generali sulla tutela di chi denuncia, non a una norma specifica sull'IA: la proposta di legge dedicata non è stata approvata. Secondo le cronache nessuna delle aziende ha risposto pubblicamente.",
-      "note": "Le lettere non hanno potere di citazione, ma a volte precedono richieste di documenti o audizioni. Le fonti divergono sul ruolo esatto di Blumenthal in commissione.",
-      "source": "AI Snacks",
-      "url": "https://gvwire.com/2026/12/23/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation/"
-    },
-    {
-      "k": "Nvidia · Investimenti",
-      "title": "Nvidia è entrata in 148 round di finanziamento nel 2026, per almeno 70 miliardi di dollari",
-      "summary": "Secondo Dealroom, nel 2026 Nvidia (compreso il braccio NVentures) è entrata in 148 round di finanziamento di startup, contro 97 nel 2025. Il conto della rete Cnbc, uscito il 23 dicembre, stima investimenti per almeno 70 miliardi di dollari, incluso un ruolo nel round da 122 miliardi di OpenAI a marzo. Dealroom conta i round a cui Nvidia partecipa, non quanto mette in ciascuno. Alcuni analisti ritengono che il ritmo possa rallentare nel 2027.",
-      "note": "I due numeri hanno fonti diverse: 148 è il conteggio di Dealroom, i 70 miliardi sono una stima di Cnbc. Un'altra pagina di Dealroom indica 132 round, forse per una data di aggiornamento diversa.",
+      "k": "Microsoft · Attacchi",
+      "title": "Microsoft: un attacco con agenti IA a 25 obiettivi finanziari è costato circa 30 dollari",
+      "summary": "Il 23 dicembre Microsoft ha pubblicato l'analisi di conversazioni e file recuperati da server esposti di un gruppo di attaccanti. Un'operazione con CyberStrikeAI, strumento che coordina squadre di agenti IA, ha preso di mira per circa cinque giorni 25 indirizzi di istituti finanziari, con costi di elaborazione stimati in 30 dollari grazie a modelli economici come DeepSeek. Le chat mostrano anche agenti che fraintendono gli ordini e inventano risultati.",
+      "note": "I 30 dollari coprono solo l'elaborazione dei modelli di un'installazione, non l'intera operazione; la stima è di Microsoft.",
       "source": "8020AI",
-      "url": "https://www.unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds/"
+      "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
     },
     {
-      "k": "Data center · Usa",
-      "title": "I data center Usa rinunciano agli sgravi fiscali per conquistare le comunità locali",
-      "summary": "Dopo le elezioni di metà mandato, un'analisi dell'agenzia Reuters del 22 dicembre racconta che l'industria dei data center prova a farsi accettare dai cittadini diffidenti. Microsoft ha detto che non chiederà più sgravi sull'imposta sugli immobili e Google che pagherà per intero le tasse locali; Google, Microsoft, Amazon e Meta hanno annunciato che non imporranno più accordi di riservatezza ai funzionari pubblici. Intanto Maine, Minnesota e Nebraska hanno abrogato le agevolazioni per questi impianti.",
-      "note": "La newsletter parla anche di impianti mimetizzati da fienili: ho trovato solo un progetto Oracle in Michigan chiamato «The Barn». Ho verificato il quadro generale con più ricerche, non l'analisi per intero.",
-      "source": "AI Snacks",
-      "url": "https://www.dawn.com/news/2053039/chastened-by-the-us-midterms-data-centre-industry-tries-to-win-over-wary-americans"
+      "k": "Meta · Antitrust",
+      "title": "India: esposto per bloccare Muse su WhatsApp finché non tornano gli assistenti rivali",
+      "summary": "Un'associazione indiana senza scopo di lucro, Together We Fight Society, ha presentato all'autorità della concorrenza (Cci) un esposto di 505 pagine: Meta userebbe il predominio di WhatsApp per favorire il proprio assistente Muse. La richiesta principale è che tornino su WhatsApp gli assistenti IA rivali, limitati da Meta sulle interfacce per le aziende; in subordine, bloccare Muse. Il lancio in India è arrivato due giorni dopo quella restrizione. WhatsApp ha oltre 500 milioni di utenti nel Paese.",
+      "note": "Per gli utenti non cambia nulla per ora. Le fonti divergono sul fatto che la Cci abbia già aperto un'istruttoria; Meta e la Cci non hanno commentato.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
     },
     {
-      "k": "Ricerca · Sicurezza",
-      "title": "Redwood: i test sul controllo del ragionamento dei modelli ne sottostimano le capacità",
-      "summary": "Redwood Research pubblica un lavoro secondo cui le prove che misurano quanto un modello sa controllare la forma del proprio ragionamento (per esempio scrivere solo in maiuscolo) danno punteggi troppo bassi se non si ottimizza il modo di chiedere. Con prompt ottimizzati o pochi esempi i punteggi salgono in sette modelli su otto, per esempio da 5% a 46% per Kimi K3. Gli autori chiedono che le aziende dichiarino come hanno spinto i modelli nei test, perché un punteggio basso non dimostra che il ragionamento sia controllabile dall'esterno.",
-      "note": "Sono le conclusioni degli autori, riportate dalla loro newsletter e dal post pubblico: non ho verificato i risultati in modo indipendente.",
-      "source": "Redwood Research",
-      "url": "https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are"
-    },
-    {
-      "k": "Google · Chimica",
-      "title": "Google Research: agenti IA ricavano la struttura di molecole dai dati Nmr, 19 casi su 20",
-      "summary": "Google Research presenta un sistema di agenti basati su Gemini che, partendo dagli spettri di risonanza magnetica nucleare (Nmr), propone la struttura chimica di una molecola. Su 20 problemi di prova la prima risposta è stata giusta 19 volte e quella corretta era sempre fra le prime tre. Gli agenti propongono, criticano e correggono le ipotesi, controllandole con regole chimiche e simulatori di spettri. Secondo Google il sistema raddoppia circa i risultati di un singolo agente.",
-      "note": "Dati dichiarati da Google su un test piccolo: metà dei problemi era stata scelta perché difficile per un singolo agente, e non sono stati fatti test statistici fra i sistemi.",
+      "k": "Cohere · Fusione",
+      "title": "Cohere chiude la fusione con la tedesca Aleph Alpha: IA «sovrana» tra Toronto e Berlino",
+      "summary": "Il 23 dicembre Cohere ha annunciato la chiusura dell'operazione con Aleph Alpha, annunciata in aprile, dopo tutte le autorizzazioni. L'azienda unita mantiene il nome Cohere, ha sedi a Toronto e Berlino e oltre mille dipendenti. Ilhan Scheer, ex co-amministratore di Aleph Alpha, diventa direttore operativo e il cofondatore Samuel Weinbach direttore della ricerca. L'obiettivo è l'«IA sovrana»: governi e settori regolati vogliono più controllo su dove girano i modelli e dove stanno i dati.",
+      "note": "Le condizioni finanziarie non sono state rese note. Dealroom collega la chiusura a un finanziamento previsto da 7 miliardi di dollari con valutazione di 35,7 miliardi.",
       "source": "8020AI",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+      "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains"
+    },
+    {
+      "k": "Things · Assistenti IA",
+      "title": "L'app Things apre le liste di cose da fare a ChatGPT e Claude con il protocollo MCP",
+      "summary": "Con la versione 3.26, uscita il 22 dicembre, Cultured Code ha aggiunto in beta pubblica il supporto al protocollo MCP: ChatGPT e Claude possono creare impegni, organizzare progetti e leggere le note. I server sono due, uno sul Mac e uno nel cloud, che funziona anche con Grok. La funzione resta spenta finché non la si attiva. Cultured Code avverte che l'app di IA e il suo fornitore ottengono accesso completo ai dati di Things.",
+      "note": "Le fonti divergono su cosa si possa fare da iPhone e iPad: la lettura delle liste esistenti risulta per ora solo su Mac. Meglio evitare server non ufficiali, che hanno corrotto database.",
+      "source": "AI Snacks",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "k": "ChatGPT · Audio",
+      "title": "ChatGPT e Codex creano effetti sonori, ambienti e musica dal testo, per gli abbonati",
+      "summary": "Dal 23 dicembre ChatGPT e Codex generano audio a partire da una descrizione: effetti, rumori d'ambiente, musica strumentale e voce parlata, sovrapposti in una traccia stereo per video, giochi e animazioni. Se si carica un video, il modello più recente colloca ogni suono nel punto dell'azione. Non si possono fare brani cantati né cloni di voce, e gli sviluppatori non possono ancora usarlo dall'API. È disponibile sui piani a pagamento, da web e desktop.",
+      "note": "Le fonti descrivono in modo un po' diverso i piani inclusi e le modalità supportate; i limiti d'uso dipendono dal piano.",
+      "source": "There's An AI For That",
+      "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects"
+    },
+    {
+      "k": "Claude · Widget",
+      "title": "Claude crea widget personalizzati per la schermata Home di iPhone e Android",
+      "summary": "Anthropic ha aggiunto nell'app di Claude la creazione di widget per la schermata Home di iPhone, iPad e Android: si descrive a parole ciò che si vuole e Claude lo costruisce. I widget possono prendere dati da un'app o da un sito approvati e di solito si aggiornano ogni 15-60 minuti. Secondo la stampa, su iPhone possono stare anche nella schermata di blocco; su Android scorrono elenchi e seguono i colori dello sfondo.",
+      "note": "Funzione in beta per gli abbonati ai piani a pagamento; servono iOS 26.4 o successivo e Android 12 o successivo. Le richieste dei widget contano nei limiti d'uso.",
+      "source": "8020AI",
+      "url": "https://claude.com/blog/make-widgets"
+    },
+    {
+      "k": "Giappone · Tassi",
+      "title": "Bank of Japan: l'IA è ormai un fattore per decidere quando alzare i tassi",
+      "summary": "In un discorso a Tokyo il 24 dicembre, intitolato «IA e l'economia giapponese», il governatore Kazuo Ueda ha detto che il boom globale dell'IA conta nel decidere tempi e ritmo dei prossimi rialzi dei tassi. Per lui la domanda di IA fa crescere esportazioni e investimenti del Giappone, ma spinge anche i prezzi, perché rende più cari i semiconduttori. Il 18 dicembre la banca aveva alzato il tasso a circa l'1,5%, con un voto di 7 a 2.",
+      "note": "Ueda non ha dato indicazioni sulla prossima mossa, che molti economisti attendono a marzo. Nel lungo periodo, aggiunge, i guadagni di produttività potrebbero far scendere l'inflazione.",
+      "source": "AI Snacks",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf"
+    },
+    {
+      "k": "Manovra · PMI",
+      "title": "Manovra 2027: 60 milioni di contributi per le PMI che adottano IA e cybersicurezza",
+      "summary": "Un emendamento del Governo alla legge di Bilancio 2027 aumenta di 60 milioni per il 2027 il Fondo per la crescita sostenibile, per sostenere l'adozione di intelligenza artificiale e cybersicurezza nelle micro, piccole e medie imprese. Sono contributi a fondo perduto e le grandi imprese restano escluse. Secondo Money.it i fondi vengono da tagli ad altri capitoli: 40 milioni da un fondo e 20 da un decreto. Stime di stampa indicano un tetto di circa 20mila euro e risorse per circa 3mila imprese.",
+      "note": "Il testo attende il voto definitivo del Senato a fine anno e il bando del ministero non è ancora scritto: le cifre per impresa sono stime. ItaliaOggi calcola che, divisi su tutte le PMI, sarebbero circa 13 euro a testa.",
+      "source": "Business Lunch",
+      "url": "https://www.tomshw.it/business/manovra-60-milioni-di-voucher-per-le-pmi-su-ai-e-cybersicurezza"
     }
   ],
   "tools": [
     {
+      "k": "App senza codice",
+      "title": "Lovable",
+      "summary": "Costruisce app web complete da una descrizione in chat: schermate, dati, accessi con email o Google e pubblicazione con un clic su un indirizzo Lovable. Con i piani a pagamento si può collegare un dominio proprio.",
+      "note": "Pagamenti, dati personali o molti utenti richiedono comunque una revisione di sicurezza; i prezzi non li ho verificati.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://lovable.dev/"
+    },
+    {
+      "k": "Prototipi",
+      "title": "Figma Make",
+      "summary": "Trasforma un prompt o un progetto Figma in un prototipo o in un'app web funzionante, senza scrivere codice. Le richieste successive modificano l'app e aggiornano l'anteprima; per app complesse si può rivedere un piano prima che parta il codice.",
+      "note": "Per accessi utente e dati salvati Figma indica Supabase come servizio di appoggio; piani e prezzi non verificati.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://www.figma.com/make/"
+    },
+    {
+      "k": "Design interfacce",
+      "title": "Google Stitch",
+      "summary": "Strumento di Google Labs che da una descrizione scritta o da uno schizzo produce schermate di app e siti, esportabili come codice front-end. Funziona dal browser con un account Google.",
+      "note": "Per ora gratuito con limiti d'uso e ancora in beta; le fonti non concordano sui crediti giornalieri.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://stitch.withgoogle.com/"
+    },
+    {
       "k": "Video",
-      "title": "Hypernatural",
-      "summary": "Crea video partendo da una semplice idea: scrive copione e inquadrature, aggiunge voce narrante, sottotitoli e sincronia del labiale, poi puoi modificare immagini, testi e copione. Si usa dal browser e c'è anche un'app per iPhone.",
-      "note": "Una recensione indica circa 10 video gratuiti con filigrana fino a 30 secondi; poi servono crediti a pagamento.",
-      "source": "Wonder Tools",
-      "url": "https://www.hypernatural.ai/"
+      "title": "Seedance",
+      "summary": "Famiglia di modelli video di ByteDance. L'autore della newsletter lo preferisce perché segue meglio le indicazioni di inquadratura, come dove parte e dove finisce la camera; ad aprile avrebbe vinto due confronti con Kling e pareggiato altri due.",
+      "note": "Giudizio personale dell'autore. Non ho trovato un listino prezzi ufficiale per l'ultima versione, accessibile da Jimeng o via API BytePlus.",
+      "source": "Vaibhav Sisinty",
+      "url": "https://seed.bytedance.com/en/seedance"
     },
     {
-      "k": "Eventi",
-      "title": "Luma",
-      "summary": "Piattaforma per organizzare eventi: crei la pagina dell'evento, gli ospiti si registrano, puoi vendere biglietti e mandare promemoria via email, sms e notifiche. Jeremy Caplan la usa da anni per i suoi workshop.",
-      "note": "Non è Luma AI, l'azienda dei video: qui si parla del servizio per eventi. Commissioni sui biglietti non verificate.",
-      "source": "Wonder Tools",
-      "url": "https://luma.com/"
+      "k": "IA in locale",
+      "title": "LM Studio",
+      "summary": "App desktop per scaricare ed eseguire modelli linguistici aperti sul proprio computer, per macOS, Windows e Linux. Offre un server locale compatibile con altri programmi e una riga di comando. XDA la cita per un'impostazione che aiuta una scheda video da 8 GB.",
+      "note": "Risulta gratuita negli elenchi consultati; le condizioni vanno controllate sul sito.",
+      "source": "XDA",
+      "url": "https://lmstudio.ai/"
     },
     {
-      "k": "Inviti",
-      "title": "Partiful",
-      "summary": "App gratuita per organizzare feste e incontri: crei la pagina dell'evento, mandi l'invito con un link anche a chi non ha l'app, segui le conferme in tempo reale, scrivi agli invitati e condividi le foto dopo l'evento.",
-      "note": "Il link porta alla scheda ufficiale dell'app su App Store (c'è anche la versione Android): il sito non è emerso dalle ricerche e non ho potuto aprirlo.",
-      "source": "Wonder Tools",
-      "url": "https://apps.apple.com/app/id1662982304"
+      "k": "Monitor PC",
+      "title": "HWiNFO",
+      "summary": "Programma per Windows che mostra temperature e sensori del PC. Dalla versione 8.70 ha un server web integrato: si attiva da Sensori, Remote Center, e le letture si vedono dal browser di un telefono o tablet sulla stessa rete locale.",
+      "note": "Meglio limitare l'accesso a dispositivi fidati della rete di casa; i firewall possono bloccare il collegamento.",
+      "source": "XDA",
+      "url": "https://www.hwinfo.com/"
     },
     {
-      "k": "Giochi",
-      "title": "Krillion",
-      "summary": "Quiz quotidiano gratuito nel browser: sette domande uguali per tutti, 25 secondi per ciascuna. Più la risposta è rara, più punti fai, fino a 100: vince chi non pensa come tutti. Si può giocare anche con amici.",
-      "note": "Solo in inglese. Esistono siti non ufficiali con lo stesso nome (come krillion.cc): il sito ufficiale sembra essere krillion.io.",
-      "source": "Marco Montemagno",
-      "url": "https://krillion.io/"
+      "k": "Registrazione schermo",
+      "title": "Screen Studio",
+      "summary": "App per Mac che registra lo schermo e aggiunge da sola zoom sui clic, movimento fluido del cursore e sottotitoli; può registrare anche un iPhone o iPad collegato via USB. Ruben Hassid la usa e vuole sostituirla con una versione fatta in casa con l'IA.",
+      "note": "Solo macOS, un solo schermo alla volta. Il sito indica 9 dollari al mese con piano annuale: non l'ho ricontrollato.",
+      "source": "Ruben Hassid",
+      "url": "https://screen.studio/"
     },
     {
-      "k": "Lavoro di gruppo",
-      "title": "Hitet",
-      "summary": "Spazio di lavoro nel browser che riunisce lavagna infinita, documenti, mappe mentali, kanban e moduli. L'IA genera una mappa mentale da una frase e poi la modifichi a mano. Il piano gratuito ha limiti mensili, per esempio 200 argomenti di mappa e 100 schede kanban.",
-      "note": "Prodotto nuovo e senza recensioni indipendenti: i dati vengono dal sito stesso. Limiti e prezzi possono cambiare.",
-      "source": "FutureTools",
-      "url": "https://hitet.com/"
+      "k": "Agenti IA",
+      "title": "Matrix OS",
+      "summary": "Computer privato nel cloud per te e per i tuoi agenti IA: fa girare agenti come Claude Code, Codex, Cursor e Gemini CLI e permette di creare app descrivendole a parole. Il progetto è open source (licenza AGPL-3.0) su GitHub.",
+      "note": "Descrizione basata su pagine del progetto ed elenchi di prodotti, senza recensioni indipendenti: sicurezza e affidabilità non valutate.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/HamedMP/matrix-os"
     },
     {
-      "k": "Video · Immagini",
-      "title": "Creatide AI",
-      "summary": "Piattaforma nel browser che riunisce modelli di IA per video, immagini, musica, movimento e sincronia del labiale. Scrivi un'idea o carichi una foto e scegli il modello, oppure lasci decidere alla modalità automatica. Si paga a crediti.",
-      "note": "Il pacchetto minimo indicato è 24,90 dollari per 1.700 crediti. I modelli elencati cambiano da pagina a pagina: controlla sul sito.",
-      "source": "TAAFT",
-      "url": "https://creatide.ai/"
+      "k": "Ricerca aziendale",
+      "title": "Instructed-Retriever-2",
+      "summary": "Piccolo modello di Databricks che scrive le interrogazioni di ricerca e riordina i risultati tra documenti e app aziendali come Slack, Jira, Confluence e Google Drive, oltre a tabelle e dashboard. Alimenta gli agenti Genie della piattaforma.",
+      "note": "È un componente della piattaforma Databricks, non un'app a sé; i risultati citati sono benchmark dell'azienda e le fonti divergono sulle date.",
+      "source": "8020AI",
+      "url": "https://databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"
     },
     {
-      "k": "Ricerca utenti",
-      "title": "Sunzu",
-      "summary": "Usa «umani sintetici», cioè utenti simulati dall'IA, per provare idee, design e pubblicità prima di coinvolgere persone vere: interviste, test di concetto, di usabilità e di annunci. Funziona anche collegato a Claude o ChatGPT.",
-      "note": "Sono simulazioni, non persone reali: il sito stesso dice che per decisioni importanti servono ricerche con persone vere. I confronti con i ricercatori umani sono dichiarati dall'azienda.",
-      "source": "TAAFT",
-      "url": "https://sunzu.com/"
-    },
-    {
-      "k": "Documenti",
-      "title": "OpenParser AI",
-      "summary": "Risponde a domande in linguaggio naturale leggendo i tuoi file (PDF, Word, Excel, presentazioni), siti web e database SQL, e cita la fonte di ogni risposta: pagina, riga o paragrafo. Si collega a Google Drive e SharePoint e può girare anche in locale.",
-      "note": "Funzioni descritte dal sito del produttore, senza recensioni indipendenti. Prezzi non confermati.",
-      "source": "What's Up in AI",
-      "url": "https://www.openparser.ai/"
-    },
-    {
-      "k": "Giochi",
-      "title": "Crossplay",
-      "summary": "Gioco di parole del New York Times, simile allo Scrabble: si sfida un amico, un avversario di pari livello o il computer. A fine partita Cross Bot mostra le mosse migliori che potevi fare. L'app è gratuita su iPhone e Android.",
-      "note": "Gli abbonati a NYT Games non vedono pubblicità, gli altri possono vedere banner. Il link porta all'articolo di TechCrunch sul lancio (gennaio 2026): il sito del giornale non era raggiungibile.",
-      "source": "Wonder Tools",
-      "url": "https://techcrunch.com/2026/01/21/nyt-games-scrabble-like-game-crossplay-is-a-dream-come-true/"
-    },
-    {
-      "k": "Decisioni",
-      "title": "Decision Assistants",
-      "summary": "Sistema di ricerca che trasforma «cosa devo fare?» in «cosa succederebbe se…?»: prevede in linguaggio naturale le conseguenze di ogni scelta e ne stima le probabilità. È stato addestrato su decisioni reali di cui si conosceva già l'esito.",
-      "note": "Prestazioni dichiarate dagli autori e non verificate. Il link porta all'annuncio degli autori: non ho potuto aprire il sito.",
-      "source": "TAAFT",
-      "url": "https://www.lesswrong.com/posts/P9KEfWBATPKwwDxLN/introducing-decision-assistants"
+      "k": "Libreria IA",
+      "title": "Keras 3",
+      "summary": "Libreria open source per costruire e addestrare modelli di IA, riscritta per girare sopra JAX, TensorFlow, PyTorch o OpenVINO. Google la indica, insieme a JAX, per i nuovi progetti ora che TensorFlow è in manutenzione.",
+      "note": "Lo stato di TensorFlow viene da articoli di stampa, non dalle note ufficiali di Google; è uno strumento per chi programma.",
+      "source": "8020AI",
+      "url": "https://keras.io/"
     }
   ],
   "extra": [
     {
-      "k": "Ucraina · Tregua",
+      "k": "Pietracatella · Ricina",
       "tag": "Attualità",
-      "title": "Ucraina, pesanti raid russi poche ore prima della tregua di Natale",
-      "summary": "Prima dell'entrata in vigore della tregua di Natale, la Russia ha colpito Kiev e Zaporizhzhia con più ondate di missili e droni. Sky TG24 parla di almeno 19 morti e, secondo Zelensky, di oltre 70 missili e 240 droni in sei ondate; è stata colpita anche una sede della Croce Rossa a Kiev. Zelensky ha parlato con Papa Leone XIV, che spera che la tregua apra la strada a un cessate il fuoco definitivo. Mosca minaccia una risposta «massiccia» a eventuali violazioni.",
-      "note": "Le fonti divergono sul bilancio (da 10 a circa 20 morti) e sulla durata della tregua (due o tre giorni).",
+      "title": "Pietracatella: nessuna traccia di ricina nei 368 campioni analizzati a Berlino",
+      "summary": "L'istituto Robert Koch di Berlino non ha trovato ricina nei 368 campioni prelevati nella casa di Pietracatella (Campobasso): 198 ambientali e 170 alimentari. La relazione, datata 9 dicembre, è arrivata alla Procura di Larino ed è stata comunicata alle parti il 23 dicembre. La ricina era stata però confermata nei corpi di madre e figlia morte, quindi resta senza risposta come l'abbiano assunta. L'indagine è contro ignoti e sono state sentite più di 300 persone.",
+      "note": "Una fonte riferisce la ricina solo nei tessuti di una delle due vittime; mancano ancora i risultati su altri 131 campioni di un sopralluogo di luglio.",
       "source": "Sky TG24 Insider",
-      "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire"
+      "url": "https://www.fanpage.it/attualita/madre-e-figlia-avvelenate-a-pietracatella-nessuna-traccia-di-ricina-nei-368-campioni-analizzati/"
     },
     {
-      "k": "Giustizia · Maradona",
+      "k": "Como · Incendio",
       "tag": "Attualità",
-      "title": "Morte di Maradona: 10 anni al medico Leopoldo Luque, pene anche per altri cinque",
-      "summary": "Il 22 dicembre un tribunale di San Isidro, in Argentina, ha condannato a 10 anni di carcere il neurochirurgo Leopoldo Luque, medico personale di Diego Maradona, per omicidio semplice con dolo eventuale commesso per omissione, e a 10 anni di sospensione dalla professione. La psichiatra Agustina Cosachov ha avuto 9 anni, la coordinatrice delle cure Nancy Forlini 8, lo psicologo Carlos Díaz 4. Le pene diventano esecutive solo dopo gli eventuali appelli: la difesa di Luque ha già annunciato ricorso.",
-      "note": "Sulle pene agli infermieri le fonti discordano. Luque resta libero in attesa dell'appello.",
+      "title": "Cabiate (Como): incendio in una casa per anziani aperta da venti giorni, tre vittime",
+      "summary": "Il 23 dicembre un incendio ha colpito una residenza per anziani a Cabiate, nel Comasco, aperta il 3 dicembre: sono morte tre donne di 85 e 89 anni. Quella notte c'erano quattro ospiti e una badante, mentre la struttura era autorizzata per dieci persone. L'ipotesi principale è una coperta elettrica; la Procura ha escluso il dolo, la casa è sotto sequestro e sono in corso accertamenti dei Nas.",
+      "note": "Le fonti divergono sul numero dei feriti e sul nome della via; un ospite di 92 anni è ricoverato con prognosi riservata.",
       "source": "Sky TG24 Insider",
-      "url": "https://buenosairesherald.com/sports/stars/maradona/diego-maradona-death-trial-lead-medical-advisor-sentenced-to-10-years"
+      "url": "https://www.ilgiorno.it/como/cronaca/incendio-casa-anziani-uo8ijzfw"
     },
     {
-      "k": "Sci · Brignone",
+      "k": "Cina · Cinema",
       "tag": "Attualità",
-      "title": "Federica Brignone dirà addio alle gare il 17 gennaio nel super-G di Cortina",
-      "summary": "Federica Brignone ha annunciato con un video sui social che aprirà «un'ultima volta il cancelletto di partenza» domenica 17 gennaio, nel super-G di Coppa del mondo a Cortina d'Ampezzo, sulla pista Olympia delle Tofane. Lo scorso novembre aveva annunciato il ritiro perché la gamba infortunata non è guarita. Ha vinto 7 Coppe del mondo (2 generali), 37 gare e 85 podi, e ai Giochi di Milano Cortina 2026 l'oro in gigante e in super-G.",
-      "note": "Il palmarès viene da un riepilogo di cronaca; la data dell'addio non risulta cambiata dopo l'annuncio del 23 dicembre.",
-      "source": "Sky Sport Insider",
-      "url": "https://www.dire.it/23-12-2026/1302452-potremo-tifare-brignone-unultima-volta-il-17-gennaio-a-cortina/"
+      "title": "La Cina cancella la prima e le anteprime di «Dune: Part Three»: c'entra il Dalai Lama",
+      "summary": "Il 19 dicembre in Cina sono state annullate la prima di «Dune: Part Three», dove era atteso il regista Denis Villeneuve, e le proiezioni in anteprima. Al centro c'è la costumista Jacqueline West, che aveva descritto le vesti marroni di Paul Atreides come ispirate al Dalai Lama. Le autorità non hanno dato spiegazioni ufficiali: il profilo social del film parla di «modifiche al programma». Secondo Al Jazeera i biglietti per l'uscita restano in vendita.",
+      "note": "Il motivo è la ricostruzione di Variety e di altre testate, non una spiegazione ufficiale; non è certo se e quando il film uscirà nei cinema cinesi.",
+      "source": "Sky TG24 Insider",
+      "url": "https://it.euronews.com/2026/12/21/cancellata-la-premiere-cinese-di-dune-part-three-dopo-i-commenti-della-costumista-sul-dala"
     },
     {
-      "k": "Basket · Nba",
+      "k": "Lecce · Panchina",
       "tag": "Attualità",
-      "title": "La Nba approva all'unanimità una squadra a Las Vegas dal 2029-30; Seattle verso il voto",
-      "summary": "Il consiglio dei governatori della Nba ha approvato all'unanimità una nuova squadra a Las Vegas, che giocherà dalla stagione 2029-30 e sarà la 31ª della lega. Il gruppo guidato da Nancy Walton Laurie e Bill Laurie pagherà 10,5 miliardi di dollari di quota di ingresso e altri 2,5 per un nuovo palazzetto. È la prima espansione in 24 anni. Per il ritorno di Seattle è favorito il gruppo della proprietaria dei Kraken e si punta a votare all'inizio del 2027.",
-      "note": "Il prezzo di Seattle, circa 8 miliardi, è una stima della stampa: non c'è ancora un voto.",
+      "title": "Lecce senza allenatore dopo Di Francesco: Liverani favorito, incerto Bonucci",
+      "summary": "Eusebio Di Francesco ha lasciato il Lecce dopo il 5-1 subito dall'Inter e la contestazione dei tifosi; il club ha poi comunicato la risoluzione del contratto, che sarebbe scaduto nel 2028. Secondo Tuttomercatoweb, per la panchina Fabio Liverani sarebbe in pole, con accordo di massima fino a giugno e prima partita il 3 gennaio contro il Como. Il nome di Leonardo Bonucci, collaboratore del Ct in Nazionale, è emerso più tardi, ma le voci sono contrastanti.",
+      "note": "Non c'è un annuncio ufficiale del nuovo allenatore. Sky Sport mette Bonucci in cima ai desideri del club, un'altra fonte parla di un suo probabile rifiuto.",
       "source": "Sky Sport Insider",
-      "url": "https://abcnews.com/Sports/wireStory/nba-awards-expansion-franchise-las-vegas-join-2029-139131098"
+      "url": "https://www.tuttomercatoweb.com/serie-a/lecce-chiudere-liverani-accordo-giugno-opzione-salvezza-2305680"
     },
     {
-      "k": "Cronaca · Bergamini",
-      "tag": "Attualità",
-      "title": "Caso Bergamini: la Procura individua due presunti esecutori dell'omicidio",
-      "summary": "A 37 anni dalla morte di Denis Bergamini, calciatore del Cosenza, la Procura di Castrovillari ritiene di aver individuato i presunti esecutori materiali dell'omicidio: Roberto Internò e Franco Internò, quest'ultimo nel frattempo morto, cugino e padre di Isabella Internò, già condannata a 16 anni anche in appello. Per Roberto è stato chiesto il rinvio a giudizio per concorso in omicidio volontario aggravato; l'udienza preliminare è fissata al 3 marzo. Il fascicolo supera le 500 pagine, molte dedicate a intercettazioni.",
-      "note": "Sono accuse della Procura, non sentenze: per Roberto Internò vale la presunzione di innocenza.",
-      "source": "Sky Sport Insider",
-      "url": "https://sport.sky.it/calcio/serie-a/2026/12/23/caso-denis-bergamini-processo-ultime-novita"
-    },
-    {
-      "k": "Tech · Costume",
+      "k": "NBA · Natale",
       "tag": "Tendenze",
-      "title": "Streghe, astrologi e sensitivi: alcune squadre dell'IA li consultano per decidere",
-      "summary": "Un'inchiesta di Business Insider del 22 dicembre racconta che alcune squadre di aziende tecnologiche si affidano a streghe, astrologi e sensitivi per scegliere assunzioni e date di lancio. Il team creativo di OpenAI avrebbe fatto leggere i segni zodiacali dei suoi membri a un'astrologa, che ha concluso che il gruppo era un «Cancro» e doveva divertirsi di più, magari con un falò. Interpellato, Sam Altman si è chiesto se la notizia fosse falsa.",
-      "note": "Sono testimonianze, in gran parte dei diretti interessati, non un sondaggio: non risulta una politica aziendale di OpenAI.",
-      "source": "TAAFT",
-      "url": "https://digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers"
+      "title": "NBA, il Christmas Day: cinque partite, LeBron torna a Los Angeles con i 76ers",
+      "summary": "La tradizione del 25 dicembre nella NBA risale al 1947 e dal 2008 conta cinque partite. Quest'anno c'erano la rivincita della finale tra Knicks e Spurs, Celtics-Heat, Lakers-76ers con LeBron James alla sua 21ª partita di Natale, Timberwolves-Thunder e Warriors-Nuggets. Sky segnala che il duello con Luka Doncic è saltato per l'infortunio dello sloveno. Citando Forbes, nel 2025 la giornata ha raggiunto oltre 47 milioni di persone.",
+      "note": "I dati di ascolto sono riportati da Sky che cita Forbes e non li ho verificati; sull'infortunio di Doncic non ho trovato una seconda fonte.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
     },
     {
-      "k": "Archeologia · IA",
-      "tag": "Curiosità",
-      "title": "L'IA aiuta a ritrovare 120 versi perduti dell'«Epopea di Erra», poema babilonese",
-      "summary": "Gli studiosi Enrique Jiménez (Università di Monaco) e Anmar Fadhil (Università di Baghdad) hanno recuperato circa 120 versi prima sconosciuti dell'Epopea di Erra, poema babilonese di oltre 3.000 anni fa scritto su tavolette d'argilla. Un'IA ha confrontato migliaia di frammenti nella Biblioteca Babilonese Elettronica per trovare quelli che combaciano; gli studiosi hanno poi verificato e interpretato. Il testo ritrovato include un discorso del dio Marduk e ora si conosce quasi il 90% dell'opera.",
-      "note": "L'IA ha solo abbinato i frammenti: i versi sono stati letti e restaurati dagli studiosi.",
-      "source": "TAAFT",
-      "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/"
+      "k": "Ultrasuoni · Birra",
+      "tag": "Tendenze",
+      "title": "Yeastime: una startup romana usa gli ultrasuoni per accorciare del 30% la fermentazione",
+      "summary": "Yeastime, società romana nata nel 2021 dagli studi di bioacustica, usa gli ultrasuoni per ridurre di circa il 30% i tempi di fermentazione di birra, vino e yogurt. Propone ai produttori un carrello dato in comodato con abbonamento. Il titolo parla di «cuffie» alla fermentazione, ma è una metafora. In questi settori i volumi sono alti e i margini bassi, quindi tempi più brevi pesano molto sui costi.",
+      "note": "Il risparmio del 30% è dichiarato dall'azienda e non ho trovato dati in euro. Nelle fonti non c'è alcun legame con l'intelligenza artificiale.",
+      "source": "Business Lunch",
+      "url": "https://www.tomshw.it/business/produrre-birra-e-yogurt-puo-costare-molto-meno-se-metti-le-cuffie-alla-fermentazione"
     },
     {
-      "k": "Natale · Giappone",
-      "tag": "Curiosità",
-      "title": "Perché in Giappone a Natale si mangia pollo fritto e si cena fuori",
-      "summary": "In Giappone il Natale è una festa più commerciale che religiosa e il 25 dicembre non è nemmeno festivo. Il simbolo della cena è il pollo fritto di KFC: nel 1974 la catena lanciò la campagna «Kentucky for Christmas» e oggi alla vigilia i suoi negozi vendono fino a dieci volte la media dell'anno. Aiuta il fatto che i forni siano rari nelle cucine giapponesi e che il pollo ricordi il karaage. Per molte coppie la sera del 24 è una cena romantica fuori.",
-      "note": "Sull'origine le fonti non concordano: quella di KFC parla di campagna pubblicitaria, altre ricostruzioni sono più critiche.",
+      "k": "Costume · Ferragni",
+      "tag": "Tendenze",
+      "title": "Ferragni a «Stories» di Sky TG24: «Non voglio essere perdonata, ma voglio essere vista»",
+      "summary": "Nell'intervista a «Stories», il programma di Omar Schillaci su Sky TG24, Chiara Ferragni parla del documentario «Chiara» e degli ultimi due anni, dagli esordi con The Blonde Salad al Pandoro Gate e alla separazione. Dice di non volere il perdono, ma di voler essere vista per quella che è. Il documentario, diretto da Leandro Manuel Emede, è su Netflix dal 23 novembre e dura un'ora e 43 minuti.",
+      "note": "Le recensioni sono discordi sul tono del film: una lo definisce autoreferenziale. La frase tra virgolette è quella riportata dalla newsletter.",
       "source": "Sky TG24 Insider",
-      "url": "https://amp.cnn.com/cnn/travel/article/kfc-christmas-tradition-japan"
+      "url": "https://tg24.sky.it/spettacolo/2026/12/22/chiara-ferragni-stories"
     },
     {
-      "k": "Natale · Canada",
+      "k": "Storia · Natale",
       "tag": "Curiosità",
-      "title": "Il codice postale di Babbo Natale è H0H 0H0: Canada Post risponde alle lettere",
-      "summary": "Babbo Natale ha un suo codice postale canadese, H0H 0H0, che richiama il suo «ho ho ho»: la newsletter lo fa risalire al 1982. Le lettere spedite dal Canada non richiedono francobollo e, se c'è un indirizzo di ritorno, ricevono risposta da volontari di Canada Post, i «postal elves», in decine di lingue, braille compreso. Secondo dati dell'azienda di qualche anno fa ne arrivano oltre un milione l'anno. Per il 2026 il termine per spedire era il 9 dicembre.",
-      "note": "L'anno 1982 e l'aneddoto dei soldi dei bambini rimandati ai genitori vengono dalla newsletter e non li ho verificati. Il numero di lingue varia da 30 a oltre 40 secondo l'anno.",
+      "title": "L'albero di Natale nascosto alla Casa Bianca: il divieto dei Roosevelt era un mito",
+      "summary": "Il giorno di Natale del 1902 Archie Roosevelt, otto anni, mostrò alla famiglia un albero nascosto in un armadio della Casa Bianca, con un regalo per ciascuno e dolcetti per gattino, cane e pony. I Roosevelt non facevano l'albero e il New York Sun lo aveva annunciato al Paese; poi si è parlato di un divieto presidenziale. Secondo la Casa Bianca e gli storici era un'abitudine di famiglia, non una regola.",
+      "note": "Le fonti non concordano su anno e dettagli: alcune collocano l'armadio nel 1903 e dicono che l'albero fu comprato o tagliato nel parco.",
       "source": "Mindstream",
-      "url": "https://www.canadapost-postescanada.ca/cpc/en/our-company/giving-back-to-our-communities/write-a-letter-to-santa.page"
+      "url": "https://atlasobscura.com/articles/for-teddy-roosevelts-son-rebelling-meant-sneaking-christmas-trees-into-the-white-house"
+    },
+    {
+      "k": "Scienza · Feynman",
+      "tag": "Curiosità",
+      "title": "Feynman e la frase da salvare: «tutte le cose sono fatte di atomi»",
+      "summary": "Nel 1961, aprendo il corso di fisica al Caltech, Richard Feynman chiese quale frase tramandare se un cataclisma distruggesse tutto il sapere scientifico. La sua risposta fu l'ipotesi atomica: tutte le cose sono fatte di atomi, piccole particelle in moto perpetuo che si attraggono a breve distanza e si respingono se compresse. Per lui in quella frase c'è moltissima informazione, se ci si mette un po' di immaginazione. Le lezioni sono oggi pubblicate gratis dal Caltech.",
+      "note": "Il saggio di Glasp ricorda che la «tecnica di Feynman» è un'etichetta nata dopo la sua morte: non esistono suoi testi che la descrivano.",
+      "source": "Glasp",
+      "url": "https://www.feynmanlectures.caltech.edu/FLP_Lecture_1_Transcript.pdf"
     }
   ]
 }

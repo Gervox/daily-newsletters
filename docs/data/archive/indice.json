@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "edition": "mattina",
+      "titles": [
+        "Altman chiede agli Usa una nuova agenzia federale per le IA più potenti",
+        "Trump dice che firmerà la legge sui chip IA per la Cina; Pechino promette contromisure",
+        "Microsoft: un attacco con agenti IA a 25 obiettivi finanziari è costato circa 30 dollari"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "edition": "mattina",
       "titles": [
