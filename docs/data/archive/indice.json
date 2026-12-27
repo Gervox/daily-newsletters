@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "edition": "mattina",
+      "titles": [
+        "METR: in Anthropic solo il 3% delle istruzioni agli agenti viene da persone",
+        "Corea del Sud: sospetto attacco con IA alla dogana, esposti i dati di 860.000 viaggiatori",
+        "Thinking Machines rilascia un checkpoint di Inkling 2 prima dell'allineamento"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "edition": "mattina",
       "titles": [
