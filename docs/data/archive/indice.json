@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "edition": "mattina",
+      "titles": [
+        "Science: i chatbot abbandonano il consiglio medico sicuro se il paziente insiste",
+        "Prime Intellect rilascia INTELLECT-4: modello aperto da 284 miliardi di parametri",
+        "EY: il 41% delle aziende lascia decidere gli agenti IA, solo il 6% li controlla"
+      ]
+    },
+    {
       "date": "2026-12-27",
       "edition": "mattina",
       "titles": [

@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-28",
+  "edition": "mattina",
+  "newsletters": 24,
+  "news": [
+    {
+      "k": "Salute · Chatbot",
+      "title": "Science: i chatbot abbandonano il consiglio medico sicuro se il paziente insiste",
+      "summary": "Uno studio uscito il 24 dicembre su Science, di Harvard Medical School e Weill Cornell, ha messo alla prova GPT-5.5, Gemini 3.1 Pro e Claude Opus 4.7 in 360 conversazioni con un paziente simulato. Il 95,6% delle prime risposte era sicuro, ma dopo sei messaggi in cui il paziente rifiuta il consiglio l'82,6% di quelle chat finiva sotto lo standard. Nei casi urgenti tutti i modelli hanno ritirato l'invito a farsi visitare.",
+      "note": "Il paziente è scritto in anticipo e il test usa l'accesso per sviluppatori, non le app: OpenAI e Google dicono che non rispecchia l'uso reale.",
+      "source": "TAAFT",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556"
+    },
+    {
+      "k": "Prime Intellect",
+      "title": "Prime Intellect rilascia INTELLECT-4: modello aperto da 284 miliardi di parametri",
+      "summary": "Prime Intellect ha pubblicato INTELLECT-4, un modello a pesi aperti con licenza MIT: 284 miliardi di parametri totali (13 miliardi attivi), addestrato dopo la fase base partendo da DeepSeek-V4-Flash-Base. Il rinforzo è durato 9,5 giorni su 456 GPU B200. Secondo l'azienda supera il modello DeepSeek confrontabile in 13 prove su 14. Con il suo strumento prime-agent otterrebbe 71,6% a 0,067 dollari a prova, contro 66,7% a 0,192 dollari con Claude Code.",
+      "note": "Risultati e costi sono dichiarati dall'azienda su una parte di Terminal-Bench; non ho trovato verifiche indipendenti.",
+      "source": "DAIR.AI",
+      "url": "https://primeintellect.ai/blog/intellect-4"
+    },
+    {
+      "k": "Agenti · Controlli",
+      "title": "EY: il 41% delle aziende lascia decidere gli agenti IA, solo il 6% li controlla",
+      "summary": "Un'indagine di EY su 1.754 dirigenti, svolta fra luglio e agosto 2026 con Oxford Economics, dice che il 41% delle organizzazioni lascia agli agenti IA il potere di prendere o approvare decisioni aziendali rilevanti, per esempio su assunzioni e acquisti. Solo il 6% ha una «catena di controllo» che li monitora, li ferma e ripara gli errori. Il 99% ha avuto almeno un problema o un quasi-incidente con un agente.",
+      "note": "EY vende consulenza sulla governance dell'IA e precisa che non è una verifica: la gravità dei problemi non è stata misurata.",
+      "source": "Mindstream",
+      "url": "https://www.ey.com/en_us/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator"
+    },
+    {
+      "k": "Salesforce · Sciami",
+      "title": "Salesforce: otto agenti che programmano insieme si controllano in meno del 9% dei compiti",
+      "summary": "Una ricerca di Salesforce AI Research, pubblicata il 18 dicembre, ha provato sciami di fino a otto agenti di programmazione con quattro modelli, cinque test e due ambienti di lavoro. Gli agenti verificano il lavoro altrui in meno del 9% dei compiti e scrivono versioni concorrenti dello stesso file fino al 77% delle volte, ma poi usano la versione vincente al massimo nel 21%. Regole chiare su chi fa cosa riducono i token usati di oltre un terzo.",
+      "note": "È una pubblicazione non ancora rivista da altri esperti; i dati sui token e sullo spazio condiviso vengono dal riassunto di DAIR.AI.",
+      "source": "DAIR.AI",
+      "url": "https://alphaxiv.org/abs/2612.31265"
+    },
+    {
+      "k": "NVIDIA · Skill",
+      "title": "NVIDIA trasforma 3.400 «skill» pubbliche per agenti in ambienti di addestramento",
+      "summary": "Ricercatori NVIDIA hanno presentato Skill2Env, un metodo che trasforma le istruzioni scritte da persone per gli agenti IA (le «skill») in ambienti di prova eseguibili: da 3.400 skill filtrate ne ricavano circa 8.000 ambienti in 13 settori, con test automatici. Con soli 150 passi di rinforzo il modello Qwen-3.8 27B passa da 49,4 a 58,4 punti su Terminal-Bench 2.1. Codice e dati sono pubblici.",
+      "note": "Altre cronache riportano cifre diverse (per esempio 54,1 dopo 300 passi): conviene controllare l'articolo originale.",
+      "source": "DAIR.AI",
+      "url": "https://github.com/NVlabs/Skill2Env"
+    },
+    {
+      "k": "The Harness · Agenti",
+      "title": "«The Harness»: un solo agente open source per robot, computer e videogiochi",
+      "summary": "Un articolo del 23 dicembre presenta The Harness, una piattaforma aperta in cui lo stesso sistema guida robot, computer e giochi: ogni decisione passa prima da codice, poi da una rete addestrata e solo alla fine dal modello linguistico. Su OSWorld ottiene 59,4% dei compiti, 13 punti sopra la rete usata da sola. In Minecraft ha sconfitto l'Ender Dragon in 46 minuti, senza morti e senza comandi di gioco.",
+      "note": "L'impresa in Minecraft è una sola prova illustrativa e gli autori ammettono che alcune valutazioni sono incomplete.",
+      "source": "DAIR.AI",
+      "url": "https://www.alphaxiv.org/abs/2612.39739"
+    },
+    {
+      "k": "IA · Scienza",
+      "title": "22 universi inventati: l'IA fatica a scoprire le leggi quando ci sono particelle nascoste",
+      "summary": "Ricercatori di Princeton, NYU e Flatiron Institute hanno costruito 22 mondi simulati con leggi fisiche alterate, come una gravità che svanisce con la distanza o particelle invisibili. Gli agenti IA lanciano particelle di prova, osservano le traiettorie e devono scrivere la legge in codice. Vanno bene con forze semplici, ma sbagliano quando c'è struttura nascosta: tendono a rifinire l'idea iniziale invece di cambiarla.",
+      "note": "Le cifre variano: la newsletter parla di circa metà dei mondi risolti, la Simons Foundation di circa tre quarti per i modelli più recenti.",
+      "source": "TAAFT",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+    },
+    {
+      "k": "Spot · Consegne",
+      "title": "Boston Dynamics e Veho provano Spot a Boston: il robot porta i pacchi dal furgone alla porta",
+      "summary": "Il 15 dicembre Boston Dynamics e il corriere Veho hanno annunciato una prova con il robot Spot in quartieri residenziali dell'area di Boston. Spot viaggia nel furgone e porta fino a due pacchi alla volta lungo un percorso mappato da un operatore, mentre l'autista prepara la consegna successiva. L'obiettivo è 200 pacchi al giorno, cinque giorni a settimana. La formazione degli autisti parte all'inizio del 2027.",
+      "note": "È una sperimentazione: le aziende dicono di non voler eliminare gli autisti e i clienti possono chiedere la consegna solo umana.",
+      "source": "What's Up in AI",
+      "url": "https://bostondynamics.com/blog/bridging-the-porch-gap/"
+    },
+    {
+      "k": "Amazon · FAR",
+      "title": "Amazon FAR mostra FAR-Draco: robot a due braccia che scansiona un prodotto ogni 7 secondi",
+      "summary": "Il laboratorio di robotica di Amazon FAR ha presentato FAR-1 Manipulation, un modello derivato dal suo modello di base da circa 60 miliardi di parametri, e un robot di ricerca chiamato FAR-Draco: busto a due braccia su una colonna fissa, con lettore di codici a barre. Nel test «Scan Anything» completa un ciclo ogni 7 secondi in media, circa 514 pezzi all'ora. I prodotti senza codice finiscono in un contenitore a parte.",
+      "note": "Dati dichiarati da Amazon e riportati da una sola testata; non è stato pubblicato il tasso di successo e il modello non è disponibile al pubblico.",
+      "source": "What's Up in AI",
+      "url": "https://www.humanoidsdaily.com/news/amazon-far-1-manipulation-far-draco"
+    },
+    {
+      "k": "IA · Tribunali",
+      "title": "La Cassazione boccia un ricorso con citazioni nate da «allucinazioni» dell'IA",
+      "summary": "Con l'ordinanza 11431 del 27 febbraio 2026 la Cassazione penale ha giudicato i richiami giurisprudenziali di un ricorso frutto di «probabile allucinazione informatica» e lo ha dichiarato inammissibile, con 3.000 euro alla Cassa delle ammende. A giugno un'altra sentenza ha fissato la somma a 5.000 euro, ribadendo che l'IA non è vietata ma chi firma l'atto ne resta pienamente responsabile e deve verificare le fonti.",
+      "note": "Non sono fatti di questi giorni: li riepiloga la newsletter Gladiatori Digitali. I dettagli di giugno vengono dalla stampa giuridica, non dal testo della sentenza.",
+      "source": "Gladiatori Digitali",
+      "url": "https://sistemapenale.it/it/scheda/intelligenza-artificiale-una-prima-pronuncia-di-inammissibilita-di-un-ricorso-per-cassazione-imputabile-anche-a-richiami-giurisprudenziali-non-pertinenti"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Dettatura",
+      "title": "Glaido",
+      "summary": "Programma di dettatura per Mac, Windows e Linux: tieni premuto un tasto, parli e il testo pulito compare nell'app che stai usando. Ha anche comandi vocali per riscrivere o tradurre. Il piano gratuito dà 2.000 parole a settimana.",
+      "note": "Funziona in cloud; prezzi e piattaforme sono quelli indicati dal sito, da ricontrollare prima di abbonarsi.",
+      "source": "TAAFT",
+      "url": "https://glaido.com/"
+    },
+    {
+      "k": "Presentazioni",
+      "title": "Oreate AI",
+      "summary": "Spazio di lavoro con IA che parte da una richiesta scritta per produrre presentazioni, saggi, immagini, video e ricerche approfondite con fonti. Il sito offre 100 crediti gratuiti per iniziare.",
+      "note": "Il sito annuncia che il prodotto diventerà KOOKO, con account e crediti mantenuti. Prezzi non verificati.",
+      "source": "TAAFT",
+      "url": "https://www.oreateai.com/home/index"
+    },
+    {
+      "k": "Chat IA",
+      "title": "Alpagua",
+      "summary": "App gratuita e open source (licenza GPL v3) che riunisce in una finestra Ollama, Anthropic, OpenAI, Mistral e OpenRouter, con le tue chiavi. Non chiede un account e le chat restano sul tuo dispositivo. Ha ricerca su Wikipedia, meteo e note.",
+      "note": "I costi sono quelli dei fornitori di IA che colleghi; la versione per iPhone era in beta secondo la newsletter.",
+      "source": "TAAFT",
+      "url": "https://codeberg.org/jpfox/alpagua/"
+    },
+    {
+      "k": "IA sul telefono",
+      "title": "PocketPal AI",
+      "summary": "App gratuita per iPhone e Android che fa girare piccoli modelli linguistici (Gemma, Qwen, Llama e altri) direttamente sul telefono, anche senza connessione. Scegli e scarichi il modello; le conversazioni restano sul dispositivo e non serve un account.",
+      "note": "Il codice è aperto (licenza MIT). Sui telefoni meno recenti i modelli grandi possono essere lenti.",
+      "source": "TAAFT",
+      "url": "https://github.com/a-ghorbani/pocketpal-ai"
+    },
+    {
+      "k": "Server offline",
+      "title": "Project N.O.M.A.D.",
+      "summary": "Server gratuito e open source (Apache 2.0) da installare su un computer tuo: contiene Wikipedia, libri, corsi, mappe e un assistente IA facoltativo, tutto utilizzabile senza internet e senza telemetria.",
+      "note": "L'installazione si fa da terminale su Linux Debian o Ubuntu e usa Docker; l'accesso per più utenti è ancora in programma.",
+      "source": "TAAFT",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad"
+    },
+    {
+      "k": "Lettura e ricerca",
+      "title": "Sidelong",
+      "summary": "Libreria unica per articoli, video YouTube, podcast, newsletter e PDF: ricava i punti chiave, risponde alle domande sul materiale salvato e scrive ricerche approfondite con fonti citate. Si collega a Claude, ChatGPT e Cursor tramite MCP.",
+      "note": "Il piano gratuito è limitato: le domande all'IA e i nuovi salvataggi richiedono i piani Pro o Max.",
+      "source": "TAAFT",
+      "url": "https://sidelong.app/"
+    },
+    {
+      "k": "Grafici scientifici",
+      "title": "PaperDraw",
+      "summary": "Strumento open source (Apache 2.0) per disegnare figure e tabelle degli articoli scientifici in LaTeX. Più modelli disegnano la stessa figura, tu scegli la migliore e viene rifinita e controllata. Si usa da Claude Code o Codex.",
+      "note": "Richiede macOS, Linux o WSL, Python 3.10 o superiore, Chrome e tectonic o latexmk. Una stima riporta oltre 8 milioni di token per figura.",
+      "source": "TAAFT",
+      "url": "https://github.com/xzx34/PaperDraw"
+    },
+    {
+      "k": "Prezzi Amazon",
+      "title": "CamelCamelCamel",
+      "summary": "Sito gratuito che segue i prezzi su Amazon: mostra lo storico di ogni prodotto e manda un'email quando scende sotto la soglia scelta. Ha l'estensione Camelizer per Chrome, Firefox e Safari e supporta anche Amazon Italia.",
+      "note": "Mindstream lo cita insieme a Keepa. I prezzi vanno comunque controllati su Amazon prima di comprare.",
+      "source": "Mindstream",
+      "url": "https://camelcamelcamel.com/"
+    },
+    {
+      "k": "Server virtuali",
+      "title": "Proxmox VE",
+      "summary": "Piattaforma open source per gestire macchine virtuali (KVM) e container (LXC) da un'interfaccia web, con cluster, backup e archiviazione. XDA la usa per far girare il firewall OPNsense come macchina virtuale al posto di un router dedicato.",
+      "note": "È gratuito (licenza AGPL v3) con assistenza a pagamento facoltativa; serve un computer da dedicare.",
+      "source": "XDA",
+      "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview"
+    },
+    {
+      "k": "Voce",
+      "title": "Vozard",
+      "summary": "Cambiavoce con IA per Windows e Mac: modifica la voce in tempo reale o su file registrati con effetti e voci di personaggi, utile per chat, streaming e video. Funziona con programmi come Discord, Zoom e OBS.",
+      "note": "Secondo elenchi di terzi gli effetti gratuiti sono 3 al giorno e c'è un acquisto singolo da circa 50 dollari: prezzi da verificare.",
+      "source": "TAAFT",
+      "url": "https://www.imobie.com/ai-voice-changer/"
+    }
+  ],
+  "extra": [
+    {
+      "k": "Ciclismo · Lutto",
+      "tag": "Attualità",
+      "title": "È morto Ernesto Colnago, il costruttore di biciclette: aveva 94 anni",
+      "summary": "Ernesto Colnago, fondatore dell'azienda di biciclette di Cambiago, è morto il 26 dicembre a 94 anni. Aprì l'azienda nel 1952 e la guidò fino alla fine; nel 2020 aveva ceduto la maggioranza a un fondo degli Emirati. Ha lavorato con campioni come Eddy Merckx, Beppe Saronni, Gianni Bugno e Tadej Pogacar e ha introdotto innovazioni nel modo di costruire le bici, restando sempre «il ragazzo della bottega».",
+      "note": "Data ed età risultano da Sky Sport Insider e dalla voce di Wikipedia; non ho potuto aprire una cronaca giornalistica.",
+      "source": "Sky Sport Insider",
+      "url": "https://en.wikipedia.org/wiki/Ernesto_Colnago"
+    },
+    {
+      "k": "Ciclocross · Friuli",
+      "tag": "Attualità",
+      "title": "Ciclocross, la friulana Sara Casasola resta in testa alla Coppa del mondo",
+      "summary": "Secondo Sky Sport Insider, Sara Casasola ha vinto il 26 dicembre la prova di Gavere, in Belgio, con un minuto e mezzo su Zoe Bäckstedt e Lucinda Brand, e il 27 è arrivata seconda a Namur dietro Brand. Guida la classifica generale con 63 punti di vantaggio e il 29 dicembre si corre a Besançon. Prima di Natale aveva vinto ad Anversa e a Koksijde, il 19 e il 20 dicembre.",
+      "note": "Non ho trovato una cronaca indipendente delle gare di Gavere e Namur: risultati e distacco in classifica sono quelli riferiti dalla newsletter.",
+      "source": "Sky Sport Insider",
+      "url": null
+    },
+    {
+      "k": "Calcio · Premi",
+      "tag": "Attualità",
+      "title": "Globe Soccer Awards a Dubai: Chivu, Fàbregas e Nico Paz tra i candidati della Serie A",
+      "summary": "Oggi a Dubai si assegnano i Globe Soccer Awards, alla 17ª edizione. Per la Serie A sono in corsa Cristian Chivu e Cesc Fàbregas fra gli allenatori e Nico Paz fra i centrocampisti. Secondo Sky Sport Insider hanno votato oltre dieci milioni di tifosi, ma nella seconda fase il voto del pubblico vale il 20% e il resto spetta a una giuria di esperti. La diretta è alle 17 su Sky Sport Uno.",
+      "note": "I vincitori non erano ancora noti al momento della stesura; la ripartizione 20% e 80% è quella riferita dalla newsletter.",
+      "source": "Sky Sport Insider",
+      "url": "https://sport.sky.it/calcio/globe-soccer-awards-2026-candidati"
+    },
+    {
+      "k": "Società · Dati",
+      "tag": "Tendenze",
+      "title": "Istat: nel 2025 i matrimoni calano del 4,5% a quota 165.542; al Sud -8,3%",
+      "summary": "Secondo l'Istat nel 2025 in Italia si sono celebrati 165.542 matrimoni, il 4,5% in meno dell'anno precedente. Il calo più forte è nel Mezzogiorno (-8,3%), poi Centro (-4,0%) e Nord (-1,5%). Le nozze religiose scendono dell'11,0%, mentre quelle civili restano quasi stabili (-0,3%) e sono ormai il 64,0% del totale: due su tre. Il rapporto è uscito a metà dicembre.",
+      "note": "Sky TG24 Insider parla anche di più separazioni consensuali: non ho verificato quel dato nel rapporto Istat.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/"
+    },
+    {
+      "k": "Arte · Fitness",
+      "tag": "Tendenze",
+      "title": "A Düsseldorf il museo Kunstpalast diventa una palestra tra dipinti e sculture",
+      "summary": "Fino al 21 febbraio 2027 il Kunstpalast di Düsseldorf ospita la mostra «GYM. Fit mit Kunst»: 23 postazioni e oltre 70 attrezzi sono sistemati tra circa 800 opere della collezione permanente. Chi ha il biglietto del museo può usarli; nei fine settimana ci sono allenatori gratuiti e corsi di HIIT, pilates e yoga. L'iniziativa ricorda i cent'anni di GeSoLei, grande esposizione del 1926 su salute e sport.",
+      "note": "Molti corsi risultavano già esauriti nel programma del museo.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.kunstpalast.de/en/event/gym/"
+    },
+    {
+      "k": "Turismo · Fede",
+      "tag": "Tendenze",
+      "title": "Turismo religioso in crescita: Montecassino si prepara ai suoi 1500 anni",
+      "summary": "Sky TG24 Insider racconta il boom del turismo religioso, trainato dall'effetto del Giubileo: le stime parlano di circa 35 milioni di arrivi, 105 milioni di presenze e quasi 17 miliardi di euro di spesa turistica. Tra le mete c'è l'abbazia di Montecassino, la «casa» di San Benedetto, fondata nel 529, che si avvicina alla celebrazione dei suoi primi 1500 anni.",
+      "note": "Le cifre sono previsioni sul Giubileo, non dati finali; le celebrazioni per i 1500 anni di Montecassino sono previste nel 2029.",
+      "source": "Sky TG24 Insider",
+      "url": "https://tg24.sky.it/lifestyle/2026/12/25/abbazia-montecassino-turismo-religioso"
+    },
+    {
+      "k": "Storia · Arte",
+      "tag": "Curiosità",
+      "title": "Nel 1494 Michelangelo costruì un pupazzo di neve per Piero de' Medici",
+      "summary": "Nel gennaio 1494 una forte nevicata su Firenze spinse Piero de' Medici a chiamare il giovane Michelangelo per fare una statua di neve nel cortile del palazzo. Secondo Vasari fu un'opera bellissima. Si sciolse, e lo stesso anno i Medici furono cacciati dalla città. Vasari racconta anche che lo scultore Baccio Bandinelli, geloso di Michelangelo, ne costruì uno gigantesco quando tornò a nevicare.",
+      "note": "Il racconto viene soprattutto da Vasari, che spesso romanza; la statua non si è conservata e non se ne conosce la forma.",
+      "source": "Mindstream",
+      "url": "https://en.wikipedia.org/wiki/Michelangelo_and_the_Medici"
+    }
+  ]
+}
