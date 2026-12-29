@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "edition": "mattina",
+      "titles": [
+        "Trump non firmerà la legge sui chip IA per la Cina, ma la lascia diventare legge",
+        "Anthropic spegne il controllo nascosto dei computer in Claude Desktop dopo le accuse",
+        "Opus 5.6 rifiuta problemi di matematica per i nuovi filtri sulla crittografia"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "edition": "mattina",
       "titles": [
