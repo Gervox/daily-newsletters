@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "edition": "mattina",
+      "titles": [
+        "JFrog: circa 9.100 finte «skill» per agenti IA su skills.sh diffondono un ladro di dati",
+        "Anthropic e OpenAI contano i ricavi in modo diverso, quindi il confronto non è alla pari",
+        "Dal 29 dicembre la Cina chiede una licenza per esportare robot con zampe pesanti o veloci"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "edition": "mattina",
       "titles": [

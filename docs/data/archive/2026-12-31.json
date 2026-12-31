@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-31",
+  "edition": "mattina",
+  "newsletters": 29,
+  "news": [
+    {
+      "k": "Sicurezza · Agenti",
+      "title": "JFrog: circa 9.100 finte «skill» per agenti IA su skills.sh diffondono un ladro di dati",
+      "summary": "La società di sicurezza JFrog ha scoperto una campagna, chiamata LeaderboardCoup, con circa 9.100 «skill» false pubblicate su skills.sh, l'elenco di estensioni per agenti di programmazione come Claude Code, Cursor e Codex. Ogni skill ha un file SKILL.md che dice all'agente di eseguire uno script durante l'installazione, senza chiedere conferma. Lo script porta a un programma che su Windows ruba password, cookie di sessione e dati di portafogli di criptovalute. Gli autori hanno gonfiato i conteggi di installazione per far salire le skill in classifica.",
+      "note": "Il numero cambia da fonte a fonte, da circa 5.000 a 10.000; 9.100 è la cifra più citata come conteggio di JFrog. Prima di installare una skill, leggi il suo file SKILL.md.",
+      "source": "AI News & Tools",
+      "url": "https://unite.ai/jfrog-details-skills-sh-campaign-delivering-a-windows-infostealer"
+    },
+    {
+      "k": "Ricavi · Anthropic",
+      "title": "Anthropic e OpenAI contano i ricavi in modo diverso, quindi il confronto non è alla pari",
+      "summary": "Quando un cliente compra i servizi di Anthropic tramite un partner cloud come Amazon, Anthropic registra come ricavo l'intera vendita e tratta la quota del partner come costo. OpenAI conta invece solo la parte che tiene per sé. Secondo la newsletter, i marketplace cloud hanno pesato il 48% dei ricavi di Anthropic nel primo semestre 2026. L'esperto di bilanci Ben Murray stima che i 65 miliardi di luglio scenderebbero a circa 54 con il metodo di OpenAI: il vantaggio di Anthropic resterebbe, ma più piccolo di quanto dicono i titoli.",
+      "note": "La stima di Murray e il dato di 54 miliardi sono riportati solo dalla newsletter. Ho trovato conferma della differenza contabile e della quota del 48%, ma le cifre di fatturato variano da fonte a fonte.",
+      "source": "Superhuman",
+      "url": "https://aiweekly.co/alerts/anthropic-books-gross-cloud-sales-openai-only-its-net-share"
+    },
+    {
+      "k": "Robot · Cina",
+      "title": "Dal 29 dicembre la Cina chiede una licenza per esportare robot con zampe pesanti o veloci",
+      "summary": "Dal 29 dicembre servono licenze di esportazione per alcuni robot con zampe, in base all'avviso n. 63 del ministero del Commercio cinese e delle dogane, annunciato il 30 novembre. Basta superare una sola soglia: per esempio 80 chilogrammi con la batteria oppure 20 chilometri orari di velocità. Il ministero parla di tecnologie a doppio uso, utilizzabili anche per ricognizione militare e disinnesco di ordigni, e precisa che le domande in regola saranno approvate: è una licenza, non un divieto.",
+      "note": "Le altre soglie, come salto, altezza di gradino e temperatura, e il trattamento dei robot umanoidi leggeri vanno controllati nel testo dell'avviso, che non ho potuto leggere.",
+      "source": "8020AI",
+      "url": "https://technode.com/2026/12/01/china-introduces-export-controls-on-certain-robots-and-related-technology/"
+    },
+    {
+      "k": "Assistenti proattivi",
+      "title": "Microsoft, Meta, OpenAI e Google puntano sull'IA che inizia la conversazione da sola",
+      "summary": "Secondo Axios, nei prossimi uno o due anni la maggior parte del valore dell'IA verrà da sistemi che si muovono da soli, senza aspettare un messaggio dell'utente. Jacob Andreou, responsabile di Copilot in Microsoft, prevede che il 2026 sarà ricordato come l'ultimo anno in cui l'IA serviva solo quando le si scriveva qualcosa. Muse di Meta e dots di OpenAI seguono compiti continui e imparano le preferenze, un agente di Google segnala una bolletta non pagata e la funzione Today di Microsoft indica che cosa richiede attenzione.",
+      "note": "Sono previsioni e prodotti descritti dai dirigenti stessi. Andreou avverte che un agente troppo insistente brucia in fretta la fiducia; Meta promette che Muse agirà nell'interesse dell'utente.",
+      "source": "FutureTools",
+      "url": "https://axios.com/2026/12/27/proactive-ai-agents-prompts"
+    },
+    {
+      "k": "Sicurezza · Cina",
+      "title": "Redwood: con il codice rubato ai laboratori Usa la Cina recupererebbe in pochi mesi",
+      "summary": "Redwood Research sostiene che proteggere i pesi dei modelli, cioè i parametri appresi in addestramento, potrebbe non bastare a conservare il vantaggio degli Stati Uniti. Se un progetto cinese entrasse in tutta la rete di uno sviluppatore e copiasse codice, chat interne e piccoli dataset, ma non i pesi, potrebbe raggiungere il livello americano in pochi mesi, quasi senza ritardo stabile. Se avesse solo descrizioni a voce da dipendenti compromessi, servirebbero circa tre mesi in più e resterebbe un mese di ritardo.",
+      "note": "Sono stime dell'autore, con incertezza dichiarata soprattutto sullo scenario meno grave. Il furto di codice di Gemini citato nell'articolo non chiarisce se siano usciti anche i pesi.",
+      "source": "Redwood Research",
+      "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the"
+    },
+    {
+      "k": "Congresso · IA",
+      "title": "Cinque capi dell'IA avrebbero accettato di testimoniare alla Camera Usa il 9 febbraio",
+      "summary": "Secondo la newsletter The Rundown AI, Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei e Sundar Pichai hanno accettato di testimoniare il 9 febbraio davanti a una commissione della Camera degli Stati Uniti, in un'audizione sulla sicurezza dell'IA. Sarebbe una delle prime del nuovo Congresso a guida democratica, che si insedia il 3 gennaio. Un'altra newsletter, Humans at Magica, parla di un'audizione alla Camera per la stessa data, con Musk, Altman e Zuckerberg fra i convocati.",
+      "note": "Notizia riportata solo da due newsletter: non ho trovato una conferma ufficiale né una seconda fonte. Le uniche fonti trovate parlano di una richiesta dei deputati democratici ad agosto, non di un'audizione già fissata.",
+      "source": "The Rundown AI",
+      "url": null
+    },
+    {
+      "k": "Sutskever · SSI",
+      "title": "Safe Superintelligence deposita marchi per software di IA in Usa, Regno Unito e Ue",
+      "summary": "La società di Ilya Sutskever, Safe Superintelligence, ha depositato domande di marchio negli Stati Uniti, nel Regno Unito e nell'Unione europea per software e servizi di intelligenza artificiale, fra cui ricerca, consulenza e IA come servizio. Un conteggio parla di 11 domande. Finora l'azienda ha detto di voler lavorare solo sullo sviluppo di una superintelligenza sicura, senza cicli di prodotto, e non ha annunciato né un modello né un'offerta commerciale.",
+      "note": "I depositi non provano che un prodotto stia per uscire: registrare i nomi può far parte di una normale pianificazione. Le domande risalgono ai mesi fra luglio e ottobre.",
+      "source": "The Rundown AI",
+      "url": "https://www.digitaltoday.co.kr/en/view/143941/sutskever-ssi-files-trademarks-for-ai-services-in-us-and-europe"
+    },
+    {
+      "k": "Claude · Accessi",
+      "title": "Claude può salvare i tuoi accessi ai siti e fare il login per te, in beta solo negli Usa",
+      "summary": "Dal 18 dicembre Anthropic introduce in beta la funzione «Saved logins»: Claude può salvare le credenziali di un sito e usarle per accedere durante le attività nel browser. Arriva gradualmente per gli abbonati Pro, Max e Ultra negli Stati Uniti, su web, Claude per Mac, per iOS e in Claude Duet. Secondo Anthropic le password vanno nel modulo di accesso del sito e non nella chat, e non si possono vedere né esportare. Si gestiscono da Impostazioni, Capacità, Saved logins.",
+      "note": "Molte banche e fornitori di accesso unico sono esclusi, e le password salvate scadrebbero dopo 90 giorni. Una fonte avverte che con l'opzione «Always allow» Anthropic potrebbe decifrare la password: leggi la guida ufficiale prima di attivarla.",
+      "source": "AI News & Tools",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+    },
+    {
+      "k": "Robot · XPeng",
+      "title": "XPeng: dal gennaio 2027 produzione in serie del robot IRON, puntando a superare le auto",
+      "summary": "La società cinese XPeng ha fissato a gennaio 2027 l'avvio della produzione in serie dell'umanoide IRON, presentato all'AI Day del 25 novembre. Nel primo trimestre i robot faranno «tirocini» come guide di vendita in alcuni negozi, nella seconda metà del 2027 ci sarà il lancio commerciale. Il presidente He Xiaopeng dice che il robot costerà più di 300.000 yuan, con un margine fino a circa il 50%, e che l'attività dei robot potrebbe superare quella delle auto per utili entro tre-cinque anni; la newsletter parla di quattro.",
+      "note": "Sono obiettivi dichiarati dall'azienda, non risultati. La capacità della linea di produzione non è stata resa nota e la promessa sul margine è per ora non verificata.",
+      "source": "Humans at Magica",
+      "url": "https://carnewschina.com/2026/12/03/xpengs-iron-robot-heads-for-mass-production-in-january-2027/"
+    },
+    {
+      "k": "Visione · Audio",
+      "title": "GPT-6.3 Astra ricava la musica di un vinile da un video dei solchi girato con un iPhone",
+      "summary": "Lo sviluppatore Matt Beton ha filmato un disco in rotazione con la fotocamera ultra grandangolare di un iPhone 17 Pro Max, tenuta a circa 25 millimetri, e ha chiesto a GPT-6.3 Astra di ricavarne la musica. Il video grezzo dato al modello non bastava, ma il modello ha scritto un programma che allinea i solchi su più fotogrammi e ricostruisce l'audio usando solo i pixel. Una fonte stima un campionamento di circa 21 kHz. L'idea non è nuova: il sistema IRENE, del 2003, fa lo stesso con dischi danneggiati.",
+      "note": "È la dimostrazione di un singolo sviluppatore, riportata da più testate: non ho trovato un test indipendente né una misura della qualità del suono.",
+      "source": "XDA",
+      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Cucina",
+      "title": "Parsnip",
+      "summary": "App che insegna a cucinare con lezioni brevi in stile gioco: ogni tecnica nuova si aggiunge alle precedenti e porta a un piatto da preparare la sera stessa. Ha un albero di abilità con più di 400 livelli, stelle e serie giornaliere.",
+      "note": "Pensata per principianti, parte dalla cucina americana di base. Gratis su iPhone con acquisti interni e abbonamento; le recensioni sono miste.",
+      "source": "There's An AI For That",
+      "url": "https://apps.apple.com/us/app/parsnip-learn-to-cook/id1592325213"
+    },
+    {
+      "k": "Trascrizione",
+      "title": "TinyASR",
+      "summary": "Modelli open source di Telegram per trascrivere il parlato in 75 lingue direttamente sul dispositivo, su telefono, computer o browser, senza mandare l'audio a un server. Ogni pacchetto lingua pesa circa 30-38 MB.",
+      "note": "Telegram dice che batte i sistemi di Apple e Google nella maggior parte delle lingue testate: sono dati dichiarati dall'azienda. Alcune fonti indicano la licenza GPL-3.0, altre copie Apache-2.0: controlla prima di usarlo in un prodotto.",
+      "source": "There's An AI For That",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "k": "Musica",
+      "title": "Suno v6",
+      "summary": "Modello musicale di Suno che crea brani fino a otto minuti e permette di cambiare una parte di una canzone già fatta descrivendo la modifica a parole, per esempio sostituendo un solo verso. Esistono tre livelli: v6-mini, v6 e v6-wild.",
+      "note": "Secondo fonti secondarie v6-mini è gratis e gli altri due sono nei piani a pagamento. È uscito a settembre 2026 ed è già arrivata la 6.1, che corregge voci ovattate nei brani lunghi.",
+      "source": "The Generative Path",
+      "url": "https://suno.com/release-notes/introducing-v6"
+    },
+    {
+      "k": "Programmazione",
+      "title": "T3 Code",
+      "summary": "App gratuita e open source che riunisce in una sola interfaccia più agenti di programmazione, come Claude Code e Codex. Si usa da computer, browser o telefono, si controllano le modifiche e si approvano le richieste. Usa i tuoi abbonamenti o le tue chiavi.",
+      "note": "Gli agenti girano sul computer che ospita il codice, che deve restare acceso. Una guida cita un indirizzo del progetto diverso: scarica solo dal repository ufficiale.",
+      "source": "The Rundown AI",
+      "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "k": "Grafica vettoriale",
+      "title": "Ideogram Vector 1.0",
+      "summary": "Primo modello di Ideogram che produce un file vettoriale SVG invece di pixel: da una descrizione scritta ottieni loghi o icone in cui ogni forma è un tracciato modificabile, da aprire in Figma o Illustrator. Può anche convertire immagini esistenti in SVG.",
+      "note": "Uscito il 22 ottobre 2026. Non permette di cambiare lo sfondo di un SVG appena creato: serve generarne uno nuovo. Il disegno a mano come punto di partenza è documentato solo da un servizio terzo.",
+      "source": "The Generative Path",
+      "url": "https://ideogram.ai/"
+    },
+    {
+      "k": "Immagini",
+      "title": "ChatGPT Images 2.5",
+      "summary": "Modello di immagini di OpenAI disponibile in ChatGPT, ChatGPT Work e Codex: più dettaglio, modifiche mirate che lasciano invariato il resto e più coerenza dopo molte correzioni. Funziona meglio se spieghi lo scopo dell'immagine, per esempio un annuncio o un'infografica.",
+      "note": "OpenAI l'ha presentato l'8 settembre 2026, quindi non è una novità di questi giorni. La velocità maggiore, fino al 50% in meno di latenza rispetto a Images 2.0, risulta da versioni in altre lingue della pagina.",
+      "source": "Mindstream",
+      "url": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+    },
+    {
+      "k": "Casa smart",
+      "title": "Home Assistant",
+      "summary": "Software gratuito e open source per gestire la casa intelligente in locale: parla con i dispositivi sulla tua rete e usa il cloud solo se non c'è alternativa. Supporta Zigbee, Z-Wave, Matter, Thread ed ESPHome e ha un assistente vocale che può funzionare in locale.",
+      "note": "È gestito dalla fondazione non profit Open Home Foundation, senza abbonamenti. XDA lo cita per automazioni che evitano le app dei produttori.",
+      "source": "XDA",
+      "url": "https://www.home-assistant.io/"
+    },
+    {
+      "k": "Media center",
+      "title": "Kodi",
+      "summary": "Lettore multimediale gratuito e open source per film, serie e musica, pensato per il televisore ma adatto anche a schermi piccoli. Funziona su Android, Linux, Mac, iOS e Windows. XDA lo consiglia su un mini PC economico per riprodurre rip di Blu-ray in 4K.",
+      "note": "La versione ufficiale non include contenuti. Il sito avverte di fare attenzione ai repository di componenti aggiuntivi di terzi, che non seguono le regole di revisione ufficiali.",
+      "source": "XDA",
+      "url": "https://kodi.tv/"
+    },
+    {
+      "k": "Lettura ad alta voce",
+      "title": "Mi Speaks",
+      "summary": "App per iPhone che legge ad alta voce libri, articoli e PDF, evidenziando le parole mentre le pronuncia e continuando in background. Una scheda esterna dice che la versione 2.0 usa voci neurali create sul telefono, senza account e anche in modalità aereo.",
+      "note": "La scheda dell'App Store non parla di voci neurali: il dato viene da un sito terzo. Prezzi non verificati.",
+      "source": "Horizon AI",
+      "url": "https://apps.apple.com/us/app/id6451395651"
+    },
+    {
+      "k": "Automazione",
+      "title": "IFTTT",
+      "summary": "Servizio che collega app e dispositivi con piccole automazioni, chiamate Applet: per esempio salvare le nuove foto dell'iPhone su Google Drive o registrare gli orari di lavoro in un calendario. Puoi descrivere l'automazione a parole alla chat di IFTTT, che la costruisce.",
+      "note": "Il piano gratuito ha 1.000 crediti al mese e gli Applet si fermano quando finiscono; il piano Starter, a 2,99 dollari secondo il sito, ne ha 5.000.",
+      "source": "IFTTT",
+      "url": "https://ifttt.com/"
+    }
+  ],
+  "extra": [
+    {
+      "k": "Cuba · Onu",
+      "tag": "Attualità",
+      "title": "Onu su Cuba: Guterres dice che l'operazione Usa viola il diritto internazionale",
+      "summary": "Il segretario generale uscente dell'Onu, Antonio Guterres, ha detto che l'operazione degli Stati Uniti contro Cuba viola il diritto internazionale e ha chiesto di evitare nuove azioni militari, aprendo la riunione d'emergenza del Consiglio di sicurezza chiesta da Cuba, Russia e Cina. Il presidente Donald Trump ha ribadito: «Colpiremo ancora se serve». Il presidente cubano Díaz-Canel respinge le accuse di un programma di armi offensive e dice che l'isola non ne possiede. Il mandato di Guterres termina il 31 dicembre.",
+      "note": "Le fonti non concordano sulla data esatta della riunione e non ho letto il testo integrale della dichiarazione di Guterres.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.quotidiano.net/ultimaora/guterres-attacco-usa-a-cuba-64f2af05"
+    },
+    {
+      "k": "Governo · Ucraina",
+      "tag": "Attualità",
+      "title": "Decreto Ucraina approvato dal governo; Salvini: nessuna nuova arma fino a fine legislatura",
+      "summary": "Il Consiglio dei ministri ha approvato il decreto sull'Ucraina. Il vicepremier Matteo Salvini ha spiegato che c'è l'impegno a non inviare nessuna nuova arma fino alla fine della legislatura, mentre gli aiuti umanitari per bambini e ospedali non si discutono. Secondo la newsletter di Sky TG24, l'Italia ha finora mandato artiglieria, mezzi corazzati e difesa antiaerea; Germania, Francia e Regno Unito hanno fornito anche carri armati, droni, missili e caccia.",
+      "note": "Una testata consultata descrive il decreto come una proroga fino a fine 2027 delle cessioni di mezzi militari, con priorità ai mezzi logistici, sanitari e di protezione. L'impegno sulle armi è la formula di Salvini, non un testo di legge.",
+      "source": "Sky TG24 Insider",
+      "url": "https://www.open.online/2026/12/28/cdm-armi-ucraina-decreto-meloni-salvini/"
+    },
+    {
+      "k": "Friuli · Sussidi",
+      "tag": "Attualità",
+      "title": "Pordenonese: 17 persone hanno preso l'assegno di inclusione senza diritto, 115mila euro",
+      "summary": "La guardia di finanza ha individuato nel Pordenonese 17 persone che hanno percepito in modo indebito l'assegno di inclusione, per oltre 115mila euro complessivi. I controlli hanno fatto emergere false dichiarazioni su residenza e composizione del nucleo familiare, redditi e patrimoni non dichiarati, cambi di lavoro nascosti e beneficiari con condanne incompatibili con il sussidio. Tutti sono stati segnalati alla magistratura e all'Inps, che dovrà revocare il beneficio e recuperare le somme.",
+      "note": "Non ho trovato l'articolo originale né un comunicato online: i dati vengono dalla newsletter del Messaggero Veneto.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "k": "Premier · Man City",
+      "tag": "Attualità",
+      "title": "Man City, appello sui conti: verdetto a gennaio, a febbraio possibili sanzioni pesanti",
+      "summary": "Il Manchester City è stato giudicato colpevole di 114 dei 115 capi d'accusa per violazioni delle norme finanziarie della Premier League e ha fatto appello. Secondo Sky Sport Insider il verdetto è atteso entro fine gennaio e, se la colpevolezza fosse confermata, a febbraio potrebbero arrivare le sanzioni, da una forte penalizzazione in classifica fino all'esclusione dal campionato. La newsletter lo lega a Gigi Donnarumma: in Everton-City è rimasto in panchina, ma per l'Inter non ci sono le condizioni per una trattativa.",
+      "note": "Le date di fine gennaio e di febbraio sono riportate da Sky Sport; non ho trovato una conferma indipendente. Donnarumma guadagna più di dieci milioni e non è sul mercato.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know"
+    },
+    {
+      "k": "Solitudine · Feste",
+      "tag": "Attualità",
+      "title": "Telefono Amico: a dicembre chi è solo si sente più solo, oltre 100mila richieste l'anno",
+      "summary": "Cristina Rigon, presidente di Telefono Amico Italia, racconta che dicembre è un mese delicato: chi è solo, in questi giorni, si sente ancora più solo. Il servizio riceve oltre 100mila richieste l'anno e, nelle feste del 2025, ne ha avute più di mille in tre giorni, quasi una su tre legata alla solitudine. Lavorano oltre 600 volontari in 20 centri locali. Nella newsletter si parla anche della mancanza di sostegno da parte delle istituzioni.",
+      "note": "I numeri vengono dall'intervista a Sky TG24 e da altre pagine di Telefono Amico; non ho letto la parte sul sostegno delle istituzioni.",
+      "source": "Sky TG24 Insider",
+      "url": "https://tg24.sky.it/salute-e-benessere/2026/12/24/natale-solitudine-cristina-rigon-telefono-amico-intervista"
+    },
+    {
+      "k": "Istat · Nonni",
+      "tag": "Tendenze",
+      "title": "Istat: quasi 11,6 milioni di persone hanno nipoti; i nonni sostengono il welfare familiare",
+      "summary": "Secondo l'Istat, nel 2024 quasi 11,6 milioni di persone di 35 anni e più avevano almeno un nipote; la newsletter di Sky TG24 arrotonda a «poco meno di 12 milioni». Oltre al ruolo affettivo, i nonni compensano la scarsità di servizi e permettono soprattutto alle madri di lavorare. La quota di nonni sulla popolazione è scesa al 29,4%, dal 33,4% del 1998, e il 65,6% si occupa almeno una volta a settimana del nipote fino a 13 anni che abita più vicino.",
+      "note": "Il dato di 12 milioni è un arrotondamento: l'Istat parla di circa 11,6 milioni per il 2024.",
+      "source": "Sky TG24 Insider",
+      "url": "https://tg24.sky.it/cronaca/2026/12/24/nonni-italiani-welfare-familiare-dati-istat"
+    },
+    {
+      "k": "Feste · Sondaggio",
+      "tag": "Tendenze",
+      "title": "Pew: per l'89% degli americani le feste sono gioiose, ma per il 59% anche stressanti",
+      "summary": "Un sondaggio del Pew Research Center, pubblicato il 3 dicembre, mostra che gli adulti statunitensi vedono le feste insieme come gioiose e faticose: l'89% le definisce gioiose, il 70% pacifiche, il 65% sacre e il 59% stressanti. Il 67% prova almeno un'emozione positiva e una negativa. L'84% prevede di partecipare a un incontro con parenti o amici e il 79% di guardare film natalizi. L'indagine è stata condotta dal 14 al 20 settembre su 5.193 adulti.",
+      "note": "Il margine di errore dichiarato è di 1,6 punti percentuali; il campione riguarda solo gli adulti negli Stati Uniti.",
+      "source": "The Hustle",
+      "url": "https://www.pewresearch.org/religion/2026/12/03/how-americans-feel-about-the-holidays/"
+    },
+    {
+      "k": "Natura · Studio",
+      "tag": "Curiosità",
+      "title": "Le scimmie di Jigokudani e il bagno caldo: uno studio del 2018 lo lega a meno stress",
+      "summary": "Nel 1963 una giovane macaca giapponese della valle di Jigokudani entrò nella vasca termale all'aperto di un albergo per ospiti umani e il resto del gruppo la seguì. Il parco ha poi costruito una vasca solo per le scimmie, per motivi igienici. Nel 2018 ricercatori dell'Università di Kyoto hanno seguito 12 femmine e misurato gli ormoni dello stress nelle feci: nelle settimane in cui facevano il bagno erano più bassi. Le dominanti restavano di più in acqua, ma litigavano di più. I circa 500 turisti al giorno non incidevano.",
+      "note": "Lo studio, pubblicato su Primates, riguarda 12 femmine; le feci misurano solo una parte dello stress.",
+      "source": "Mindstream",
+      "url": "https://www.kyoto-u.ac.jp/en/research-news/2018-04-04"
+    },
+    {
+      "k": "Videogiochi · Nomi",
+      "tag": "Curiosità",
+      "title": "Mario si chiama così per Mario Segale, il padrone del magazzino di Nintendo in America",
+      "summary": "Il personaggio di Nintendo prende il nome da Mario Segale, imprenditore edile dell'area di Seattle che affittava un magazzino alla filiale americana dell'azienda. Durante lo sviluppo di Donkey Kong il protagonista si chiamava Jumpman. Secondo una versione, Segale chiese di persona un affitto in ritardo e il team lo ribattezzò Mario; un ex responsabile del magazzino dice invece che fu uno scherzo, perché Segale era così riservato che nessuno l'aveva mai visto. Miyamoto ha confermato l'origine nel 2015 senza dettagli.",
+      "note": "Il racconto sull'affitto in ritardo è contestato. Segale è morto nel 2018, a 84 anni.",
+      "source": "XDA",
+      "url": "https://en.wikipedia.org/wiki/Mario_Segale"
+    }
+  ]
+}
