@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "edition": "mattina",
+      "titles": [
+        "NYT: ingegneri di SpaceX hanno usato Claude per addestrare Grok per oltre un anno",
+        "La Nsa indica gli algoritmi di cifratura a rischio per l'IA, tra cui P-256",
+        "Suleyman (Microsoft AI) pubblica 15 previsioni sull'IA nel 2027, dai robot al lavoro"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "edition": "mattina",
       "titles": [

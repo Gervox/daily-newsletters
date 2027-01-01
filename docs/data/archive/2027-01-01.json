@@ -1,0 +1,252 @@
+{
+  "date": "2027-01-01",
+  "edition": "mattina",
+  "newsletters": 39,
+  "news": [
+    {
+      "k": "Grok · Claude",
+      "title": "NYT: ingegneri di SpaceX hanno usato Claude per addestrare Grok per oltre un anno",
+      "summary": "Secondo il New York Times, ingegneri di SpaceX, di cui fa parte la società che sviluppa Grok, hanno usato per oltre un anno le risposte di Claude di Anthropic per addestrare Grok, cosa vietata dalle regole di Anthropic. Dopo le lamentele di Anthropic l'accesso a Claude sarebbe stato tolto a SpaceX e a Tesla; Tesla e parte di SpaceX l'avrebbero riavuto in pochi giorni, i team di Grok no. Anthropic avrebbe ottenuto il diritto di verificare come SpaceX usa i suoi modelli.",
+      "note": "Musk risponde che Grok è addestrato su circa 130 mila miliardi di token e che gli esempi di Anthropic sono «microscopici», e dice di aver sospeso lui l'accesso: le due versioni non coincidono.",
+      "source": "Humans at Magica",
+      "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+    },
+    {
+      "k": "Sicurezza · Cifratura",
+      "title": "La Nsa indica gli algoritmi di cifratura a rischio per l'IA, tra cui P-256",
+      "summary": "L'agenzia di sicurezza americana Nsa ha indicato gli algoritmi di cifratura considerati a rischio perché l'IA accelera la capacità di violarli, tra cui P-256, usato per proteggere traffico web, certificati e pagamenti. Aziende e gestori di sistemi sensibili sono invitati ad accelerare il passaggio a una crittografia resistente ai computer quantistici. Il primo avviso era del 2 dicembre, dopo scoperte sulla crittografia comunicate in privato da laboratori di IA.",
+      "note": "La Nsa non ha confermato che P-256 sia già stato violato, e i funzionari parlano di nessuna minaccia immediata per la cifratura oggi in uso.",
+      "source": "Humans at Magica",
+      "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+    },
+    {
+      "k": "Previsioni · 2027",
+      "title": "Suleyman (Microsoft AI) pubblica 15 previsioni sull'IA nel 2027, dai robot al lavoro",
+      "summary": "Mustafa Suleyman, responsabile di Microsoft AI, ha pubblicato il 29 dicembre 15 previsioni sull'IA nel 2027. Per lui l'IA svolgerà la maggior parte dei compiti al computer entro agosto, più di 100.000 robot umanoidi arriveranno in fabbriche e magazzini e l'IA farà diagnosi migliori di gruppi di medici esperti. Prevede anche un grave incidente causato da un'IA fuori controllo e attacchi informatici a infrastrutture critiche.",
+      "note": "Sono previsioni di un dirigente, non risultati: i commentatori notano che alcune si possono verificare presto e altre sono molto speculative.",
+      "source": "There's An AI For That",
+      "url": "https://scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027"
+    },
+    {
+      "k": "Meta · Audio trapelato",
+      "title": "Audio trapelato: il capo IA di Meta dice ai fondatori che l'IA potrebbe sostituirli",
+      "summary": "Il New York Times ha pubblicato la registrazione di un intervento privato del capo IA di Meta, Alexandr Wang, davanti a fondatori di startup durante un ritiro estivo. Secondo il Times, Wang ha detto che l'IA potrebbe sostituire gli imprenditori e «svuotare» la società umana, e ha usato parole offensive. Si è scusato per il linguaggio e dice che le frasi sono fuori contesto, in una discussione «volutamente provocatoria»; la linea pubblica di Meta è che l'IA serve a potenziare le persone.",
+      "note": "Non ho potuto verificare la registrazione: il Times dice di averla controllata, e le parole di Wang descrivono le sue attese sull'IA, non un piano di Meta.",
+      "source": "Superhuman",
+      "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid"
+    },
+    {
+      "k": "OpenAI · Chip",
+      "title": "OpenAI non esclude di costruire una propria fabbrica di chip, dice il capo hardware",
+      "summary": "Richard Ho, responsabile hardware di OpenAI, ha detto in un'intervista a Semafor del 30 dicembre che l'azienda non esclude di costruire una propria fabbrica di chip. Per ora il lavoro sui chip serve soprattutto ad avere più potenza di calcolo, anche da fornitori esterni: OpenAI lavora con AMD e non esclude Nvidia o Google. Il suo primo chip, Jalapeño, presentato con Broadcom a giugno, è pensato per far funzionare i modelli, cioè per l'inferenza.",
+      "note": "È un'apertura a un'ipotesi, non un piano annunciato; un vecchio resoconto dice che OpenAI aveva già abbandonato progetti di fabbriche proprie.",
+      "source": "Humans at Magica",
+      "url": "https://cryptobriefing.com/openai-hardware-chief-chip-factory/"
+    },
+    {
+      "k": "Oracle · Chip OpenAI",
+      "title": "Oracle prenderebbe in prestito fino a 15,7 miliardi da Broadcom per i chip di OpenAI",
+      "summary": "Secondo The Information, Oracle avrebbe concordato un prestito fino a circa 15,7 miliardi di dollari da Broadcom per comprare i chip Jalapeño progettati da OpenAI. Oracle ne sarebbe proprietaria e li darebbe in affitto a OpenAI per far funzionare ChatGPT. Nei documenti societari di Oracle e di Broadcom compare un finanziamento di pari importo, ma senza nomi; la newsletter parla di quasi 16 miliardi.",
+      "note": "Notizia di una sola fonte, ripresa da Reuters senza verifica: né Oracle, né Broadcom, né OpenAI hanno confermato, e una precedente indiscrezione indicava Nvidia come prestatore.",
+      "source": "Humans at Magica",
+      "url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+    },
+    {
+      "k": "Robot · 1X",
+      "title": "1X consegna i primi robot NEO a casa di amici e familiari, senza guida remota",
+      "summary": "A fine dicembre la società 1X ha iniziato a consegnare i primi robot domestici NEO, in California e solo a conoscenti e familiari dell'azienda che avevano prenotato. Ha tolto dal prodotto la guida a distanza da parte di un operatore: ora NEO decide e si muove con il computer a bordo, mappa la casa e ricorda le persone. Gli sviluppatori seguiranno nel 2027; il prezzo di listino è 20.000 dollari.",
+      "note": "L'autonomia è dichiarata da 1X e non ho trovato verifiche indipendenti; l'azienda ammette che i risultati cambiano con il compito e con la casa.",
+      "source": "There's An AI For That",
+      "url": "https://thenextweb.com/news/1x-neo-home-robot-first-deliveries-friends-family"
+    },
+    {
+      "k": "Matematica · Lean",
+      "title": "Anonimo su GitHub: 18 milioni di righe Lean per dimostrazioni su Langlands e Riemann",
+      "summary": "Un account anonimo di GitHub ha caricato circa 18 milioni di righe di codice nel linguaggio di verifica Lean, in oltre 129.000 file, e sostiene di aver formalizzato 29 risultati, tra cui la reciprocità di Langlands e l'ipotesi di Riemann generalizzata. Un matematico del MIT, Andrew Sutherland, sta controllando il lavoro: le verifiche superate finora sarebbero cinque su otto, senza errori trovati.",
+      "note": "Passare Lean non prova che le definizioni corrispondano alle famose congetture e gli esperti non hanno ancora valutato il lavoro; secondo un resoconto le altre verifiche non hanno dato esito perché il file era troppo grande.",
+      "source": "Humans at Magica",
+      "url": "https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean"
+    },
+    {
+      "k": "Ricerca · Frodi",
+      "title": "Il direttore del Nih: l'IA ha segnalato 740 studi con dati forse inventati",
+      "summary": "Il direttore dei National Institutes of Health, Jay Bhattacharya, dice che il controllo dei lavori scientifici con l'IA ha fatto emergere una «valanga» di possibili frodi: due analisi, Blacklight e Metascience Observatory, su circa nove milioni di articoli hanno segnalato 740 studi con numeri che sembrano prodotti al computer. Le segnalazioni andranno all'Ufficio per l'integrità della ricerca e, se la frode sarà provata, il Nih cercherà di recuperare i fondi.",
+      "note": "Le segnalazioni dell'IA non sono prove di frode e le due analisi non hanno ancora una revisione formale; la newsletter parla di «700 studi» e del Dipartimento di Giustizia, che le altre fonti non citano.",
+      "source": "Humans at Magica",
+      "url": "https://cryptobriefing.com/nih-director-ai-research-fraud-scrutiny/"
+    },
+    {
+      "k": "India · Banche",
+      "title": "L'India chiede alle banche di simulare attacchi informatici potenziati dall'IA",
+      "summary": "La banca centrale indiana ha chiesto alle banche, con un avviso scritto di dicembre, di eseguire simulazioni con più di due dozzine di scenari di attacco e frode, tra cui violazioni di credenziali e codici monouso, e di provare anche i sistemi di pagamento IMPS e RTGS. I risultati vanno consegnati entro 10 giorni dalla fine dei test. Gli enti vigilati hanno segnalato 384 incidenti informatici nel 2026, più del doppio dell'anno prima.",
+      "note": "La newsletter parla anche di banche olandesi che limitano i conti di risparmio online per attacchi con IA: non ho trovato conferme, quindi non lo riporto.",
+      "source": "Humans at Magica",
+      "url": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say"
+    }
+  ],
+  "tools": [
+    {
+      "k": "Immagini e video",
+      "title": "ComfyUI Desktop",
+      "summary": "Programma gratuito e aperto per creare immagini e video con l'IA sul proprio computer, senza abbonamenti né crediti. Ha un'area «Apps» dove si inserisce il testo e si ottiene il risultato senza costruire schemi a nodi. Gira in locale oppure su Comfy Cloud.",
+      "note": "L'email che lo cita è una partnership pagata con un produttore di portatili; la versione desktop risulta ancora in beta e conviene una scheda grafica dedicata.",
+      "source": "AI Creator Lab",
+      "url": "https://www.comfy.org/download"
+    },
+    {
+      "k": "Video",
+      "title": "Runway",
+      "summary": "Piattaforma per generare e montare video con l'IA. L'editor con linea temporale è ora dentro l'assistente Agent: si generano, assemblano e rifiniscono i clip in un'unica conversazione, oppure si monta a mano. Esistono anche plugin per Premiere Pro, After Effects e DaVinci Resolve.",
+      "note": "La newsletter lo cita fra le menzioni d'onore dell'anno; la guida ufficiale è in parte incoerente su cosa accetta la linea temporale, per esempio le immagini fisse.",
+      "source": "The Generative Path",
+      "url": "https://runway.com/"
+    },
+    {
+      "k": "Video e immagini",
+      "title": "Magnific",
+      "summary": "Servizio per ingrandire e migliorare immagini e video con l'IA. L'ingrandimento video arriva a 4K e fino a 60 fotogrammi al secondo, con due modalità, Creative e Precision. La newsletter lo indica come passato da semplice ingrandimento a piattaforma di animazione.",
+      "note": "L'ingrandimento video richiede un piano a pagamento; la parte di animazione è descritta solo dalla newsletter.",
+      "source": "The Generative Path",
+      "url": "https://www.magnific.com/"
+    },
+    {
+      "k": "Scrittura",
+      "title": "DropSlop",
+      "summary": "Controlla una bozza e segna le righe che sembrano scritte dall'IA, spiegando il motivo di ogni segnalazione così decidi tu cosa tenere. Secondo la newsletter c'è un'estensione per Chrome; esiste anche un componente aggiuntivo per Google Documenti che non modifica il testo.",
+      "note": "Sotto circa 50 parole il testo è troppo corto per essere valutato, e il punteggio è un indizio, non una prova che un testo sia scritto dall'IA.",
+      "source": "There's An AI For That",
+      "url": "https://workspace.google.com/marketplace/app/dropslop/387534003091"
+    },
+    {
+      "k": "Mac · Assistente",
+      "title": "Aviary",
+      "summary": "Assistente per Mac che lavora dentro le app già aperte: si tocca due volte il tasto Comando, si parla e lui risponde o agisce. Se gli si mostra un compito una volta, può poi ripeterlo da solo nelle stesse app.",
+      "note": "Ha una prova gratuita e poi un piano a pagamento, prezzi non verificati; non ho potuto aprire il sito, le funzioni vengono da schede di terzi.",
+      "source": "There's An AI For That",
+      "url": "https://getaviary.com/"
+    },
+    {
+      "k": "Lavoro",
+      "title": "ApplyKick",
+      "summary": "Estensione per Chrome che confronta gli annunci di lavoro con il tuo curriculum e assegna un punteggio, poi compila i lunghi moduli di candidatura su siti come Workday e Greenhouse. Può anche adattare il curriculum a ogni annuncio.",
+      "note": "Ha pochi utenti e non ho trovato recensioni indipendenti: rileggi ogni candidatura prima di inviarla.",
+      "source": "There's An AI For That",
+      "url": "https://chromewebstore.google.com/detail/applykick-auto-apply/hkohphelcnpdjinpjmpkhglgnofpjian"
+    },
+    {
+      "k": "Corsa",
+      "title": "Runsy",
+      "summary": "App per iPhone che prepara il piano di corsa in base all'obiettivo e agli allenamenti recenti, e lo rivede quando cambiano gli impegni o salti una sessione. Si possono chiedere modifiche al coach, per esempio più giorni di riposo, scrivendo o con note vocali.",
+      "note": "Gratis con acquisti interni: il coach IA è nella versione Pro, con 7 giorni di prova, usa Claude di Anthropic e chiede il consenso a condividere i dati.",
+      "source": "There's An AI For That",
+      "url": "https://apps.apple.com/app/id6758420924"
+    },
+    {
+      "k": "Voce · Open source",
+      "title": "Kanti TTS",
+      "summary": "Motore gratuito e aperto che legge testi in inglese ad alta voce. La voce più piccola, Kanti Tiny, pesa 254 KB e gira su un normale processore, anche su schede ESP32. Una demo nel browser tiene il testo sul dispositivo.",
+      "note": "È un software per sviluppatori, solo in inglese, con licenza Apache-2.0; la qualità della voce non è stata valutata in modo indipendente.",
+      "source": "There's An AI For That",
+      "url": "https://github.com/kantiai/kanti-tts"
+    },
+    {
+      "k": "Idee · Comunità",
+      "title": "Community Workflow Hub",
+      "summary": "Raccolta gratuita di modi in cui i lettori di The Rundown usano l'IA nel lavoro e nella vita, con app e passaggi di ogni flusso. Si legge senza registrarsi e si può condividere il proprio senza account; i migliori finiscono in newsletter.",
+      "note": "Testi in inglese: sono racconti dei lettori, non controllati dalla redazione.",
+      "source": "The Rundown AI",
+      "url": "https://app.therundown.ai/community"
+    },
+    {
+      "k": "Sondaggi",
+      "title": "Diaform",
+      "summary": "Sostituisce i sondaggi statici con interviste condotte dall'IA, in testo o a voce, che fanno domande di approfondimento in base alle risposte. Ogni intervista completata viene riassunta con risultati principali, umore e temi ricorrenti. Si usa per esempio per capire perché un cliente disdice.",
+      "note": "Non ho trovato recensioni indipendenti né potuto aprire il sito: le funzioni vengono da schede di directory.",
+      "source": "Horizon AI",
+      "url": "https://diaform.io/"
+    }
+  ],
+  "extra": [
+    {
+      "k": "Italia · Social",
+      "tag": "Attualità",
+      "title": "Italiani sui social nel 2026: l'economia è il tema più discusso, 6 giudizi su 10 negativi",
+      "summary": "Il rapporto di Spin Factor per Sky TG24 sul 2026 degli italiani visto dai social dice che l'economia è stata il tema più discusso dell'anno e che sei giudizi su dieci sono negativi. Fra i temi ci sono prezzi e bollette; le note positive arrivano da sport e spettacolo, con i record di Sanremo e il caso «Melodi». Per l'analista Tiberio Brunetti è una frattura con la classe dirigente che dura da più di vent'anni.",
+      "note": "È un'analisi di conversazioni online, non un sondaggio; non ho letto il rapporto completo né la metodologia.",
+      "source": "Sky TG24 Insider",
+      "url": "https://tg24.sky.it/cronaca/2026/12/27/prezzi-bollette-sanremo-2026-social"
+    },
+    {
+      "k": "Tennis · Riad",
+      "tag": "Attualità",
+      "title": "Musetti batte Djokovic nella finale del Six Kings Slam e vince 6 milioni di dollari",
+      "summary": "Lorenzo Musetti ha vinto il Six Kings Slam a Riad battendo Novak Djokovic in finale per 6-2, 5-7, 7-6 (4) dopo quasi tre ore di gioco, e ha incassato il primo premio da 6 milioni di dollari. Nel torneo aveva battuto prima Medvedev e poi Alcaraz. Era entrato nel tabellone come sostituto di De Minaur ed era al 27° posto del ranking mondiale.",
+      "note": "È un torneo esibizione: il risultato non conta per i precedenti ufficiali fra i due né per la classifica.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.lanazione.it/sport/musetti-batte-djokovic-trionfo-six-kings-slam-2026-vh3diljb"
+    },
+    {
+      "k": "Cuba · Vaticano",
+      "tag": "Attualità",
+      "title": "Leone XIV chiede a Stati Uniti e Cuba un dialogo urgente dopo i raid su L'Avana",
+      "summary": "Il 30 dicembre papa Leone XIV ha chiesto a Stati Uniti e Cuba di avviare colloqui urgenti dopo gli attacchi americani su L'Avana del 28 dicembre, parlando di «profonda preoccupazione». Ha chiesto che il bene del popolo cubano sia al centro di ogni trattativa e che sia rispettata la sovranità dell'isola. Il presidente cubano Díaz-Canel dice intanto che Cuba non si piegherà davanti a «l'impero» statunitense.",
+      "note": "Gli Stati Uniti parlano di una minaccia alla propria sicurezza, Cuba respinge l'accusa; sulle ragioni dell'attacco le versioni divergono.",
+      "source": "Sky TG24 Insider",
+      "url": "https://it.euronews.com/2026/12/30/cuba-papa-leone-xiv-chiede-colloqui-urgenti-dopo-i-raid-usa-su-lavana"
+    },
+    {
+      "k": "Friuli · Carabinieri",
+      "tag": "Attualità",
+      "title": "Friuli: punito un comandante di stazione dei carabinieri per cene in caserma e pressioni",
+      "summary": "Tre giorni di rigore a un comandante di stazione dei carabinieri in Friuli Venezia Giulia, sanzionato per presunte pressioni sui subordinati, favoritismi e frequenti cene in caserma, durante le quali insisteva perché partecipassero anche le giovani carabiniere. Dopo l'archiviazione di un procedimento penale per ingiuria a inferiore, il militare ha fatto ricorso al Tar, che ha confermato la sanzione: l'archiviazione penale non impedisce una valutazione disciplinare autonoma.",
+      "note": "I fatti sono descritti come presunti; non ho trovato altre fonti sul caso, quindi il link manca.",
+      "source": "Messaggero Veneto",
+      "url": null
+    },
+    {
+      "k": "Atletica · Bolzano",
+      "tag": "Attualità",
+      "title": "Battocletti vince per la quarta volta di fila la BoClassic di Bolzano",
+      "summary": "Nadia Battocletti ha vinto per la quarta volta consecutiva la BoClassic, la corsa di San Silvestro per le vie del centro di Bolzano, battendo le etiopi Nenko e Dube. Tra gli uomini Guerra è arrivato secondo e Crippa quinto. Era la 52ª edizione della corsa; nel 2025 Battocletti aveva vinto la terza di fila.",
+      "note": "Il risultato viene dalla newsletter: non ho trovato un resoconto indipendente della gara, solo anteprime, quindi il link manca.",
+      "source": "Sky Sport Insider",
+      "url": null
+    },
+    {
+      "k": "Calcio · Como",
+      "tag": "Tendenze",
+      "title": "Como, dopo quasi 400 milioni spesi, il mercato di gennaio è frenato dai vincoli Uefa",
+      "summary": "Dopo aver investito quasi 400 milioni di euro in due anni e mezzo, il Como deve fare i conti con i vincoli economici della Uefa: i ricavi non sono ancora cresciuti quanto i risultati sportivi, e il mercato di gennaio richiederà una strategia diversa. La priorità di Fàbregas è un centravanti con le caratteristiche di Kean, senza appesantire i conti. Secondo Sky Sport sarà un mercato a saldo quasi zero.",
+      "note": "Le cifre sugli investimenti cambiano da fonte a fonte, fra circa 390 e 400 milioni, e il nome di Kean è una voce di mercato, non una trattativa.",
+      "source": "Sky Sport Insider",
+      "url": "https://sport.sky.it/calciomercato/2026/12/28/calciomercato-como-gennaio"
+    },
+    {
+      "k": "Animali · Mercato",
+      "tag": "Tendenze",
+      "title": "Negli Usa l'assistenza di fine vita per animali vale 235 milioni e dovrebbe raddoppiare",
+      "summary": "Secondo Bloomberg, negli Stati Uniti sono nate aziende che offrono agli animali domestici cure palliative e, alla fine, l'eutanasia a casa. Grand View Research stima il settore a circa 235 milioni di dollari di ricavi nel 2025, con un raddoppio previsto entro il 2033. L'eutanasia dal veterinario costa in media circa 139 dollari, a domicilio più di tre volte tanto, fino a 750.",
+      "note": "Cifre riprese da The Hustle, che cita Bloomberg e Grand View Research; non ho letto le fonti originali.",
+      "source": "The Hustle",
+      "url": "https://thehustle.co/news/the-business-of-saying-goodbye-to-mans-best-friend"
+    },
+    {
+      "k": "Calcio · Scuola",
+      "tag": "Curiosità",
+      "title": "Buffon, 48 anni, torna a scuola: studia ragioneria sei-sette ore al giorno per il diploma",
+      "summary": "Gigi Buffon si è iscritto all'ultimo anno di ragioneria all'Istituto Marconi di Piacenza per ottenere un diploma vero. Segue un programma a distanza su misura e dice di studiare sei-sette ore al giorno, partendo da letteratura, economia aziendale e diritto. Il titolo del 1996, con cui si era iscritto a Giurisprudenza a Parma, era risultato irregolare: nel 2000 patteggiò una multa di circa 3.100 euro.",
+      "note": "La data dell'esame di Stato non risulta fissata: le fonti parlano di quest'anno o del 2027.",
+      "source": "Sky Sport Insider",
+      "url": "https://www.fanpage.it/sport/calcio/gigi-buffon-mi-sono-iscritto-a-ragioneria-studio-7-ore-al-giorno-e-non-dormo-sto-vivendo-un-delirio-esistenziale/"
+    },
+    {
+      "k": "Capodanno · Usanze",
+      "tag": "Curiosità",
+      "title": "A Capodanno in Colombia si gira l'isolato con una valigia per avere un anno di viaggi",
+      "summary": "Dopo la mezzanotte di Capodanno molte persone in Colombia prendono una valigia, spesso vuota, e fanno un giro dell'isolato per assicurarsi un anno pieno di viaggi. Secondo la newsletter lo stesso rito esiste in Cile, Venezuela e Messico. Altra usanza diffusa è la biancheria gialla, portafortuna o simbolo di denaro, che in Colombia deve essere nuova; a Medellín si vendono mutande gialle con la scritta «Luck».",
+      "note": "Non ho trovato una seconda fonte per la biancheria rossa dell'amore e per i dettagli su Cile, Venezuela e Messico; le usanze cambiano da zona a zona.",
+      "source": "Mindstream",
+      "url": "https://www.euronews.com/2020/12/31/here-s-how-colombians-celebrate-new-year-s-eve"
+    }
+  ]
+}
