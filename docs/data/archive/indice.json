@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "edition": "mattina",
+      "titles": [
+        "Claude Desktop: dopo Umber Finch, utenti trovano altri due moduli di raccolta dati",
+        "Verge: i cloud per l'IA finanziati da Nvidia rischiano un 2027 difficile",
+        "Andon Labs: 15 attività gestite da tre IA in 77 ore, nessuna in utile"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "edition": "mattina",
       "titles": [
